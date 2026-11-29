@@ -397,22 +397,36 @@ def main():
                         unsafe_allow_html=True,
                     )
                 with k3:
+                    a = report.analysis
+                    ml_note = (
+                        f" | ML Core: {a.ml_mandatory_coverage:.0%}"
+                        if any(i.requirement_type == "Mandatory" and i.skill_domain == "ML / AI Core" for i in a.skill_evidence)
+                        else ""
+                    )
                     st.markdown(
-                        f'<div class="sl-kpi-card"><div class="sl-kpi-label">Evidence Coverage</div>'
+                        f'<div class="sl-kpi-card"><div class="sl-kpi-label">Mandatory Coverage & Readiness</div>'
                         f'<div style="margin-top:0.3rem;">{_coverage_badge(report.information_coverage_level)}</div>'
                         f'<div style="font-size:0.78rem; color:#475569; margin-top:0.35rem;">'
-                        f'Mandatory skills: {report.features.get("mandatory_skill_match_ratio", 0.0):.0%} | '
-                        f'Demonstrated: {report.features.get("demonstrated_skill_ratio", 0.0):.0%}</div></div>',
+                        f'Verified Mandatory: {a.verified_mandatory_count}/{a.total_mandatory_count} '
+                        f'({a.technical_mandatory_coverage:.0%}) | Demonstrated: {a.demonstrated_tech_ratio:.0%}{ml_note}</div></div>',
                         unsafe_allow_html=True,
                     )
 
                 prob_summary = " | ".join(f"{cls}: {prob:.1%}" for cls, prob in report.class_probabilities.items())
                 st.caption(f"**ML Class Probabilities ({report.probability_label}):** {prob_summary}")
 
+                if report.analysis.scoring_warnings:
+                    for warn in report.analysis.scoring_warnings:
+                        st.warning(f"**Mandatory Verification Warning:** {warn}")
+
                 if "Disagreement" in report.disagreement_status:
                     st.warning(f"**Rubric vs. ML Disagreement ({report.disagreement_status}):** {report.disagreement_note}")
                 else:
                     st.caption(f"**Rubric vs. ML Disagreement Check ({report.disagreement_status}):** {report.disagreement_note}")
+
+                with st.expander("Rubric Score Breakdown (Exact Points Contribution to 0–100 Score)"):
+                    if report.analysis.rubric_breakdown:
+                        st.dataframe(pd.DataFrame(report.analysis.rubric_breakdown), width="stretch", hide_index=True)
 
                 if report.information_coverage_level == "Insufficient information":
                     st.error(
@@ -432,7 +446,7 @@ def main():
                     ev_rows = [
                         {
                             "Requirement": item.requirement_type,
-                            "Category": item.skill_category,
+                            "Domain": item.skill_domain,
                             "Skill": item.skill + (" (New)" if item.is_unfamiliar else ""),
                             "Status": item.status,
                             "Section / Project": item.resume_section,
@@ -442,6 +456,10 @@ def main():
                         for item in report.analysis.skill_evidence
                     ]
                     st.dataframe(pd.DataFrame(ev_rows), width="stretch", hide_index=True)
+                    st.caption(
+                        "Note: `Unknown / Not Found` means the skill was not mentioned in the resume "
+                        "(kept strictly separate from `Confirmed Gap`, where lack of experience is explicitly stated)."
+                    )
                 else:
                     st.caption("No explicit skill requirements parsed from the Job Description.")
 
@@ -477,6 +495,10 @@ def main():
                         "Documented Methodology" if c.evaluation_methodology_detail == "documented_methodology"
                         else ("Metric Only (Unvalidated)" if c.model_evaluation_evidence else "No")
                     )
+                    deploy_label = (
+                        "Yes (App / API / Container / CI-CD)" if c.deployment_evidence
+                        else ("BI Publishing Only (Power BI / Dashboard)" if c.bi_deployment_evidence else "No")
+                    )
                     signals_df = pd.DataFrame([
                         {"Signal": "Backend / Software Project", "Detected": "Yes" if c.backend_project_evidence else "No"},
                         {"Signal": "API / Endpoint Development", "Detected": "Yes" if c.api_development_evidence else "No"},
@@ -487,9 +509,10 @@ def main():
                         {"Signal": "Model Training", "Detected": "Yes" if c.model_training_evidence else "No"},
                         {"Signal": "Model Evaluation", "Detected": eval_label},
                         {"Signal": "Feature Engineering", "Detected": "Yes" if c.feature_engineering_evidence else "No"},
-                        {"Signal": "Deployment / CI", "Detected": "Yes" if c.deployment_evidence else "No"},
+                        {"Signal": "App / API / CI-CD Deployment", "Detected": deploy_label},
+                        {"Signal": "BI / Dashboard Publishing", "Detected": "Yes" if c.bi_deployment_evidence else "No"},
                         {"Signal": "Data Analysis", "Detected": "Yes" if c.data_analysis_evidence else "No"},
-                        {"Signal": "Relevant Projects Count", "Detected": str(report.analysis.role_relevant_project_count)},
+                        {"Signal": "Relevant / ML / Supported Projects", "Detected": f"{report.analysis.role_relevant_project_count} relevant ({report.analysis.ml_specific_project_count} ML, {report.analysis.total_supported_project_count} total)"},
                     ])
                     st.dataframe(signals_df, width="stretch", hide_index=True)
 

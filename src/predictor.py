@@ -176,7 +176,16 @@ def build_explanation(
         if i.requirement_type == "Preferred" and i.skill_category == "Technical" and i.status == "Unknown / Not Found"
     ]
 
-    parts: List[str] = [f"Predicted suitability: {suitability} (Rubric Matching Score: {analysis.matching_score}/100)."]
+    parts: List[str] = [
+        f"Predicted suitability: {suitability} (Rubric Matching Score: {analysis.matching_score}/100 | "
+        f"Verified Mandatory Skills: {analysis.verified_mandatory_count}/{analysis.total_mandatory_count} "
+        f"[{analysis.technical_mandatory_coverage:.0%}])."
+    ]
+    if any(i.requirement_type == "Mandatory" and i.skill_domain == "ML / AI Core" for i in analysis.skill_evidence):
+        parts.append(
+            f"Domain split — ML/AI Core Mandatory: {analysis.ml_mandatory_coverage:.0%}; "
+            f"Analytical/BI Mandatory: {analysis.analytical_mandatory_coverage:.0%}."
+        )
 
     if tech_demo:
         parts.append(f"Demonstrated technical skills (backed by projects/work): {', '.join(tech_demo)}.")
@@ -210,7 +219,9 @@ def build_explanation(
         ev_highlights.append("data analysis")
     if ev_highlights:
         parts.append(
-            f"Project evidence detected ({analysis.role_relevant_project_count} role-relevant project(s)): "
+            f"Project evidence detected ({analysis.role_relevant_project_count} role-relevant, "
+            f"{analysis.ml_specific_project_count} ML-specific, "
+            f"{analysis.total_supported_project_count} total supported): "
             + ", ".join(ev_highlights) + "."
         )
 
@@ -223,6 +234,9 @@ def build_explanation(
     parts.append(f"Experience: {analysis.experience_relevance_note}")
     parts.append(f"Qualification: {qual_assessment}.")
     parts.append(f"Model/Rubric comparison: {disagreement_note}")
+
+    for warn in analysis.scoring_warnings:
+        parts.append(f"Mandatory Warning: {warn}")
 
     if analysis.information_coverage_level != "Sufficient information":
         parts.append(

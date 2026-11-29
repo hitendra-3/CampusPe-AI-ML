@@ -54,6 +54,9 @@ SKILL_ALIASES = {
     "vector databases": "pinecone",
     "databases": "sql",
     "relational databases": "sql",
+    "apis": "rest apis",
+    "api integration": "rest apis",
+    "application deployment": "docker",
 
     # Data, BI & AI / ML / RAG
     "ml": "machine learning",
@@ -98,6 +101,8 @@ SKILL_ALIASES = {
     "data analytics": "data analysis",
     "data exploration": "data analysis",
     "analyzing data": "data analysis",
+    "analyze data": "data analysis",
+    "analyse data": "data analysis",
     "analysing data": "data analysis",
     "interactive dashboard": "interactive dashboards",
     "dynamic dashboard": "interactive dashboards",
@@ -213,6 +218,27 @@ KNOWN_SKILLS = {
 
 # Soft / transferable skills
 SOFT_SKILLS = {"communication", "problem solving", "agile", "teamwork", "adaptability"}
+
+# ML / AI modeling core vs general analytical / BI skills
+ML_SPECIFIC_SKILLS = {
+    "machine learning", "deep learning", "natural language processing",
+    "computer vision", "scikit-learn", "tensorflow", "pytorch",
+    "feature engineering", "model evaluation", "generative ai",
+    "large language models", "rag", "hugging face transformers",
+    "gemini api", "pinecone",
+}
+
+GENERAL_ANALYTICAL_SKILLS = {
+    "sql", "pandas", "numpy", "matplotlib", "seaborn", "statistics",
+    "exploratory data analysis", "data visualization", "power bi",
+    "power query", "dax", "time intelligence", "data modeling",
+    "data transformation", "data validation", "data cleaning", "data analysis",
+    "interactive dashboards", "kpi reporting", "trend analysis",
+    "business reporting", "sales analytics", "revenue analysis",
+    "tableau", "excel", "pivot tables", "etl", "spark", "airflow",
+    "data warehouse", "stored procedures", "snowflake schema", "erd",
+    "ctes", "window functions", "subqueries", "sql joins",
+}
 
 # 3. Education degree ranking (higher = more advanced)
 DEGREE_LEVELS = {

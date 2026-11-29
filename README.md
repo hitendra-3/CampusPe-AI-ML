@@ -98,7 +98,7 @@ flowchart LR
 ├── models/                    # Saved Random Forest pipeline (.joblib) & metadata (.json)
 ├── data/                      # 720-sample dataset & v1 backup
 ├── reports/                   # EDA findings, validation metrics, error analysis & charts
-└── tests/                     # 38 automated unit, regression & ML behavior tests
+└── tests/                     # 40 automated unit, regression & ML behavior tests
 ```
 
 ### Run Locally
@@ -109,7 +109,7 @@ pip install -r requirements.txt
 # 2. Launch Streamlit app
 streamlit run app.py
 
-# 3. Run automated test suite (38 tests)
+# 3. Run automated test suite (40 tests)
 pytest -v
 
 # 4. Rebuild dataset, EDA, retrain model & run error audit

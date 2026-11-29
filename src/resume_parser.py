@@ -111,8 +111,16 @@ FEATURE_ENG_RE = re.compile(
 )
 
 DEPLOYMENT_RE = re.compile(
-    r"\b(deployed\s+(?:to|on|using|via|the\s+(?:model|api|app|service))|fastapi|flask|django|"
-    r"streamlit|rest\s*apis?|restful\s*apis?|docker|kubernetes|aws|gcp|azure|ci/cd|endpoint)\b",
+    r"\b(deployed\s+(?:to|on|using|via|the\s+(?:model|api|app|service|backend|pipeline))|"
+    r"fastapi|flask|django|streamlit|rest\s*apis?|restful\s*apis?|docker|kubernetes|"
+    r"aws|gcp|azure|ci/cd|endpoint)\b",
+    flags=re.IGNORECASE,
+)
+
+BI_DEPLOYMENT_RE = re.compile(
+    r"\b(power bi service|published\s+(?:a |the )?(?:report|dashboard)|"
+    r"deployed\s+(?:the )?dashboard|tableau server|looker studio|"
+    r"gateway setup|automatic data refresh|scheduled refresh)\b",
     flags=re.IGNORECASE,
 )
 
@@ -198,6 +206,8 @@ class CandidateProfile:
     feature_engineering_snippet: str = ""
     deployment_evidence: bool = False
     deployment_snippet: str = ""
+    bi_deployment_evidence: bool = False
+    bi_deployment_snippet: str = ""
     data_analysis_evidence: bool = False
     data_analysis_snippet: str = ""
     backend_project_evidence: bool = False
@@ -609,6 +619,8 @@ def parse_resume(resume_text: str) -> CandidateProfile:
     fe_snip = ""
     deploy_ev = False
     deploy_snip = ""
+    bi_deploy_ev = False
+    bi_deploy_snip = ""
     da_ev = False
     da_snip = ""
     backend_ev = False
@@ -650,7 +662,10 @@ def parse_resume(resume_text: str) -> CandidateProfile:
                 fe_snip = sent
                 demonstrated.setdefault("feature engineering", []).append(sent)
                 skill_sources.setdefault("feature engineering", "Project Experience")
-            if not deploy_ev and DEPLOYMENT_RE.search(sent) and not re.search(r"\bpower bi service\b", sent.lower()):
+            if not bi_deploy_ev and BI_DEPLOYMENT_RE.search(sent):
+                bi_deploy_ev = True
+                bi_deploy_snip = sent
+            if not deploy_ev and DEPLOYMENT_RE.search(sent) and not BI_DEPLOYMENT_RE.search(sent):
                 deploy_ev = True
                 deploy_snip = sent
             if not da_ev and DATA_ANALYSIS_RE.search(sent):
@@ -743,6 +758,8 @@ def parse_resume(resume_text: str) -> CandidateProfile:
         feature_engineering_snippet=fe_snip,
         deployment_evidence=deploy_ev,
         deployment_snippet=deploy_snip,
+        bi_deployment_evidence=bi_deploy_ev,
+        bi_deployment_snippet=bi_deploy_snip,
         data_analysis_evidence=da_ev,
         data_analysis_snippet=da_snip,
         backend_project_evidence=backend_ev,

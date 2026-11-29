@@ -14,7 +14,7 @@ Combines parsed JobRequirements and CandidateProfile to produce:
 
 from dataclasses import dataclass, field
 import re
-from typing import List, Set
+from typing import Dict, List, Set
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -23,7 +23,9 @@ from src.config import (
     ADJACENT_TESTING_CREDIT,
     CORE_MANDATORY_GATE,
     DEGREE_LEVELS,
+    GENERAL_ANALYTICAL_SKILLS,
     KNOWN_SKILLS,
+    ML_SPECIFIC_SKILLS,
     SCORE_WEIGHTS,
     SOFT_SKILLS,
     SOFT_SKILL_COVERAGE_WEIGHT,
@@ -58,6 +60,7 @@ class SkillEvidenceItem:
     resume_section: str = "Not Found"
     reason: str = ""
     skill_category: str = "Technical"
+    skill_domain: str = "Software / Engineering"
     is_unfamiliar: bool = False
 
 
@@ -69,12 +72,18 @@ class AnalysisResult:
     mandatory_coverage: float = 0.0
     technical_mandatory_coverage: float = 0.0
     technical_evidence_coverage: float = 0.0
+    ml_mandatory_coverage: float = 1.0
+    analytical_mandatory_coverage: float = 1.0
+    verified_mandatory_count: int = 0
+    total_mandatory_count: int = 0
     preferred_coverage: float = 0.0
     demonstrated_tech_ratio: float = 0.0
     listed_tech_ratio: float = 0.0
     confirmed_gap_ratio: float = 0.0
     unknown_skill_ratio: float = 0.0
     role_relevant_project_count: int = 0
+    ml_specific_project_count: int = 0
+    total_supported_project_count: int = 0
     total_experience_years: float = 0.0
     relevant_experience_years: float = 0.0
     transferable_experience_years: float = 0.0
@@ -87,6 +96,8 @@ class AnalysisResult:
     qualification_note: str = ""
     text_similarity: float = 0.0
     matching_score: float = 0.0
+    rubric_breakdown: List[Dict[str, object]] = field(default_factory=list)
+    scoring_warnings: List[str] = field(default_factory=list)
     information_coverage_level: str = "Sufficient information"
     information_coverage_notes: List[str] = field(default_factory=list)
     unfamiliar_jd_skills: List[str] = field(default_factory=list)
@@ -394,9 +405,19 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
     """Run full evidence-first comparison between a parsed JD and a parsed Resume."""
     skill_items: List[SkillEvidenceItem] = []
 
+    def _classify_skill_domain(skill: str) -> str:
+        if skill in SOFT_SKILLS:
+            return "Soft / Transferable"
+        if skill in ML_SPECIFIC_SKILLS:
+            return "ML / AI Core"
+        if skill in GENERAL_ANALYTICAL_SKILLS:
+            return "Analytical / BI"
+        return "Software / Engineering"
+
     def evaluate_skill(skill: str, req_type: str) -> SkillEvidenceItem:
         is_unfamiliar = skill not in KNOWN_SKILLS
         category = "Soft / Transferable" if skill in SOFT_SKILLS else "Technical"
+        domain = _classify_skill_domain(skill)
         src = candidate.skill_sources.get(skill, "Resume")
 
         if skill in candidate.confirmed_gaps and skill not in candidate.demonstrated_skills:
@@ -408,6 +429,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section=src,
                 reason="Candidate explicitly stated a lack of experience with this skill.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -421,6 +443,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                     resume_section=src,
                     reason="Documented validation methodology found in project work.",
                     skill_category=category,
+                    skill_domain=domain,
                     is_unfamiliar=is_unfamiliar,
                 )
             return SkillEvidenceItem(
@@ -431,6 +454,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section=src,
                 reason="Evaluation metric reported, but full validation methodology (CV/split/confusion matrix) is not documented.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -443,6 +467,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section=src,
                 reason="Practical action or applied usage identified in project or work experience.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -458,6 +483,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                     resume_section=proj_src,
                     reason="Core terms of unseen skill matched directly inside an action-backed project/work description.",
                     skill_category=category,
+                    skill_domain=domain,
                     is_unfamiliar=True,
                 )
 
@@ -470,6 +496,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section=src,
                 reason="Mentioned in skills/summary section without explicit project or work application.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -482,6 +509,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section="Project Experience",
                 reason="Domain-adjacent BI UAT / data validation found, rather than automated software or ML unit testing.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -494,6 +522,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section="Project Experience",
                 reason="Model metric reported, though automated testing methodology is not explained.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -506,6 +535,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section=src,
                 reason="Candidate explicitly stated a lack of experience with this skill.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -518,6 +548,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
                 resume_section="Header / Links",
                 reason="Profile URL detected, but Git workflow or version-control usage is not explicitly stated.",
                 skill_category=category,
+                skill_domain=domain,
                 is_unfamiliar=is_unfamiliar,
             )
 
@@ -529,6 +560,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
             resume_section="Not Found",
             reason="No supporting mention found (not treated as a confirmed gap).",
             skill_category=category,
+            skill_domain=domain,
             is_unfamiliar=is_unfamiliar,
         )
 
@@ -562,18 +594,28 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
     mand_items = [i for i in skill_items if i.requirement_type == "Mandatory"]
     pref_items = [i for i in skill_items if i.requirement_type == "Preferred"]
     tech_mand_items = [i for i in mand_items if i.skill_category == "Technical"]
+    ml_mand_items = [i for i in tech_mand_items if i.skill_domain == "ML / AI Core"]
+    analytical_mand_items = [i for i in tech_mand_items if i.skill_domain == "Analytical / BI"]
     all_tech_items = [i for i in skill_items if i.skill_category == "Technical"]
 
     mandatory_cov = calc_weighted_coverage(mand_items)
     tech_mandatory_cov = calc_weighted_coverage(tech_mand_items)
+    ml_mandatory_cov = calc_weighted_coverage(ml_mand_items) if ml_mand_items else 1.0
+    analytical_mandatory_cov = calc_weighted_coverage(analytical_mand_items) if analytical_mand_items else 1.0
     preferred_cov = calc_weighted_coverage(pref_items)
 
+    total_mand_count = len(tech_mand_items)
+    verified_mand_count = sum(
+        1 for i in tech_mand_items
+        if i.status in ("Demonstrated (Project/Exp)", "Listed in Skills", "Transferable / Domain-Adjacent")
+    )
+    verified_ml_count = sum(
+        1 for i in ml_mand_items
+        if i.status in ("Demonstrated (Project/Exp)", "Listed in Skills", "Transferable / Domain-Adjacent")
+    )
+
     if tech_mand_items:
-        evidenced_mand = sum(
-            1 for i in tech_mand_items
-            if i.status in ("Demonstrated (Project/Exp)", "Listed in Skills", "Transferable / Domain-Adjacent")
-        )
-        tech_evidence_cov = round(evidenced_mand / len(tech_mand_items), 4)
+        tech_evidence_cov = round(verified_mand_count / len(tech_mand_items), 4)
     else:
         tech_evidence_cov = 1.0
 
@@ -595,6 +637,12 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
         gap_ratio = unk_ratio = 0.0
 
     relevant_proj_count = _count_relevant_projects(jd, candidate)
+    total_supported_proj_count = sum(1 for b in candidate.project_blocks if b.has_supporting_description)
+    ml_proj_count = sum(
+        1 for b in candidate.project_blocks
+        if b.has_supporting_description
+        and (find_known_skills_in_text(b.full_text) & ML_SPECIFIC_SKILLS)
+    )
     total_exp, direct_exp, transf_exp, unrel_exp, exp_rel_note = _assess_relevant_experience(
         jd, candidate, relevant_proj_count
     )
@@ -610,23 +658,56 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
     text_sim = compute_tfidf_similarity(jd.raw_text, candidate.raw_text)
 
     bonus_scale = 1.0
+    gate_reason = "None (1.00x)"
     if tech_mand_items and tech_mandatory_cov < CORE_MANDATORY_GATE:
         bonus_scale = max(0.0, tech_mandatory_cov / CORE_MANDATORY_GATE)
+        gate_reason = f"Core mandatory < 50% ({bonus_scale:.2f}x)"
+    if ml_mand_items and ml_mandatory_cov < 0.35:
+        ml_gate = max(0.0, ml_mandatory_cov / 0.35)
+        if ml_gate < bonus_scale:
+            bonus_scale = ml_gate
+            gate_reason = f"Missing core ML mandatory skills ({bonus_scale:.2f}x)"
 
-    raw_score = (
-        SCORE_WEIGHTS["mandatory_skills"] * mandatory_cov
-        + SCORE_WEIGHTS["experience"] * exp_match
-        + bonus_scale * (
-            SCORE_WEIGHTS["preferred_skills"] * preferred_cov
-            + SCORE_WEIGHTS["qualification"] * qual_match
-            + SCORE_WEIGHTS["text_similarity"] * text_sim
-        )
-    )
+    mand_pts = round(SCORE_WEIGHTS["mandatory_skills"] * mandatory_cov, 2)
+    exp_pts = round(SCORE_WEIGHTS["experience"] * exp_match, 2)
+    pref_pts = round(bonus_scale * SCORE_WEIGHTS["preferred_skills"] * preferred_cov, 2)
+    qual_pts = round(bonus_scale * SCORE_WEIGHTS["qualification"] * qual_match, 2)
+    sim_pts = round(bonus_scale * SCORE_WEIGHTS["text_similarity"] * text_sim, 2)
+
+    raw_score = mand_pts + exp_pts + pref_pts + qual_pts + sim_pts
     mandatory_gaps = sum(1 for i in mand_items if i.status == "Confirmed Gap")
-    if mandatory_gaps > 0 and mand_items:
-        raw_score -= min(15.0, 7.5 * mandatory_gaps)
+    gap_penalty = round(min(15.0, 7.5 * mandatory_gaps), 2) if (mandatory_gaps > 0 and mand_items) else 0.0
+    raw_score -= gap_penalty
 
     matching_score = round(max(0.0, min(100.0, raw_score)), 1)
+
+    rubric_breakdown: List[Dict[str, object]] = [
+        {"Category": "Mandatory Skills Coverage", "Max Points": SCORE_WEIGHTS["mandatory_skills"], "Raw Match": f"{mandatory_cov:.1%}", "Gate / Penalty": "—", "Earned Points": mand_pts},
+        {"Category": "Direct Role-Relevant Experience", "Max Points": SCORE_WEIGHTS["experience"], "Raw Match": f"{exp_match:.1%}", "Gate / Penalty": "—", "Earned Points": exp_pts},
+        {"Category": "Preferred Skills", "Max Points": SCORE_WEIGHTS["preferred_skills"], "Raw Match": f"{preferred_cov:.1%}", "Gate / Penalty": gate_reason, "Earned Points": pref_pts},
+        {"Category": "Qualification Match", "Max Points": SCORE_WEIGHTS["qualification"], "Raw Match": f"{qual_match:.1%}", "Gate / Penalty": gate_reason, "Earned Points": qual_pts},
+        {"Category": "TF-IDF Text Similarity", "Max Points": SCORE_WEIGHTS["text_similarity"], "Raw Match": f"{text_sim:.1%}", "Gate / Penalty": gate_reason, "Earned Points": sim_pts},
+    ]
+    if gap_penalty > 0:
+        rubric_breakdown.append(
+            {"Category": "Confirmed Mandatory Gap Penalty", "Max Points": 0.0, "Raw Match": f"{mandatory_gaps} gap(s)", "Gate / Penalty": f"-{gap_penalty:.1f}", "Earned Points": -gap_penalty}
+        )
+    rubric_breakdown.append(
+        {"Category": "Final Rubric Score", "Max Points": 100.0, "Raw Match": "—", "Gate / Penalty": "—", "Earned Points": matching_score}
+    )
+
+    scoring_warnings: List[str] = []
+    if tech_mand_items and verified_mand_count == 0:
+        scoring_warnings.append(
+            f"Zero verified technical mandatory skills (0/{total_mand_count}). "
+            "Do not treat non-mandatory bonuses or similarity as role readiness."
+        )
+    elif ml_mand_items and verified_ml_count == 0:
+        scoring_warnings.append(
+            f"Zero verified ML-specific mandatory skills (0/{len(ml_mand_items)}), even though analytical/BI skills are present; "
+            "preferred, qualification, and similarity bonuses have been gated to 0x."
+        )
+
     cov_level, cov_notes = assess_information_coverage(jd, candidate)
 
     return AnalysisResult(
@@ -636,12 +717,18 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
         mandatory_coverage=mandatory_cov,
         technical_mandatory_coverage=tech_mandatory_cov,
         technical_evidence_coverage=tech_evidence_cov,
+        ml_mandatory_coverage=ml_mandatory_cov,
+        analytical_mandatory_coverage=analytical_mandatory_cov,
+        verified_mandatory_count=verified_mand_count,
+        total_mandatory_count=total_mand_count,
         preferred_coverage=preferred_cov,
         demonstrated_tech_ratio=demo_tech_ratio,
         listed_tech_ratio=listed_tech_ratio,
         confirmed_gap_ratio=gap_ratio,
         unknown_skill_ratio=unk_ratio,
         role_relevant_project_count=relevant_proj_count,
+        ml_specific_project_count=ml_proj_count,
+        total_supported_project_count=total_supported_proj_count,
         total_experience_years=total_exp,
         relevant_experience_years=direct_exp,
         transferable_experience_years=transf_exp,
@@ -654,6 +741,8 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
         qualification_note=qual_note,
         text_similarity=text_sim,
         matching_score=matching_score,
+        rubric_breakdown=rubric_breakdown,
+        scoring_warnings=scoring_warnings,
         information_coverage_level=cov_level,
         information_coverage_notes=cov_notes,
         unfamiliar_jd_skills=jd.unfamiliar_skills,

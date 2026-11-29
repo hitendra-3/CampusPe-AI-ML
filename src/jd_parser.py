@@ -95,13 +95,18 @@ class JobRequirements:
 
 def _detect_section_mode(line: str) -> str | None:
     lower = line.lower().strip()
+    if (
+        re.search(r"responsibilit", lower)
+        and re.search(r"(required\s+skills?|skills?|qualifications?|requirements?)", lower)
+    ):
+        return "responsibilities_and_skills"
     if re.search(
         r"^(mandatory|required|must[\s\-]have|essential|core requirements?|minimum qualifications?|technical skills)\b",
         lower,
     ):
         return "mandatory"
     if re.search(
-        r"^(preferred|nice[\s\-]to[\s\-]have|good[\s\-]to[\s\-]have|bonus|desired|optional|plus)\b",
+        r"^(preferred|nice[\s\-]to[\s\-]have|good[\s\-]to[\s\-]have|bonus|desired|optional|plus|what we look for)\b",
         lower,
     ):
         return "preferred"
@@ -111,7 +116,7 @@ def _detect_section_mode(line: str) -> str | None:
         return "responsibilities"
     if re.search(r"^(qualification|qualifications|education)\b", lower):
         return "qualification"
-    if NON_SKILL_LINE_PREFIX_RE.search(lower) or re.search(r"^(benefits|experience|about|role)\b", lower):
+    if NON_SKILL_LINE_PREFIX_RE.search(lower) or re.search(r"^(benefits|experience|about|role|what we offer)\b", lower):
         return "neutral"
     return None
 
@@ -212,6 +217,22 @@ def parse_job_description(jd_text: str) -> JobRequirements:
                 responsibilities.append(item_text)
             continue
 
+        if mode == "neutral":
+            if re.search(r"\b(years?|yrs?|months?|mos?|experience)\b", lower):
+                yrs, snippet = extract_experience_years(line)
+                if yrs > 0 and yrs >= exp_years:
+                    exp_years = yrs
+                    exp_evidence = snippet
+                    exp_mandatory = bool(re.search(r"\b(required|mandatory|minimum|at least|must)\b", lower))
+            continue
+
+        if mode == "responsibilities_and_skills":
+            item_text = line.lstrip("-• ").strip()
+            if item_text and not ("responsibilit" in lower and "skill" in lower):
+                responsibilities.append(item_text)
+            elif "responsibilit" in lower and "skill" in lower:
+                continue
+
         # Handle qualification/degree lines strictly as Education/Qualification
         if mode == "qualification" or QUALIFICATION_LINE_RE.search(lower):
             accepted_disciplines |= extract_degree_disciplines(line)
@@ -222,7 +243,7 @@ def parse_job_description(jd_text: str) -> JobRequirements:
             if not find_known_skills_in_text(line) or re.search(r"\b(degree|discipline|major|field)\b", lower):
                 continue
 
-        line_mode = mode
+        line_mode = "mandatory" if mode == "responsibilities_and_skills" else mode
         if re.search(r"\b(preferred|nice[\s\-]to[\s\-]have|good[\s\-]to[\s\-]have|bonus|optional|plus)\b", lower):
             line_mode = "preferred"
         elif re.search(r"\b(mandatory|required|must[\s\-]have|essential)\b", lower):

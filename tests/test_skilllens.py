@@ -481,4 +481,72 @@ def test_load_trained_model_recovers_from_incompatible_pickle(tmp_path):
     assert hasattr(recovered, "predict_proba")
 
 
+def test_campuspe_jd_ml_vs_analytical_separation_bi_deploy_and_rubric_breakdown():
+    cp_jd = (
+        "About CampusPe\n"
+        "We are looking for a Machine Learning Intern.\n"
+        "Key Responsibilities & Required Skills\n"
+        "Develop, train, test, evaluate, and continuously improve machine learning models.\n"
+        "Analyse data and user behaviour to identify patterns, trends, and predictive insights.\n"
+        "Collect, clean, preprocess, visualize, and validate real-world datasets.\n"
+        "Apply machine learning concepts, statistics, probability, feature engineering, and optimization techniques.\n"
+        "Work with Python and ML libraries such as NumPy, Pandas, and Scikit-learn.\n"
+        "Integrate ML models into applications using APIs and assist with cloud deployment.\n"
+        "Apply computer science fundamentals, data structures, algorithms, and software engineering best practices.\n"
+        "What We Look For\n"
+        "Candidates with practical AI/ML projects or deployed applications.\n"
+    )
+    resume = (
+        "PROJECT EXPERIENCE\n"
+        "Business Insights 360 - Data Analyst Challenge at Codebasics.io\n"
+        "SQL - Data Exploration & Power BI - Dashboard.\n"
+        "- Analyzed sales data with MySQL, Stored Procedures, Power Query ETL, and DAX KPI dashboards.\n"
+        "- Published a report on Power BI service for UAT with gateway setup for automatic data refresh.\n\n"
+        "eCommerce Database Analysis - SQL Data Analyst Challenge at Maven Analytics.\n"
+        "- Conducted website traffic analysis and A/B split testing across seasonal patterns.\n\n"
+        "PROFESSIONAL EXPERIENCE\n"
+        "Senior Design Engineer - Mechanical\n"
+        "Industrial Pvt. Ltd. (Nov 2017 - Nov 2022)\n"
+        "- Performed Data Querying and analysis using SQL.\n\n"
+        "SKILLS\n"
+        "Programming Languages: SQL, Python, NumPy, Pandas, Matplotlib, Seaborn.\n"
+        "EDUCATION\nBACHELOR OF ENGINEERING - MECHANICAL (2013-2017)"
+    )
+    jd = parse_job_description(cp_jd)
+    cand = parse_resume(resume)
+    analysis = analyze_candidate_job(jd, cand)
+    m = {i.skill: i for i in analysis.skill_evidence}
+
+    # CampusPe JD extracted ML + analytical + API skills properly
+    for req in ["machine learning", "scikit-learn", "feature engineering", "data analysis", "python", "pandas", "numpy", "rest apis"]:
+        assert req in jd.mandatory_skills
+
+    # ML vs Analytical separation + Unknown vs Confirmed Gap
+    assert m["data analysis"].status == "Demonstrated (Project/Exp)"
+    assert m["data analysis"].skill_domain == "Analytical / BI"
+    assert m["machine learning"].status == "Unknown / Not Found"
+    assert m["machine learning"].skill_domain == "ML / AI Core"
+    assert analysis.ml_mandatory_coverage == 0.0
+    assert analysis.analytical_mandatory_coverage > 0.5
+    assert analysis.ml_specific_project_count == 0
+    assert analysis.total_supported_project_count >= 2
+
+    # BI publishing separated from App/CI-CD deployment
+    assert cand.bi_deployment_evidence is True
+    assert cand.deployment_evidence is False
+
+    # Missing ML core skills gates bonus padding and emits explicit warning
+    assert analysis.scoring_warnings
+    assert analysis.matching_score < 45.0
+
+    # Rubric breakdown sums cleanly to final matching_score
+    rows = analysis.rubric_breakdown
+    final_row = rows[-1]
+    assert final_row["Category"] == "Final Rubric Score"
+    assert final_row["Earned Points"] == analysis.matching_score
+    component_sum = round(sum(float(r["Earned Points"]) for r in rows[:-1]), 1)
+    assert component_sum == analysis.matching_score
+
+
+
 
