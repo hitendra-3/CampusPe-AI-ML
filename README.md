@@ -31,52 +31,25 @@ Given a candidate resume (`PDF` or `TXT`/text) and a target Job Description (`JD
 
 SkillLens separates **Offline Training & Validation** from **Online Candidate Evaluation** (`best_model.joblib` is trained once and loaded at inference time):
 
-```text
-+-----------------------------------------------------------------------+
-|                WORKFLOW A: OFFLINE TRAINING & VALIDATION              |
-+-----------------------------------------------------------------------+
-  [build_dataset.py] ---> data/dataset.csv (720 pairs, 24 families, 10 roles)
-         |
-         +--> [run_eda.py] -----> reports/eda_findings.md + 5 EDA charts
-         |
-         +--> [train_models.py] -> StratifiedGroupKFold (CV=5, 5 models)
-                   |               + calibration & leakage checks
-                   v
-              models/best_model.joblib + models/model_metadata.json
-                   |
-                   v
-              [run_error_analysis.py] -> reports/error_analysis.md
+**Workflow A — Offline Training & Validation**
 
-+-----------------------------------------------------------------------+
-|              WORKFLOW B: ONLINE INFERENCE & STREAMLIT UI              |
-+-----------------------------------------------------------------------+
-  Resume (PDF/Text) + Job Description
-         |
-         v
-  [1. Data Processing]     src/text_processor.py + src/config.py
-                           (PDF extraction, URL stripping, alias/date regex)
-         |
-         v
-  [2. Parsers]             src/jd_parser.py & src/resume_parser.py
-                           (JD sections, compound skills, ProjectBlocks, negations)
-         |
-         v
-  [3. Evidence & Rubric]   src/evidence_engine.py
-                           (5 skill statuses, 3-way exp, degree check,
-                            Rule Score 0-100, Information Coverage indicator)
-         |
-         +------------------------------------+
-         v                                    v
-  [4. ML Features]                     [Rubric Matching Score]
-  src/feature_engineering.py           (Kept separate from ML inputs)
-  (30 numerical evidence features)            |
-         |                                    |
-         v                                    |
-  [5. Predictor]   src/predictor.py <---------+
-  (best_model.joblib -> Class + Probabilities + Rubric vs. ML Disagreement)
-         |
-         v
-  [6. Web App]     app.py (Streamlit: Evaluate Candidate & Model Insights)
+```mermaid
+flowchart LR
+    A1["1. Build Dataset<br/>720 pairs · 24 groups"] --> A2["2. dataset.csv<br/>10 job roles"]
+    A2 --> A3["3a. EDA & Charts<br/>run_eda.py"]
+    A2 --> A4["3b. Grouped CV Training<br/>train_models.py"]
+    A4 --> A5["4. Saved Model & Audit<br/>Random Forest + Errors"]
+```
+
+**Workflow B — Online Evaluation & Streamlit UI**
+
+```mermaid
+flowchart LR
+    B1["1. Text Processing<br/>PDF, URLs, Aliases"] --> B2["2. JD & Resume Parsers<br/>Projects & Negations"]
+    B2 --> B3["3a. 30 ML Features<br/>No Score Leakage"]
+    B2 --> B4["3b. Rule Rubric<br/>0 to 100 Score"]
+    B3 --> B5["4. Predictor & UI<br/>Random Forest + Streamlit"]
+    B4 --> B5
 ```
 
 ---
