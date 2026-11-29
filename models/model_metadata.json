@@ -1,0 +1,229 @@
+{
+  "best_model_name": "Random Forest",
+  "training_date": "2026-11-28 06:33 UTC",
+  "calibration_applied": false,
+  "calibration_method": "none",
+  "probability_label": "Model-predicted class probability (uncalibrated)",
+  "selection_criterion": "Highest 5-fold StratifiedGroupKFold CV Macro F1 on the training split (tie-breaker: lower CV fold std). Final test set remained untouched during selection.",
+  "validation_strategy": "StratifiedGroupKFold (grouped by candidate profile family `template_group`)",
+  "num_features": 30,
+  "feature_columns": [
+    "core_ml_skill_coverage",
+    "technical_evidence_coverage",
+    "demonstrated_ml_skill_ratio",
+    "listed_ml_skill_ratio",
+    "preferred_skill_coverage",
+    "confirmed_gap_ratio",
+    "unknown_skill_ratio",
+    "python_demonstrated",
+    "ml_project_evidence",
+    "model_training_evidence",
+    "model_evaluation_evidence",
+    "feature_engineering_evidence",
+    "deployment_evidence",
+    "data_analysis_evidence",
+    "backend_project_evidence",
+    "api_development_evidence",
+    "database_integration_evidence",
+    "version_control_evidence",
+    "oop_dsa_evidence",
+    "role_relevant_project_count",
+    "jd_requires_deployment",
+    "jd_requires_ml",
+    "jd_is_entry_or_intern",
+    "experience_match_ratio",
+    "transferable_experience_ratio",
+    "unrelated_experience_ratio",
+    "experience_evidence_quality",
+    "qualification_match",
+    "text_similarity",
+    "resume_word_count"
+  ],
+  "feature_definitions": {
+    "core_ml_skill_coverage": "Weighted coverage of core technical mandatory requirements (1.0 demonstrated, 0.85 listed).",
+    "technical_evidence_coverage": "Percentage of mandatory technical requirements with at least listed evidence.",
+    "demonstrated_ml_skill_ratio": "Percentage of required technical skills backed by practical project/work evidence.",
+    "listed_ml_skill_ratio": "Percentage of required technical skills listed without practical evidence.",
+    "preferred_skill_coverage": "Weighted coverage of preferred job requirements.",
+    "confirmed_gap_ratio": "Fraction of required skills explicitly negated by the candidate.",
+    "unknown_skill_ratio": "Fraction of required skills not found in the resume.",
+    "python_demonstrated": "1 if Python usage is demonstrated in projects or work experience, else 0.",
+    "ml_project_evidence": "1 if a practical ML/AI/RAG modeling project is identified with supporting description, else 0.",
+    "model_training_evidence": "1 if model training/development/optimization is explicitly supported, else 0.",
+    "model_evaluation_evidence": "1 if model evaluation/testing metrics or validation methodology are supported, else 0.",
+    "feature_engineering_evidence": "1 if practical feature engineering is supported, else 0.",
+    "deployment_evidence": "1 if API/cloud/container deployment evidence is supported, else 0.",
+    "data_analysis_evidence": "1 if practical data analysis/EDA/SQL/BI work is demonstrated, else 0.",
+    "backend_project_evidence": "1 if practical backend/pipeline/service engineering is demonstrated, else 0.",
+    "api_development_evidence": "1 if RESTful API / FastAPI / Flask / endpoint development is demonstrated, else 0.",
+    "database_integration_evidence": "1 if SQL/NoSQL/vector database integration is demonstrated, else 0.",
+    "version_control_evidence": "1 if Git/version control usage is demonstrated (never inferred from URLs), else 0.",
+    "oop_dsa_evidence": "1 if OOP, Data Structures, or Algorithms usage is demonstrated, else 0.",
+    "role_relevant_project_count": "Count of supported projects relevant to the target job description.",
+    "jd_requires_deployment": "1 if JD mandatory skills require Docker/Kubernetes/Cloud/CI-CD/REST APIs, else 0.",
+    "jd_requires_ml": "1 if JD mandatory skills require ML/Scikit-learn/DL/NLP/LLMs, else 0.",
+    "jd_is_entry_or_intern": "1 if JD targets intern/fresher/junior/entry-level or prefers <= 1 yr experience, else 0.",
+    "experience_match_ratio": "Direct role-relevant employment/internship years divided by required years (capped at 1.0).",
+    "transferable_experience_ratio": "Transferable/adjacent employment/internship years divided by required years (capped at 1.0).",
+    "unrelated_experience_ratio": "Fraction of total experience from unrelated domains (0.0 to 1.0).",
+    "experience_evidence_quality": "Reliability of extracted work duration (1.0 date-range, 0.7 numeric, 0.35 unquantified, 0.0 none).",
+    "qualification_match": "Educational degree & discipline match (1.0 full, 0.75-0.85 partial/pursuing, 0.5 lower, 0.0 missing).",
+    "text_similarity": "TF-IDF cosine similarity (1,2-gram) between resume and job description.",
+    "resume_word_count": "Word count of cleaned resume text (captures sparse/incomplete inputs)."
+  },
+  "train_size": 540,
+  "test_size": 180,
+  "train_class_distribution": {
+    "Unsuitable": 280,
+    "Partially Suitable": 162,
+    "Suitable": 98
+  },
+  "test_class_distribution": {
+    "Unsuitable": 67,
+    "Partially Suitable": 62,
+    "Suitable": 51
+  },
+  "dataset_validation": {
+    "total_samples": 720,
+    "unique_groups": 24,
+    "unique_roles": 10,
+    "unique_resumes": 422,
+    "duplicate_pairs": 0,
+    "class_distribution": {
+      "Unsuitable": 347,
+      "Partially Suitable": 224,
+      "Suitable": 149
+    }
+  },
+  "near_duplicate_check": {
+    "exact_shared_resumes": 0,
+    "near_duplicate_count_ge_0_92": 0,
+    "max_train_test_resume_similarity": 0.8566,
+    "mean_max_train_test_resume_similarity": 0.5483
+  },
+  "calibration_comparison_cv": [
+    {
+      "variant": "Uncalibrated",
+      "cv_oof_macro_f1": 0.6615,
+      "cv_oof_log_loss": 0.6946,
+      "cv_oof_brier_score": 0.1432
+    },
+    {
+      "variant": "Sigmoid Calibration",
+      "cv_oof_macro_f1": 0.6602,
+      "cv_oof_log_loss": 0.6817,
+      "cv_oof_brier_score": 0.1395
+    },
+    {
+      "variant": "Isotonic Calibration",
+      "cv_oof_macro_f1": 0.6434,
+      "cv_oof_log_loss": 0.8433,
+      "cv_oof_brier_score": 0.1409
+    }
+  ],
+  "unseen_role_4fold_cv_macro_f1": {
+    "mean": 0.7213,
+    "std": 0.0735
+  },
+  "selected_model_test_metrics": {
+    "cv_macro_f1_mean": 0.6632,
+    "cv_macro_f1_std": 0.1074,
+    "test_macro_f1": 0.6357,
+    "test_balanced_accuracy": 0.6555,
+    "test_accuracy": 0.6611,
+    "test_log_loss": 0.6642,
+    "test_brier_score": 0.1384,
+    "test_brier_per_class": {
+      "Partially Suitable": 0.2101,
+      "Suitable": 0.1209,
+      "Unsuitable": 0.0842
+    },
+    "per_class": {
+      "Unsuitable": {
+        "precision": 0.775,
+        "recall": 0.9254,
+        "f1_score": 0.8435,
+        "support": 67
+      },
+      "Partially Suitable": {
+        "precision": 0.5366,
+        "recall": 0.3548,
+        "f1_score": 0.4272,
+        "support": 62
+      },
+      "Suitable": {
+        "precision": 0.5932,
+        "recall": 0.6863,
+        "f1_score": 0.6364,
+        "support": 51
+      }
+    }
+  },
+  "all_model_metrics": [
+    {
+      "model": "Majority Baseline",
+      "cv_macro_f1_mean": 0.2275,
+      "cv_macro_f1_std": 0.0204,
+      "test_macro_f1": 0.1808,
+      "test_balanced_accuracy": 0.3333,
+      "test_precision_macro": 0.1241,
+      "test_recall_macro": 0.3333,
+      "test_accuracy": 0.3722,
+      "test_log_loss": 22.6274,
+      "test_brier_score": 0.4185
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_macro_f1_mean": 0.6452,
+      "cv_macro_f1_std": 0.106,
+      "test_macro_f1": 0.5131,
+      "test_balanced_accuracy": 0.56,
+      "test_precision_macro": 0.5509,
+      "test_recall_macro": 0.56,
+      "test_accuracy": 0.5389,
+      "test_log_loss": 1.2051,
+      "test_brier_score": 0.2139
+    },
+    {
+      "model": "Random Forest",
+      "cv_macro_f1_mean": 0.6632,
+      "cv_macro_f1_std": 0.1074,
+      "test_macro_f1": 0.6357,
+      "test_balanced_accuracy": 0.6555,
+      "test_precision_macro": 0.6349,
+      "test_recall_macro": 0.6555,
+      "test_accuracy": 0.6611,
+      "test_log_loss": 0.6642,
+      "test_brier_score": 0.1384
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_macro_f1_mean": 0.6133,
+      "cv_macro_f1_std": 0.1288,
+      "test_macro_f1": 0.6014,
+      "test_balanced_accuracy": 0.6154,
+      "test_precision_macro": 0.6005,
+      "test_recall_macro": 0.6154,
+      "test_accuracy": 0.6111,
+      "test_log_loss": 0.808,
+      "test_brier_score": 0.1679
+    },
+    {
+      "model": "HistGradientBoosting",
+      "cv_macro_f1_mean": 0.6179,
+      "cv_macro_f1_std": 0.0875,
+      "test_macro_f1": 0.6455,
+      "test_balanced_accuracy": 0.6844,
+      "test_precision_macro": 0.6622,
+      "test_recall_macro": 0.6844,
+      "test_accuracy": 0.6778,
+      "test_log_loss": 0.8384,
+      "test_brier_score": 0.1604
+    }
+  ],
+  "dataset_limitations": [
+    "Training labels are constructed from a documented human-aligned suitability rubric across synthetic/structured candidate profiles, not real employer hiring decisions.",
+    "Even calibrated probabilities reflect likelihood under the training rubric distribution, NOT real-world probability of getting hired.",
+    "With 19 candidate profile families, cross-validation variance reflects sensitivity when entire unseen profile styles are held out."
+  ]
+}

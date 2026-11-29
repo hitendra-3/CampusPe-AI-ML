@@ -1,0 +1,6369 @@
+sample_id,target_role,scenario_type,resume_text,jd_text,matching_score,information_coverage,suitability,mandatory_skill_coverage,preferred_skill_coverage,demonstrated_skill_ratio,confirmed_gap_ratio,unknown_skill_ratio,experience_match_ratio,experience_gap_years,qualification_match,text_similarity,resume_word_count,has_project_evidence,mandatory_confirmed_gap_count
+CAND_001,Data Analyst,Suitable::standard,"Skills: SQL, Python, Excel, Statistics, Tableau
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging SQL and Python3.
+- Applied Excel, Statistical Analysis, Tableau in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Data Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",64.7,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,0.0,1.0,0.5,0.1377,47.0,1.0,0.0
+CAND_002,Machine Learning Intern,Suitable::standard,"Skills: Python3, ML, Scikit-learn, Pandas, Deep Learning, PostgreSQL, NLP, Snowflake
+
+Projects:
+- Built an end-to-end Python3 and Machine Learning pipeline to solve a real-world Machine Learning Intern workflow.
+- Applied Scikit-learn, Pandas, Deep Learning, Structured Query Language in a team analytics and engineering project.
+
+Experience:
+- 0.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- Structured Query Language
+
+Experience:
+- 6 months preferred",82.8,Sufficient information,Suitable,0.8,0.95,0.75,0.0,0.125,1.0,0.0,1.0,0.2788,63.0,1.0,0.0
+CAND_003,Backend Developer,Suitable::standard,"Skills: Python3, Fastapi, Structured Query Language, RESTful API, Pytest, Docker Containers
+
+Projects:
+- Built an end-to-end Python3 and Fastapi pipeline to solve a real-world Backend Developer workflow.
+- Applied Structured Query Language, REST APIs, Pytest, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Backend Developer deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Pytest
+
+Experience:
+- 1.0 year required",69.7,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.0,1.0,0.1404,60.0,1.0,0.0
+CAND_004,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, ReactJS, Html, TS, Git, dbt
+
+Projects:
+- Designed and tested a modular Frontend Developer application leveraging JS and React.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",70.4,Sufficient information,Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.1348,46.0,1.0,0.0
+CAND_005,Data Engineer,Partially Suitable::low_exp,"Skills: Python3, PostgreSQL, ETL Pipelines, Spark
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python Programming and MySQL.
+- Applied ETL, Apache Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",61.8,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.0979,42.0,1.0,0.0
+CAND_006,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Automated Testing, Selenium, Git, CI/CD
+
+Projects:
+- Implemented a capstone system applying Python and Python to automate reporting and improve reliability.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.E. Information Technology","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",64.5,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.1374,35.0,1.0,0.0
+CAND_007,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: Structured Query Language, Power BI, Data Visualization, Tableau
+
+Projects:
+- Developed a production-style project using PostgreSQL, MS Power BI, and Data Visualization with documented evaluation metrics.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Statistical Analysis.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- PostgreSQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",74.3,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.1657,60.0,1.0,0.0
+CAND_008,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python3, LangGraph
+
+Projects:
+- Built an end-to-end Pytorch and Pytorch pipeline to solve a real-world GenAI & NLP Engineer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- M.Tech in AI & Data Science
+
+Note: I have never worked with Natural Language Processing in any project.
+Note: I have never worked with Large Language Models in any project.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",42.5,Sufficient information,Unsuitable,0.7125,0.3333,0.4286,0.1429,0.2857,0.0,1.0,1.0,0.1263,61.0,1.0,1.0
+CAND_009,Data Analyst,Unsuitable::wrong_domain,"Skills: Python Programming, Automated Testing, Selenium, CICD
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging Python and Automated Testing.
+- Applied Selenium in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",22.0,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,1.0,0.0559,45.0,1.0,0.0
+CAND_010,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Python Programming in any project.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- DL
+- SQL
+
+Experience:
+- 6 months preferred",22.9,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.2953,56.0,1.0,1.0
+CAND_011,Backend Developer,Unsuitable::minimal,"Skills: Python
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python and Python.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",16.7,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0898,31.0,1.0,0.0
+CAND_012,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JS, React.js","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",19.8,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0828,6.0,0.0,0.0
+CAND_013,Data Engineer,Suitable::standard,"Skills: Python3, Structured Query Language, ETL, Apache Spark, Docker, Airflow
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python and SQL.
+- Applied ETL, Apache Spark, Docker, Airflow in a team analytics and engineering project.
+
+Experience:
+- 2.5 years experience working on Data Engineer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- MySQL
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",84.7,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,1.0,0.0,1.0,0.1337,52.0,1.0,0.0
+CAND_014,QA Automation Engineer,Suitable::standard,"Skills: Python, Pytest, Selenium, Git, APIs, Docker, CICD
+
+Projects:
+- Developed a production-style project using Python, Pytest, and Selenium with documented evaluation metrics.
+- Applied Selenium, Git, REST APIs, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.E. Information Technology","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",90.6,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,1.0,0.0,1.0,0.1588,53.0,1.0,0.0
+CAND_015,Business Intelligence Analyst,Suitable::standard,"Skills: Structured Query Language, MS Power BI, Data Visualization, Excel, Statistical Analysis
+
+Projects:
+- Built an end-to-end MySQL and PowerBI pipeline to solve a real-world Business Intelligence Analyst workflow.
+- Applied Data Visualization, MS Excel, Statistics in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- PostgreSQL
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",70.5,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,0.0,1.0,1.0,0.2155,60.0,1.0,0.0
+CAND_016,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python Programming, Natural Language Processing, Pytorch, Fastapi
+
+Projects:
+- Built an end-to-end Python and NLP pipeline to solve a real-world GenAI & NLP Engineer workflow.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- GraphQL
+
+Experience:
+- 1.0 year preferred",62.4,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,0.5,0.1672,52.0,1.0,0.0
+CAND_017,Data Analyst,Partially Suitable::low_exp,"Skills: Structured Query Language, Python Programming, Excel
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging Structured Query Language and Python3.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",56.9,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,0.5,0.061,41.0,1.0,0.0
+CAND_018,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python, Machine Learning, Scikit-learn, Pandas, NLP
+
+Projects:
+- Implemented a capstone system applying Python Programming and Python Programming to automate reporting and improve reliability.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Sc. Data Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- MySQL
+
+Experience:
+- 6 months preferred",63.9,Sufficient information,Partially Suitable,0.71,0.2833,0.125,0.0,0.375,1.0,0.0,1.0,0.1301,37.0,1.0,0.0
+CAND_019,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python, Fastapi, MySQL, RESTful API, Docker Containers, Looker
+
+Projects:
+- Developed a production-style project using Python Programming, Fastapi, and MySQL with documented evaluation metrics.
+- Applied PostgreSQL, REST APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Unit Testing.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",74.0,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.136,59.0,1.0,0.0
+CAND_020,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TS, JS
+
+Projects:
+- Designed and tested a modular Frontend Developer application leveraging TS and TS.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science
+
+Note: I have never worked with Html in any project.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Unit Testing
+- GraphQL
+
+Experience:
+- 1.0 year preferred",1.3,Sufficient information,Unsuitable,0.2125,0.25,0.125,0.25,0.5,0.0,1.0,1.0,0.0963,49.0,1.0,2.0
+CAND_021,Data Engineer,Unsuitable::wrong_domain,"Skills: PostgreSQL, PowerBI, Data Visualization, Tableau
+
+Projects:
+- Developed a production-style project using Structured Query Language, MS Power BI, and Data Visualization with documented evaluation metrics.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- Structured Query Language
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",16.7,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.5,1.0,0.0863,48.0,1.0,0.0
+CAND_022,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CI/CD, Snowflake
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Python Programming in any project.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.2889,64.0,1.0,1.0
+CAND_023,Business Intelligence Analyst,Unsuitable::minimal,"Skills: SQL, Supabase
+
+Projects:
+- Developed a production-style project using MySQL, MySQL, and MySQL with documented evaluation metrics.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.E. Information Technology","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",18.5,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0245,33.0,1.0,0.0
+CAND_024,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python3, NLP","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+- LangGraph
+
+Experience:
+- 1.0 year preferred",20.1,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.75,0.0,1.0,0.0,0.1091,5.0,0.0,0.0
+CAND_025,Data Analyst,Suitable::standard,"Skills: PostgreSQL, Python Programming, Excel, Statistical Analysis, Tableau, PowerBI, dbt
+
+Projects:
+- Developed a production-style project using PostgreSQL, Python Programming, and Excel with documented evaluation metrics.
+- Applied Excel, Statistics, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Analyst deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",84.9,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,1.0,0.0,0.5,0.0865,52.0,1.0,0.0
+CAND_026,Machine Learning Intern,Suitable::standard,"Skills: Python Programming, Machine Learning, sklearn, Pandas, MySQL, NLP, Deep Learning, Polars
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python Programming and Machine Learning.
+- Applied sklearn, Pandas, MySQL, NLP in a team analytics and engineering project.
+
+Experience:
+- 0.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- DL
+- MySQL
+
+Experience:
+- 6 months preferred",82.5,Sufficient information,Suitable,0.8,0.95,0.75,0.0,0.125,1.0,0.0,1.0,0.2501,56.0,1.0,0.0
+CAND_027,Backend Developer,Suitable::standard,"Skills: Python, Fastapi, MySQL, RESTful API, Git, Docker Containers
+
+Projects:
+- Implemented a capstone system applying Python Programming and Fastapi to automate reporting and improve reliability.
+- Applied MySQL, RESTful API, Git, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Backend Developer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- REST APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",69.9,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.0,1.0,0.1529,55.0,1.0,0.0
+CAND_028,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, React, Html, TS, Git
+
+Projects:
+- Implemented a capstone system applying JavaScript and React.js to automate reporting and improve reliability.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+- Supabase
+
+Experience:
+- 1.0 year preferred",67.0,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,1.0,0.1275,48.0,1.0,0.0
+CAND_029,Data Engineer,Partially Suitable::low_exp,"Skills: Python Programming, SQL, ETL, PySpark
+
+Projects:
+- Built an end-to-end Python3 and MySQL pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL Pipelines, Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- PostgreSQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker
+- GraphQL
+
+Experience:
+- 1.5 year required",61.9,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.3867,0.92,1.0,0.1055,46.0,1.0,0.0
+CAND_030,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Pytest, Selenium, Git, CICD
+
+Projects:
+- Developed a production-style project using Python Programming, Python Programming, and Python Programming with documented evaluation metrics.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",63.8,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.0655,36.0,1.0,0.0
+CAND_031,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: Structured Query Language, PowerBI, Data Visualization, Tableau
+
+Projects:
+- Implemented a capstone system applying PostgreSQL and PowerBI to automate reporting and improve reliability.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Statistics in any project.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+- LangGraph
+
+Experience:
+- 1.0 year preferred",67.1,Sufficient information,Partially Suitable,1.0,0.2125,0.4286,0.1429,0.2857,0.8,0.2,0.5,0.0867,58.0,1.0,0.0
+CAND_032,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python Programming, GraphQL
+
+Projects:
+- Designed and tested a modular GenAI & NLP Engineer application leveraging Pytorch and Pytorch.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- M.Tech in AI & Data Science
+
+Note: Currently have no experience in NLP.
+Note: Currently have no experience in LLMs.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+- GraphQL
+
+Experience:
+- 1.0 year preferred",45.3,Sufficient information,Unsuitable,0.7125,0.4625,0.375,0.125,0.25,0.0,1.0,1.0,0.1455,47.0,1.0,1.0
+CAND_033,Data Analyst,Unsuitable::wrong_domain,"Skills: Python3, Natural Language Processing, Large Language Models, Pytorch
+
+Projects:
+- Implemented a capstone system applying Python3 and NLP to automate reporting and improve reliability.
+- Applied Large Language Models in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python Programming
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",18.5,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0207,47.0,1.0,0.0
+CAND_034,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing, Looker
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Python3.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- Structured Query Language
+
+Experience:
+- 6 months preferred",22.8,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.2778,53.0,1.0,1.0
+CAND_035,Backend Developer,Unsuitable::minimal,"Skills: Python
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python Programming and Python Programming.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- MySQL
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+- Polars
+
+Experience:
+- 1.0 year required",16.6,Sufficient information,Unsuitable,0.25,0.0,0.125,0.0,0.875,0.0,1.0,1.0,0.0764,32.0,1.0,0.0
+CAND_036,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JavaScript, ReactJS","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Unit Testing
+- Snowflake
+
+Experience:
+- 1.0 year preferred",19.3,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.75,0.0,1.0,0.0,0.022,5.0,0.0,0.0
+CAND_037,Data Engineer,Suitable::standard,"Skills: Python3, SQL, ETL, Spark, Amazon Web Services, Docker Containers
+
+Projects:
+- Built an end-to-end Python3 and MySQL pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL, PySpark, Amazon Web Services, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Data Engineer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- PostgreSQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",69.3,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.5,1.0,0.094,58.0,1.0,0.0
+CAND_038,QA Automation Engineer,Suitable::standard,"Skills: Python, Pytest, Selenium, Git, Docker Containers, APIs, CICD, dbt
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Automated Testing.
+- Applied Selenium, Git, Docker, REST APIs in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- APIs
+- Docker
+- Snowflake
+
+Experience:
+- 1.0 year preferred",71.2,Sufficient information,Suitable,1.0,0.7125,0.75,0.0,0.125,0.0,1.0,1.0,0.1919,55.0,1.0,0.0
+CAND_039,Business Intelligence Analyst,Suitable::standard,"Skills: MySQL, PowerBI, Data Visualization, Statistical Analysis, MS Excel, Tableau, LangGraph
+
+Projects:
+- Designed and tested a modular Business Intelligence Analyst application leveraging Structured Query Language and PowerBI.
+- Applied Data Visualization, Statistical Analysis, Excel in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+- LangGraph
+
+Experience:
+- 1.0 year preferred",90.6,Sufficient information,Suitable,1.0,0.925,0.7143,0.0,0.0,1.0,0.0,1.0,0.2089,56.0,1.0,0.0
+CAND_040,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python, Natural Language Processing, Pytorch, Fastapi
+
+Projects:
+- Developed a production-style project using Python3, NLP, and Pytorch with documented evaluation metrics.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Master's in Data Analytics","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",59.0,Sufficient information,Partially Suitable,0.5,0.6667,0.5714,0.0,0.4286,0.8,0.2,1.0,0.1133,48.0,1.0,0.0
+CAND_041,Data Analyst,Partially Suitable::low_exp,"Skills: MySQL, Python, Excel
+
+Projects:
+- Developed a production-style project using SQL, Python Programming, and Excel with documented evaluation metrics.
+- Applied MS Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",62.4,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,1.0,0.1097,40.0,1.0,0.0
+CAND_042,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python3, Machine Learning, Scikit-learn, Pandas, NLP
+
+Projects:
+- Implemented a capstone system applying Python Programming and Python Programming to automate reporting and improve reliability.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python3
+- ML
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- MySQL
+
+Experience:
+- 6 months preferred",63.5,Sufficient information,Partially Suitable,0.71,0.2833,0.125,0.0,0.375,1.0,0.0,1.0,0.0907,37.0,1.0,0.0
+CAND_043,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python Programming, Fastapi, Structured Query Language, APIs, Docker Containers
+
+Projects:
+- Implemented a capstone system applying Python and Fastapi to automate reporting and improve reliability.
+- Applied MySQL, APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Pytest.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- Structured Query Language
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Pytest
+
+Experience:
+- 1.0 year required",74.2,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.1505,57.0,1.0,0.0
+CAND_044,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TypeScript, JS
+
+Projects:
+- Built an end-to-end TypeScript and TypeScript pipeline to solve a real-world Frontend Developer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Html.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",2.0,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0736,48.0,1.0,2.0
+CAND_045,Data Engineer,Unsuitable::wrong_domain,"Skills: Python3, Machine Learning, sklearn, Natural Language Processing
+
+Projects:
+- Developed a production-style project using Python3, Machine Learning, and sklearn with documented evaluation metrics.
+- Applied sklearn in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- MySQL
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",16.3,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.5,1.0,0.0125,48.0,1.0,0.0
+CAND_046,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CI/CD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Python in any project.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- RESTful API
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.2915,59.0,1.0,1.0
+CAND_047,Business Intelligence Analyst,Unsuitable::minimal,"Skills: MySQL
+
+Projects:
+- Developed a production-style project using PostgreSQL, PostgreSQL, and PostgreSQL with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+- Polars
+
+Experience:
+- 1.0 year preferred",18.6,Sufficient information,Unsuitable,0.3333,0.0,0.1429,0.0,0.8571,0.0,1.0,0.5,0.0444,29.0,1.0,0.0
+CAND_048,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python Programming, Natural Language Processing","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+- GraphQL
+
+Experience:
+- 1.0 year preferred",19.7,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.75,0.0,1.0,0.0,0.0685,8.0,0.0,0.0
+CAND_049,Data Analyst,Suitable::standard,"Skills: PostgreSQL, Python, MS Excel, Statistics, Tableau
+
+Projects:
+- Built an end-to-end PostgreSQL and Python3 pipeline to solve a real-world Data Analyst workflow.
+- Applied Excel, Statistical Analysis, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Data Analyst deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+- GraphQL
+
+Experience:
+- 1.0 year preferred",66.7,Sufficient information,Suitable,1.0,0.5,0.7143,0.0,0.2857,0.0,1.0,1.0,0.1671,52.0,1.0,0.0
+CAND_050,Machine Learning Intern,Suitable::standard,"Skills: Python Programming, ML, sklearn, Pandas, SQL, DL, Natural Language Processing
+
+Projects:
+- Implemented a capstone system applying Python and Machine Learning to automate reporting and improve reliability.
+- Applied Scikit-learn, Pandas, SQL, DL in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- Structured Query Language
+- Looker
+
+Experience:
+- 6 months preferred",77.2,Sufficient information,Suitable,0.8,0.7125,0.6667,0.0,0.2222,1.0,0.0,1.0,0.1988,56.0,1.0,0.0
+CAND_051,Backend Developer,Suitable::standard,"Skills: Python3, Fastapi, PostgreSQL, APIs, Pytest, Docker, Git, LangGraph
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python and Fastapi.
+- Applied SQL, REST APIs, Automated Testing, Docker in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Backend Developer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- PostgreSQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",90.9,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,1.0,0.0,1.0,0.1939,51.0,1.0,0.0
+CAND_052,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JS, React, Html, TypeScript, Git
+
+Projects:
+- Built an end-to-end JS and React pipeline to solve a real-world Frontend Developer workflow.
+- Applied Html, TS, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",70.2,Sufficient information,Partially Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.109,50.0,1.0,0.0
+CAND_053,Data Engineer,Partially Suitable::low_exp,"Skills: Python3, Structured Query Language, ETL, Apache Spark
+
+Projects:
+- Implemented a capstone system applying Python and Structured Query Language to automate reporting and improve reliability.
+- Applied ETL, Apache Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- MySQL
+- ETL
+- Apache Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+- dbt
+
+Experience:
+- 1.5 year required",61.7,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.3867,0.92,1.0,0.0946,46.0,1.0,0.0
+CAND_054,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python, Unit Testing, Selenium, Git, CI/CD
+
+Projects:
+- Built an end-to-end Python Programming and Python Programming pipeline to solve a real-world QA Automation Engineer workflow.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker
+- Snowflake
+
+Experience:
+- 1.0 year preferred",63.4,Sufficient information,Unsuitable,0.8875,0.2125,0.125,0.0,0.375,0.5,0.5,1.0,0.1677,41.0,1.0,0.0
+CAND_055,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: SQL, MS Power BI, Data Visualization, Tableau
+
+Projects:
+- Designed and tested a modular Business Intelligence Analyst application leveraging SQL and Power BI.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology
+
+Note: Currently have no experience in Statistics.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+- Supabase
+
+Experience:
+- 1.0 year preferred",72.5,Sufficient information,Partially Suitable,1.0,0.2125,0.4286,0.1429,0.2857,0.8,0.2,1.0,0.1247,55.0,1.0,0.0
+CAND_056,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python Programming
+
+Projects:
+- Designed and tested a modular GenAI & NLP Engineer application leveraging Pytorch and Pytorch.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- M.Tech in AI & Data Science
+
+Note: I have never worked with NLP in any project.
+Note: I have never worked with Large Language Models in any project.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",43.1,Sufficient information,Unsuitable,0.7125,0.3333,0.4286,0.1429,0.2857,0.0,1.0,1.0,0.1867,54.0,1.0,1.0
+CAND_057,Data Analyst,Unsuitable::wrong_domain,"Skills: JS, React, Html, TypeScript
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging JavaScript and React.
+- Applied Html in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- Structured Query Language
+- Python Programming
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",1.4,Sufficient information,Unsuitable,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.5,0.04,40.0,1.0,0.0
+CAND_058,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: NLP
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Python3.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- PostgreSQL
+
+Experience:
+- 6 months preferred",22.8,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.2803,53.0,1.0,1.0
+CAND_059,Backend Developer,Unsuitable::minimal,"Skills: Python Programming
+
+Projects:
+- Developed a production-style project using Python3, Python3, and Python3 with documented evaluation metrics.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- Structured Query Language
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",16.5,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0415,33.0,1.0,0.0
+CAND_060,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JS, React.js","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",19.1,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0,6.0,0.0,0.0
+CAND_061,Data Engineer,Suitable::standard,"Skills: Python3, PostgreSQL, ETL, Spark, Airflow, Docker
+
+Projects:
+- Implemented a capstone system applying Python3 and SQL to automate reporting and improve reliability.
+- Applied ETL Pipelines, Apache Spark, Airflow, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Data Engineer deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- MySQL
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker
+- GraphQL
+
+Experience:
+- 1.5 year required",66.5,Sufficient information,Suitable,1.0,0.5,0.75,0.0,0.25,0.0,1.5,1.0,0.1467,52.0,1.0,0.0
+CAND_062,QA Automation Engineer,Suitable::standard,"Skills: Python, Pytest, Selenium, Git, Docker, RESTful API, CI/CD
+
+Projects:
+- Implemented a capstone system applying Python and Pytest to automate reporting and improve reliability.
+- Applied Selenium, Git, Docker Containers, APIs in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",75.8,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,0.0,1.0,1.0,0.1815,54.0,1.0,0.0
+CAND_063,Business Intelligence Analyst,Suitable::standard,"Skills: MySQL, PowerBI, Data Visualization, Statistical Analysis, Excel, Tableau, Snowflake
+
+Projects:
+- Implemented a capstone system applying Structured Query Language and MS Power BI to automate reporting and improve reliability.
+- Applied Data Visualization, Statistical Analysis, Excel in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",91.2,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,1.0,0.0,1.0,0.2239,59.0,1.0,0.0
+CAND_064,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python, Natural Language Processing, Pytorch, Fastapi, GraphQL
+
+Projects:
+- Built an end-to-end Python3 and Natural Language Processing pipeline to solve a real-world GenAI & NLP Engineer workflow.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- Polars
+
+Experience:
+- 1.0 year preferred",62.1,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,0.5,0.1346,54.0,1.0,0.0
+CAND_065,Data Analyst,Partially Suitable::low_exp,"Skills: MySQL, Python Programming, MS Excel, Snowflake
+
+Projects:
+- Implemented a capstone system applying PostgreSQL and Python3 to automate reporting and improve reliability.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",62.0,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,1.0,0.0692,41.0,1.0,0.0
+CAND_066,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python3, Machine Learning, sklearn, Pandas, Natural Language Processing
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python and Python.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- ML
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- MySQL
+
+Experience:
+- 6 months preferred",66.0,Sufficient information,Partially Suitable,0.74,0.2833,0.25,0.0,0.375,1.0,0.0,1.0,0.2059,36.0,1.0,0.0
+CAND_067,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python Programming, Fastapi, MySQL, RESTful API, Docker
+
+Projects:
+- Implemented a capstone system applying Python3 and Fastapi to automate reporting and improve reliability.
+- Applied SQL, APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology
+
+Note: Currently have no experience in Unit Testing.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- Structured Query Language
+- REST APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Pytest
+
+Experience:
+- 1.0 year required",73.4,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.073,56.0,1.0,0.0
+CAND_068,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TypeScript, JS
+
+Projects:
+- Implemented a capstone system applying TS and TS to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Html in any project.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",2.0,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0768,47.0,1.0,2.0
+CAND_069,Data Engineer,Unsuitable::wrong_domain,"Skills: SQL, Python3, MS Excel, MS Power BI, Supabase
+
+Projects:
+- Developed a production-style project using Structured Query Language, Python3, and MS Excel with documented evaluation metrics.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- Structured Query Language
+- ETL
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+- Supabase
+
+Experience:
+- 1.5 year required",37.3,Sufficient information,Unsuitable,0.5,0.2125,0.25,0.0,0.625,0.0,1.5,1.0,0.0514,48.0,1.0,0.0
+CAND_070,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CICD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Python in any project.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- RESTful API
+- Docker
+- Snowflake
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2125,0.0,0.125,0.75,0.0,1.0,1.0,0.2856,61.0,1.0,1.0
+CAND_071,Business Intelligence Analyst,Unsuitable::minimal,"Skills: Structured Query Language
+
+Projects:
+- Developed a production-style project using Structured Query Language, Structured Query Language, and Structured Query Language with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",18.5,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0236,37.0,1.0,0.0
+CAND_072,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python Programming, NLP","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",19.8,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0826,6.0,0.0,0.0
+CAND_073,Data Analyst,Suitable::standard,"Skills: PostgreSQL, Python, Excel, PowerBI, Tableau, Statistical Analysis, LangGraph
+
+Projects:
+- Implemented a capstone system applying Structured Query Language and Python to automate reporting and improve reliability.
+- Applied MS Excel, MS Power BI, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- Structured Query Language
+- Python Programming
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- Power BI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",90.9,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,1.0,0.0,1.0,0.1896,56.0,1.0,0.0
+CAND_074,Machine Learning Intern,Suitable::standard,"Skills: Python Programming, Machine Learning, Scikit-learn, Pandas, NLP, DL, SQL
+
+Projects:
+- Developed a production-style project using Python, ML, and Scikit-learn with documented evaluation metrics.
+- Applied Scikit-learn, Pandas, NLP, Deep Learning in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- ML
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- Structured Query Language
+
+Experience:
+- 6 months preferred",82.1,Sufficient information,Suitable,0.8,0.95,0.75,0.0,0.125,1.0,0.0,1.0,0.2061,57.0,1.0,0.0
+CAND_075,Backend Developer,Suitable::standard,"Skills: Python Programming, Fastapi, SQL, RESTful API, Automated Testing, Git
+
+Projects:
+- Developed a production-style project using Python, Fastapi, and PostgreSQL with documented evaluation metrics.
+- Applied SQL, RESTful API, Unit Testing, Git in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Backend Developer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- Structured Query Language
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",84.7,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,1.0,0.0,1.0,0.1354,55.0,1.0,0.0
+CAND_076,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, React, Html, TS, Git, dbt
+
+Projects:
+- Implemented a capstone system applying JS and ReactJS to automate reporting and improve reliability.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year preferred",70.0,Sufficient information,Partially Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.089,48.0,1.0,0.0
+CAND_077,Data Engineer,Partially Suitable::low_exp,"Skills: Python Programming, PostgreSQL, ETL, PySpark
+
+Projects:
+- Implemented a capstone system applying Python3 and MySQL to automate reporting and improve reliability.
+- Applied ETL, Apache Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- PostgreSQL
+- ETL Pipelines
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",61.5,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.0723,42.0,1.0,0.0
+CAND_078,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Unit Testing, Selenium, Git, CICD
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Python Programming.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",64.4,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.1264,35.0,1.0,0.0
+CAND_079,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: Structured Query Language, MS Power BI, Data Visualization, Tableau
+
+Projects:
+- Implemented a capstone system applying Structured Query Language and Power BI to automate reporting and improve reliability.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Statistical Analysis in any project.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",73.6,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.0919,64.0,1.0,0.0
+CAND_080,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python3
+
+Projects:
+- Developed a production-style project using Pytorch, Pytorch, and Pytorch with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Master's in Data Analytics
+
+Note: I have never worked with Natural Language Processing in any project.
+Note: Currently have no experience in Large Language Models.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",2.0,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0949,52.0,1.0,2.0
+CAND_081,Data Analyst,Unsuitable::wrong_domain,"Skills: Python, Fastapi, SQL, Docker Containers
+
+Projects:
+- Implemented a capstone system applying Python and Fastapi to automate reporting and improve reliability.
+- Applied PostgreSQL in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python Programming
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",35.5,Sufficient information,Unsuitable,0.6667,0.0,0.3333,0.0,0.6667,0.0,1.0,0.5,0.0457,45.0,1.0,0.0
+CAND_082,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science
+
+Note: I have never worked with Python Programming in any project.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python3
+- ML
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- Structured Query Language
+
+Experience:
+- 6 months preferred",22.7,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.2618,60.0,1.0,1.0
+CAND_083,Backend Developer,Unsuitable::minimal,"Skills: Python Programming
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python3 and Python3.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",16.7,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0817,28.0,1.0,0.0
+CAND_084,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JavaScript, ReactJS","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",19.3,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0223,5.0,0.0,0.0
+CAND_085,Data Engineer,Suitable::standard,"Skills: Python, PostgreSQL, ETL, Apache Spark, Airflow, Docker, GraphQL
+
+Projects:
+- Developed a production-style project using Python3, PostgreSQL, and ETL with documented evaluation metrics.
+- Applied ETL, Spark, Airflow, Docker in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Engineer deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- Structured Query Language
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",84.8,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,1.0,0.0,1.0,0.1511,51.0,1.0,0.0
+CAND_086,QA Automation Engineer,Suitable::standard,"Skills: Python, Unit Testing, Selenium, Git, Docker Containers, REST APIs, CI/CD
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python and Pytest.
+- Applied Selenium, Git, Docker Containers, APIs in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",91.3,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,1.0,0.0,1.0,0.2316,56.0,1.0,0.0
+CAND_087,Business Intelligence Analyst,Suitable::standard,"Skills: SQL, Power BI, Data Visualization, MS Excel, Tableau, Statistics
+
+Projects:
+- Developed a production-style project using Structured Query Language, PowerBI, and Data Visualization with documented evaluation metrics.
+- Applied Data Visualization, MS Excel, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- PostgreSQL
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+- Polars
+
+Experience:
+- 1.0 year preferred",71.5,Sufficient information,Suitable,1.0,0.7125,0.7143,0.0,0.1429,0.0,1.0,1.0,0.222,57.0,1.0,0.0
+CAND_088,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python, Natural Language Processing, Pytorch, Fastapi
+
+Projects:
+- Built an end-to-end Python3 and NLP pipeline to solve a real-world GenAI & NLP Engineer workflow.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- M.Tech in AI & Data Science","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",70.6,Sufficient information,Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.1479,53.0,1.0,0.0
+CAND_089,Data Analyst,Partially Suitable::low_exp,"Skills: SQL, Python Programming, MS Excel
+
+Projects:
+- Developed a production-style project using PostgreSQL, Python3, and Excel with documented evaluation metrics.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python Programming
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",62.1,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,1.0,0.0848,40.0,1.0,0.0
+CAND_090,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python Programming, ML, Scikit-learn, Pandas, NLP, Looker
+
+Projects:
+- Implemented a capstone system applying Python3 and Python3 to automate reporting and improve reliability.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- ML
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- SQL
+
+Experience:
+- 6 months preferred",64.0,Sufficient information,Partially Suitable,0.71,0.2833,0.125,0.0,0.375,1.0,0.0,1.0,0.1421,37.0,1.0,0.0
+CAND_091,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python, Fastapi, PostgreSQL, APIs, Docker
+
+Projects:
+- Developed a production-style project using Python3, Fastapi, and PostgreSQL with documented evaluation metrics.
+- Applied SQL, APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: I have never worked with Pytest in any project.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",73.2,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.0525,56.0,1.0,0.0
+CAND_092,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TypeScript, JS, GraphQL
+
+Projects:
+- Built an end-to-end TS and TS pipeline to solve a real-world Frontend Developer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Html in any project.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year preferred",2.0,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0894,51.0,1.0,2.0
+CAND_093,Data Engineer,Unsuitable::wrong_domain,"Skills: Python, Fastapi, PostgreSQL, Docker, LangGraph
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python3 and Fastapi.
+- Applied PostgreSQL in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- Structured Query Language
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",38.8,Sufficient information,Unsuitable,0.5,0.2833,0.2857,0.0,0.5714,0.0,1.5,1.0,0.0681,40.0,1.0,0.0
+CAND_094,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CI/CD, GraphQL
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology
+
+Note: Currently have no experience in Python Programming.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- RESTful API
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.2788,58.0,1.0,1.0
+CAND_095,Business Intelligence Analyst,Unsuitable::minimal,"Skills: Structured Query Language
+
+Projects:
+- Developed a production-style project using SQL, SQL, and SQL with documented evaluation metrics.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",18.5,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0252,35.0,1.0,0.0
+CAND_096,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python, Natural Language Processing","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- Natural Language Processing
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",20.6,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.1692,7.0,0.0,0.0
+CAND_097,Data Analyst,Suitable::standard,"Skills: Structured Query Language, Python Programming, Excel, Statistics, PowerBI
+
+Projects:
+- Built an end-to-end MySQL and Python pipeline to solve a real-world Data Analyst workflow.
+- Applied Excel, Statistical Analysis, MS Power BI in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Data Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python Programming
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",69.9,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,0.0,1.0,1.0,0.1578,57.0,1.0,0.0
+CAND_098,Machine Learning Intern,Suitable::standard,"Skills: Python, ML, sklearn, Pandas, Structured Query Language, DL, NLP
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python3 and ML.
+- Applied Scikit-learn, Pandas, Structured Query Language, DL in a team analytics and engineering project.
+
+Experience:
+- 0.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- ML
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- PostgreSQL
+
+Experience:
+- 6 months preferred",81.7,Sufficient information,Suitable,0.8,0.95,0.75,0.0,0.125,1.0,0.0,1.0,0.1725,55.0,1.0,0.0
+CAND_099,Backend Developer,Suitable::standard,"Skills: Python3, Fastapi, SQL, APIs, Git, Pytest
+
+Projects:
+- Implemented a capstone system applying Python Programming and Fastapi to automate reporting and improve reliability.
+- Applied SQL, APIs, Git, Pytest in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Backend Developer deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- PostgreSQL
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Pytest
+
+Experience:
+- 1.0 year required",84.5,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,1.0,0.0,1.0,0.1116,50.0,1.0,0.0
+CAND_100,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, React, Html, TS, Git
+
+Projects:
+- Built an end-to-end JavaScript and ReactJS pipeline to solve a real-world Frontend Developer workflow.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",70.5,Sufficient information,Partially Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.1392,50.0,1.0,0.0
+CAND_101,Data Engineer,Partially Suitable::low_exp,"Skills: Python Programming, SQL, ETL Pipelines, Apache Spark
+
+Projects:
+- Implemented a capstone system applying Python Programming and SQL to automate reporting and improve reliability.
+- Applied ETL, Apache Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- Structured Query Language
+- ETL Pipelines
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",61.6,Sufficient information,Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.0761,45.0,1.0,0.0
+CAND_102,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Unit Testing, Selenium, Git, CICD, dbt
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Python Programming.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- Bachelor's in Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- REST APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",64.3,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.1182,36.0,1.0,0.0
+CAND_103,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: Structured Query Language, Power BI, Data Visualization, Tableau
+
+Projects:
+- Designed and tested a modular Business Intelligence Analyst application leveraging MySQL and MS Power BI.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology
+
+Note: Currently have no experience in Statistics.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",74.8,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.2184,57.0,1.0,0.0
+CAND_104,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python3, Snowflake
+
+Projects:
+- Developed a production-style project using Pytorch, Pytorch, and Pytorch with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- M.Tech in AI & Data Science
+
+Note: Currently have no experience in Natural Language Processing.
+Note: I have never worked with LLMs in any project.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",2.0,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0935,52.0,1.0,2.0
+CAND_105,Data Analyst,Unsuitable::wrong_domain,"Skills: Python, Pytest, Selenium, CICD, GraphQL
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging Python and Unit Testing.
+- Applied Selenium in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- Power BI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",18.7,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.058,41.0,1.0,0.0
+CAND_106,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Python Programming in any project.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- ML
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- MySQL
+- Polars
+
+Experience:
+- 6 months preferred",21.8,Sufficient information,Unsuitable,0.37,0.2125,0.1111,0.1111,0.5556,0.0,0.5,1.0,0.2897,59.0,1.0,1.0
+CAND_107,Backend Developer,Unsuitable::minimal,"Skills: Python Programming
+
+Projects:
+- Built an end-to-end Python Programming and Python Programming pipeline to solve a real-world Backend Developer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",16.6,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0724,35.0,1.0,0.0
+CAND_108,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JS, React","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year preferred",19.3,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0223,5.0,0.0,0.0
+CAND_109,Data Engineer,Suitable::standard,"Skills: Python3, PostgreSQL, ETL Pipelines, PySpark, Airflow, Amazon Web Services
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python Programming and PostgreSQL.
+- Applied ETL Pipelines, Spark, Airflow, Amazon Web Services in a team analytics and engineering project.
+
+Experience:
+- 2.5 years experience working on Data Engineer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- PostgreSQL
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",85.0,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,1.0,0.0,1.0,0.1676,54.0,1.0,0.0
+CAND_110,QA Automation Engineer,Suitable::standard,"Skills: Python Programming, Automated Testing, Selenium, Git, RESTful API, CICD, Docker Containers
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Unit Testing.
+- Applied Selenium, Git, REST APIs, CI/CD in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",91.2,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,1.0,0.0,1.0,0.2193,59.0,1.0,0.0
+CAND_111,Business Intelligence Analyst,Suitable::standard,"Skills: SQL, Power BI, Data Visualization, Tableau, Statistics, GraphQL
+
+Projects:
+- Built an end-to-end MySQL and MS Power BI pipeline to solve a real-world Business Intelligence Analyst workflow.
+- Applied Data Visualization, Tableau, Statistics in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",85.5,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,1.0,0.0,1.0,0.2164,59.0,1.0,0.0
+CAND_112,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python3, NLP, Pytorch, Fastapi, dbt
+
+Projects:
+- Designed and tested a modular GenAI & NLP Engineer application leveraging Python Programming and Natural Language Processing.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Master's in Data Analytics","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- Snowflake
+
+Experience:
+- 1.0 year preferred",67.5,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,1.0,0.1761,49.0,1.0,0.0
+CAND_113,Data Analyst,Partially Suitable::low_exp,"Skills: Structured Query Language, Python, MS Excel, Snowflake
+
+Projects:
+- Built an end-to-end MySQL and Python3 pipeline to solve a real-world Data Analyst workflow.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python3
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+- Snowflake
+
+Experience:
+- 1.0 year preferred",66.4,Sufficient information,Partially Suitable,1.0,0.2125,0.4286,0.0,0.4286,0.42,0.58,1.0,0.0812,45.0,1.0,0.0
+CAND_114,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python Programming, Machine Learning, Scikit-learn, Pandas, NLP
+
+Projects:
+- Implemented a capstone system applying Python and Python to automate reporting and improve reliability.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python3
+- ML
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- SQL
+
+Experience:
+- 6 months preferred",63.2,Sufficient information,Unsuitable,0.71,0.2833,0.125,0.0,0.375,1.0,0.0,1.0,0.0627,36.0,1.0,0.0
+CAND_115,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python, Fastapi, PostgreSQL, APIs, Docker Containers, Polars
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python Programming and Fastapi.
+- Applied MySQL, REST APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Pytest.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",74.0,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.1361,55.0,1.0,0.0
+CAND_116,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TypeScript, JS
+
+Projects:
+- Implemented a capstone system applying TS and TS to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Html in any project.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",1.9,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0606,47.0,1.0,2.0
+CAND_117,Data Engineer,Unsuitable::wrong_domain,"Skills: PostgreSQL, Python Programming, Excel, PowerBI, LangGraph
+
+Projects:
+- Developed a production-style project using MySQL, Python Programming, and Excel with documented evaluation metrics.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- SQL
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",33.2,Sufficient information,Unsuitable,0.5,0.0,0.2857,0.0,0.7143,0.0,1.5,1.0,0.0661,44.0,1.0,0.0
+CAND_118,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CICD, Looker
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Python.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.3024,57.0,1.0,1.0
+CAND_119,Business Intelligence Analyst,Unsuitable::minimal,"Skills: PostgreSQL
+
+Projects:
+- Implemented a capstone system applying MySQL and MySQL to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",18.5,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0289,29.0,1.0,0.0
+CAND_120,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python Programming, NLP","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- Natural Language Processing
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",20.0,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.1041,6.0,0.0,0.0
+CAND_121,Data Analyst,Suitable::standard,"Skills: SQL, Python3, MS Excel, Statistics, PowerBI, LangGraph
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging PostgreSQL and Python3.
+- Applied MS Excel, Statistics, MS Power BI in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Analyst deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python3
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",84.3,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,1.0,0.0,1.0,0.1006,50.0,1.0,0.0
+CAND_122,Machine Learning Intern,Suitable::standard,"Skills: Python3, Machine Learning, Scikit-learn, Pandas, PostgreSQL, Natural Language Processing, Deep Learning
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python3 and ML.
+- Applied Scikit-learn, Pandas, SQL, NLP in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- MySQL
+
+Experience:
+- 6 months preferred",82.3,Sufficient information,Suitable,0.8,0.95,0.75,0.0,0.125,1.0,0.0,1.0,0.2321,56.0,1.0,0.0
+CAND_123,Backend Developer,Suitable::standard,"Skills: Python Programming, Fastapi, PostgreSQL, RESTful API, Docker, Unit Testing, Polars
+
+Projects:
+- Built an end-to-end Python Programming and Fastapi pipeline to solve a real-world Backend Developer workflow.
+- Applied MySQL, APIs, Docker Containers, Pytest in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Backend Developer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- MySQL
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Pytest
+- Polars
+
+Experience:
+- 1.0 year required",85.8,Sufficient information,Suitable,1.0,0.7125,0.75,0.0,0.125,1.0,0.0,1.0,0.1563,59.0,1.0,0.0
+CAND_124,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, ReactJS, Html, TypeScript, Git
+
+Projects:
+- Designed and tested a modular Frontend Developer application leveraging JS and React.js.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Unit Testing
+- Supabase
+
+Experience:
+- 1.0 year preferred",66.8,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,1.0,0.1007,46.0,1.0,0.0
+CAND_125,Data Engineer,Partially Suitable::low_exp,"Skills: Python, SQL, ETL, PySpark
+
+Projects:
+- Built an end-to-end Python Programming and Structured Query Language pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL Pipelines, Apache Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- MySQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",62.1,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.1257,48.0,1.0,0.0
+CAND_126,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Unit Testing, Selenium, Git, CI/CD
+
+Projects:
+- Built an end-to-end Python Programming and Python Programming pipeline to solve a real-world QA Automation Engineer workflow.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- Bachelor's in Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",64.3,Sufficient information,Unsuitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.118,41.0,1.0,0.0
+CAND_127,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: Structured Query Language, MS Power BI, Data Visualization, Tableau, GraphQL
+
+Projects:
+- Implemented a capstone system applying PostgreSQL and Power BI to automate reporting and improve reliability.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Statistics.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",74.6,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.1979,59.0,1.0,0.0
+CAND_128,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python Programming
+
+Projects:
+- Built an end-to-end Pytorch and Pytorch pipeline to solve a real-world GenAI & NLP Engineer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Master's in Data Analytics
+
+Note: I have never worked with Natural Language Processing in any project.
+Note: I have never worked with LLMs in any project.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",42.8,Sufficient information,Unsuitable,0.7125,0.3333,0.4286,0.1429,0.2857,0.0,1.0,1.0,0.1536,58.0,1.0,1.0
+CAND_129,Data Analyst,Unsuitable::wrong_domain,"Skills: JavaScript, ReactJS, Html, TypeScript
+
+Projects:
+- Implemented a capstone system applying JS and React to automate reporting and improve reliability.
+- Applied Html in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",1.3,Sufficient information,Unsuitable,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.5,0.0161,42.0,1.0,0.0
+CAND_130,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing, dbt
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Python.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- PostgreSQL
+
+Experience:
+- 6 months preferred",23.3,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.3492,53.0,1.0,1.0
+CAND_131,Backend Developer,Unsuitable::minimal,"Skills: Python3
+
+Projects:
+- Developed a production-style project using Python, Python, and Python with documented evaluation metrics.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- PostgreSQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",16.4,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0257,32.0,1.0,0.0
+CAND_132,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JavaScript, ReactJS","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year preferred",19.1,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0,5.0,0.0,0.0
+CAND_133,Data Engineer,Suitable::standard,"Skills: Python3, SQL, ETL, Apache Spark, Airflow, Docker Containers, AWS
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python3 and MySQL.
+- Applied ETL, PySpark, Airflow, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 2.5 years experience working on Data Engineer deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- PostgreSQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",90.4,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,1.0,0.0,1.0,0.1401,51.0,1.0,0.0
+CAND_134,QA Automation Engineer,Suitable::standard,"Skills: Python Programming, Pytest, Selenium, Git, CI/CD, Docker, APIs
+
+Projects:
+- Built an end-to-end Python Programming and Automated Testing pipeline to solve a real-world QA Automation Engineer workflow.
+- Applied Selenium, Git, CI/CD, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",76.0,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,0.0,1.0,1.0,0.1992,62.0,1.0,0.0
+CAND_135,Business Intelligence Analyst,Suitable::standard,"Skills: MySQL, Power BI, Data Visualization, Tableau, Statistics, MS Excel, dbt
+
+Projects:
+- Developed a production-style project using Structured Query Language, PowerBI, and Data Visualization with documented evaluation metrics.
+- Applied Data Visualization, Tableau, Statistics in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",76.0,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,0.0,1.0,1.0,0.2008,58.0,1.0,0.0
+CAND_136,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python, NLP, Pytorch, Fastapi
+
+Projects:
+- Designed and tested a modular GenAI & NLP Engineer application leveraging Python3 and Natural Language Processing.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- M.Tech in AI & Data Science","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- Polars
+
+Experience:
+- 1.0 year preferred",67.3,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,1.0,0.1561,48.0,1.0,0.0
+CAND_137,Data Analyst,Partially Suitable::low_exp,"Skills: Structured Query Language, Python3, MS Excel, Snowflake
+
+Projects:
+- Developed a production-style project using SQL, Python3, and MS Excel with documented evaluation metrics.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistics
+- Looker
+
+Experience:
+- 1.0 year preferred",62.6,Sufficient information,Partially Suitable,1.0,0.0,0.4286,0.0,0.5714,0.42,0.58,1.0,0.1295,43.0,1.0,0.0
+CAND_138,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python, ML, sklearn, Pandas, NLP
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python3 and Python3.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- MySQL
+
+Experience:
+- 6 months preferred",65.5,Sufficient information,Partially Suitable,0.74,0.2833,0.25,0.0,0.375,1.0,0.0,1.0,0.1497,33.0,1.0,0.0
+CAND_139,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python Programming, Fastapi, MySQL, RESTful API, Docker Containers, Snowflake
+
+Projects:
+- Built an end-to-end Python and Fastapi pipeline to solve a real-world Backend Developer workflow.
+- Applied PostgreSQL, REST APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology
+
+Note: I have never worked with Unit Testing in any project.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- SQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Pytest
+
+Experience:
+- 1.0 year required",73.8,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.115,65.0,1.0,0.0
+CAND_140,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TypeScript, JavaScript
+
+Projects:
+- Designed and tested a modular Frontend Developer application leveraging TypeScript and TypeScript.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Html.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",2.1,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.1117,45.0,1.0,2.0
+CAND_141,Data Engineer,Unsuitable::wrong_domain,"Skills: Python3, NLP, Large Language Models, Pytorch
+
+Projects:
+- Built an end-to-end Python and NLP pipeline to solve a real-world Data Engineer workflow.
+- Applied LLMs in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- Structured Query Language
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",16.6,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.5,1.0,0.0695,49.0,1.0,0.0
+CAND_142,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CI/CD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: I have never worked with Python Programming in any project.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.3221,60.0,1.0,1.0
+CAND_143,Business Intelligence Analyst,Unsuitable::minimal,"Skills: MySQL
+
+Projects:
+- Developed a production-style project using Structured Query Language, Structured Query Language, and Structured Query Language with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",18.5,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0208,36.0,1.0,0.0
+CAND_144,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python Programming, Natural Language Processing","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",19.5,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0476,8.0,0.0,0.0
+CAND_145,Data Analyst,Suitable::standard,"Skills: MySQL, Python, MS Excel, Tableau, Statistical Analysis, MS Power BI
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging PostgreSQL and Python3.
+- Applied MS Excel, Tableau, Statistics in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Data Analyst deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python3
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",75.4,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,0.0,1.0,1.0,0.1416,51.0,1.0,0.0
+CAND_146,Machine Learning Intern,Suitable::standard,"Skills: Python3, ML, sklearn, Pandas, Deep Learning, Natural Language Processing
+
+Projects:
+- Developed a production-style project using Python Programming, ML, and Scikit-learn with documented evaluation metrics.
+- Applied sklearn, Pandas, Deep Learning, Natural Language Processing in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- Structured Query Language
+
+Experience:
+- 6 months preferred",76.1,Sufficient information,Suitable,0.8,0.6667,0.75,0.0,0.25,1.0,0.0,1.0,0.1811,58.0,1.0,0.0
+CAND_147,Backend Developer,Suitable::standard,"Skills: Python Programming, Fastapi, Structured Query Language, RESTful API, Pytest, Docker Containers
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python Programming and Fastapi.
+- Applied PostgreSQL, REST APIs, Automated Testing, Docker in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Backend Developer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- PostgreSQL
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",69.8,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.0,1.0,0.1478,55.0,1.0,0.0
+CAND_148,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, React.js, Html, TS, Git
+
+Projects:
+- Implemented a capstone system applying JavaScript and React to automate reporting and improve reliability.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+- Polars
+
+Experience:
+- 1.0 year preferred",66.9,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,1.0,0.112,49.0,1.0,0.0
+CAND_149,Data Engineer,Partially Suitable::low_exp,"Skills: Python3, Structured Query Language, ETL, PySpark
+
+Projects:
+- Built an end-to-end Python and Structured Query Language pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL, Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",61.6,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.0783,47.0,1.0,0.0
+CAND_150,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python Programming, Automated Testing, Selenium, Git, CI/CD
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python and Python.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.E. Information Technology","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",64.5,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.1404,35.0,1.0,0.0
+CAND_151,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: PostgreSQL, PowerBI, Data Visualization, Tableau, dbt
+
+Projects:
+- Implemented a capstone system applying SQL and MS Power BI to automate reporting and improve reliability.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Statistical Analysis.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- MySQL
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",73.8,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.1124,57.0,1.0,0.0
+CAND_152,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python Programming
+
+Projects:
+- Designed and tested a modular GenAI & NLP Engineer application leveraging Pytorch and Pytorch.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- M.Sc. Computer Science
+
+Note: I have never worked with NLP in any project.
+Note: Currently have no experience in Large Language Models.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- Polars
+
+Experience:
+- 1.0 year preferred",41.6,Sufficient information,Unsuitable,0.7125,0.25,0.375,0.125,0.375,0.0,1.0,1.0,0.2085,52.0,1.0,1.0
+CAND_153,Data Analyst,Unsuitable::wrong_domain,"Skills: JavaScript, React, Html, TS
+
+Projects:
+- Implemented a capstone system applying JavaScript and React to automate reporting and improve reliability.
+- Applied Html in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python Programming
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",2.5,Sufficient information,Unsuitable,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0164,41.0,1.0,0.0
+CAND_154,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing, LangGraph
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Python.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- DL
+- Structured Query Language
+
+Experience:
+- 6 months preferred",22.7,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.2628,53.0,1.0,1.0
+CAND_155,Backend Developer,Unsuitable::minimal,"Skills: Python
+
+Projects:
+- Implemented a capstone system applying Python and Python to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- Structured Query Language
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Automated Testing
+- GraphQL
+
+Experience:
+- 1.0 year required",16.3,Sufficient information,Unsuitable,0.25,0.0,0.125,0.0,0.875,0.0,1.0,1.0,0.0173,30.0,1.0,0.0
+CAND_156,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JavaScript, ReactJS","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",19.3,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0227,5.0,0.0,0.0
+CAND_157,Data Engineer,Suitable::standard,"Skills: Python3, MySQL, ETL, Spark, Amazon Web Services, Docker, Airflow
+
+Projects:
+- Built an end-to-end Python Programming and Structured Query Language pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL, PySpark, Amazon Web Services, Docker in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Data Engineer deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- MySQL
+- ETL Pipelines
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",76.1,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,0.0,1.5,1.0,0.213,60.0,1.0,0.0
+CAND_158,QA Automation Engineer,Suitable::standard,"Skills: Python, Pytest, Selenium, Git, Docker, CICD, Looker
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Pytest.
+- Applied Selenium, Git, Docker, CI/CD in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.E. Information Technology","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",70.1,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.0,1.0,0.1789,52.0,1.0,0.0
+CAND_159,Business Intelligence Analyst,Suitable::standard,"Skills: SQL, PowerBI, Data Visualization, Statistics, Tableau, Polars
+
+Projects:
+- Developed a production-style project using Structured Query Language, MS Power BI, and Data Visualization with documented evaluation metrics.
+- Applied Data Visualization, Statistics, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",85.2,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,1.0,0.0,1.0,0.1885,57.0,1.0,0.0
+CAND_160,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python Programming, Natural Language Processing, Pytorch, Fastapi
+
+Projects:
+- Implemented a capstone system applying Python and NLP to automate reporting and improve reliability.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- GraphQL
+
+Experience:
+- 1.0 year preferred",50.7,Sufficient information,Suitable,0.5,0.5,0.5,0.0,0.5,0.8,0.2,0.5,0.1204,48.0,1.0,0.0
+CAND_161,Data Analyst,Partially Suitable::low_exp,"Skills: PostgreSQL, Python, MS Excel
+
+Projects:
+- Implemented a capstone system applying Structured Query Language and Python Programming to automate reporting and improve reliability.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- SQL
+- Python Programming
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",62.1,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,1.0,0.0762,42.0,1.0,0.0
+CAND_162,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python3, ML, Scikit-learn, Pandas, NLP
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python3 and Python3.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- ML
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- SQL
+
+Experience:
+- 6 months preferred",65.4,Sufficient information,Partially Suitable,0.74,0.2833,0.25,0.0,0.375,1.0,0.0,1.0,0.1454,34.0,1.0,0.0
+CAND_163,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python3, Fastapi, SQL, RESTful API, Docker
+
+Projects:
+- Developed a production-style project using Python, Fastapi, and Structured Query Language with documented evaluation metrics.
+- Applied SQL, RESTful API in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Automated Testing.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- RESTful API
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",73.8,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.112,59.0,1.0,0.0
+CAND_164,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TS, JavaScript
+
+Projects:
+- Built an end-to-end TS and TS pipeline to solve a real-world Frontend Developer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Html in any project.
+Note: I have never worked with Css in any project.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Pytest
+- GraphQL
+
+Experience:
+- 1.0 year preferred",1.2,Sufficient information,Unsuitable,0.2125,0.25,0.125,0.25,0.5,0.0,1.0,1.0,0.0694,53.0,1.0,2.0
+CAND_165,Data Engineer,Unsuitable::wrong_domain,"Skills: JavaScript, React, Html, TS
+
+Projects:
+- Built an end-to-end JavaScript and ReactJS pipeline to solve a real-world Data Engineer workflow.
+- Applied Html in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- SQL
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",2.6,Sufficient information,Unsuitable,0.0,0.0,0.0,0.0,1.0,0.0,1.5,1.0,0.0506,47.0,1.0,0.0
+CAND_166,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CICD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Python Programming.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- RESTful API
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.3054,57.0,1.0,1.0
+CAND_167,Business Intelligence Analyst,Unsuitable::minimal,"Skills: SQL
+
+Projects:
+- Designed and tested a modular Business Intelligence Analyst application leveraging Structured Query Language and Structured Query Language.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",18.8,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,0.5,0.0756,35.0,1.0,0.0
+CAND_168,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python, Natural Language Processing","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- Supabase
+
+Experience:
+- 1.0 year preferred",19.4,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.75,0.0,1.0,0.0,0.036,7.0,0.0,0.0
+CAND_169,Data Analyst,Suitable::standard,"Skills: SQL, Python, MS Excel, Statistical Analysis, Tableau, Power BI
+
+Projects:
+- Implemented a capstone system applying MySQL and Python3 to automate reporting and improve reliability.
+- Applied Excel, Statistical Analysis, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Analyst deliverables.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- Structured Query Language
+- Python
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+- Snowflake
+
+Experience:
+- 1.0 year preferred",85.4,Sufficient information,Suitable,1.0,0.7125,0.7143,0.0,0.1429,1.0,0.0,1.0,0.1175,52.0,1.0,0.0
+CAND_170,Machine Learning Intern,Suitable::standard,"Skills: Python Programming, Machine Learning, Scikit-learn, Pandas, Structured Query Language, NLP
+
+Projects:
+- Designed and tested a modular Machine Learning Intern application leveraging Python3 and ML.
+- Applied sklearn, Pandas, MySQL, NLP in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.Sc. Data Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- Structured Query Language
+
+Experience:
+- 6 months preferred",77.4,Sufficient information,Suitable,0.8,0.6667,0.75,0.0,0.25,1.0,0.0,1.0,0.3023,54.0,1.0,0.0
+CAND_171,Backend Developer,Suitable::standard,"Skills: Python, Fastapi, Structured Query Language, REST APIs, Git, Unit Testing, Docker Containers, Looker
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python3 and Fastapi.
+- Applied PostgreSQL, RESTful API, Git, Pytest in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Backend Developer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- SQL
+- REST APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Pytest
+- LangGraph
+
+Experience:
+- 1.0 year required",86.0,Sufficient information,Suitable,1.0,0.7125,0.75,0.0,0.125,1.0,0.0,1.0,0.1744,56.0,1.0,0.0
+CAND_172,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, ReactJS, Html, TS, Git
+
+Projects:
+- Developed a production-style project using JS, React, and Html with documented evaluation metrics.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",70.1,Sufficient information,Partially Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.1006,47.0,1.0,0.0
+CAND_173,Data Engineer,Partially Suitable::low_exp,"Skills: Python3, SQL, ETL Pipelines, Spark
+
+Projects:
+- Implemented a capstone system applying Python3 and SQL to automate reporting and improve reliability.
+- Applied ETL Pipelines, Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- MySQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",61.5,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.072,43.0,1.0,0.0
+CAND_174,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Automated Testing, Selenium, Git, CI/CD
+
+Projects:
+- Implemented a capstone system applying Python Programming and Python Programming to automate reporting and improve reliability.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- APIs
+- Docker
+- dbt
+
+Experience:
+- 1.0 year preferred",62.4,Sufficient information,Partially Suitable,0.8875,0.2125,0.125,0.0,0.375,0.5,0.5,1.0,0.0678,38.0,1.0,0.0
+CAND_175,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: MySQL, PowerBI, Data Visualization, Tableau
+
+Projects:
+- Built an end-to-end Structured Query Language and MS Power BI pipeline to solve a real-world Business Intelligence Analyst workflow.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Statistics in any project.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",74.3,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.1649,64.0,1.0,0.0
+CAND_176,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python
+
+Projects:
+- Implemented a capstone system applying Pytorch and Pytorch to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- M.Tech in AI & Data Science
+
+Note: Currently have no experience in NLP.
+Note: Currently have no experience in LLMs.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",1.9,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0615,46.0,1.0,2.0
+CAND_177,Data Analyst,Unsuitable::wrong_domain,"Skills: Python3, Fastapi, Structured Query Language, Docker, dbt
+
+Projects:
+- Implemented a capstone system applying Python Programming and Fastapi to automate reporting and improve reliability.
+- Applied SQL in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- Structured Query Language
+- Python Programming
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",35.9,Sufficient information,Unsuitable,0.6667,0.0,0.3333,0.0,0.6667,0.0,1.0,0.5,0.0894,45.0,1.0,0.0
+CAND_178,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing, GraphQL
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Python in any project.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- DL
+- MySQL
+
+Experience:
+- 6 months preferred",23.3,Sufficient information,Unsuitable,0.37,0.2833,0.125,0.125,0.5,0.0,0.5,1.0,0.3397,56.0,1.0,1.0
+CAND_179,Backend Developer,Unsuitable::minimal,"Skills: Python Programming
+
+Projects:
+- Developed a production-style project using Python, Python, and Python with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- PostgreSQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",16.3,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0164,31.0,1.0,0.0
+CAND_180,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JavaScript, ReactJS","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",19.3,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.022,5.0,0.0,0.0
+CAND_181,Data Engineer,Suitable::standard,"Skills: Python Programming, Structured Query Language, ETL Pipelines, PySpark, Docker Containers, Amazon Web Services
+
+Projects:
+- Built an end-to-end Python and SQL pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL Pipelines, PySpark, Docker Containers, Amazon Web Services in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Engineer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- Structured Query Language
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",85.3,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,1.0,0.0,1.0,0.1938,63.0,1.0,0.0
+CAND_182,QA Automation Engineer,Suitable::standard,"Skills: Python, Automated Testing, Selenium, Git, RESTful API, Docker Containers, GraphQL
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Unit Testing.
+- Applied Selenium, Git, REST APIs, Docker in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",70.9,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.0,1.0,0.2553,56.0,1.0,0.0
+CAND_183,Business Intelligence Analyst,Suitable::standard,"Skills: SQL, PowerBI, Data Visualization, Excel, Statistics
+
+Projects:
+- Built an end-to-end PostgreSQL and MS Power BI pipeline to solve a real-world Business Intelligence Analyst workflow.
+- Applied Data Visualization, MS Excel, Statistics in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",85.6,Sufficient information,Suitable,1.0,0.6667,0.8333,0.0,0.1667,1.0,0.0,1.0,0.2223,57.0,1.0,0.0
+CAND_184,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python3, Natural Language Processing, Pytorch, Fastapi
+
+Projects:
+- Developed a production-style project using Python3, NLP, and Pytorch with documented evaluation metrics.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Master's in Data Analytics","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- Natural Language Processing
+- LLMs
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",59.5,Sufficient information,Partially Suitable,0.5,0.6667,0.5714,0.0,0.4286,0.8,0.2,1.0,0.1628,48.0,1.0,0.0
+CAND_185,Data Analyst,Partially Suitable::low_exp,"Skills: MySQL, Python, MS Excel, Polars
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging MySQL and Python Programming.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",62.1,Sufficient information,Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,1.0,0.0839,39.0,1.0,0.0
+CAND_186,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python Programming, ML, sklearn, Pandas, NLP
+
+Projects:
+- Built an end-to-end Python and Python pipeline to solve a real-world Machine Learning Intern workflow.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- DL
+- PostgreSQL
+
+Experience:
+- 6 months preferred",65.6,Sufficient information,Partially Suitable,0.74,0.2833,0.25,0.0,0.375,1.0,0.0,1.0,0.1646,39.0,1.0,0.0
+CAND_187,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python3, Fastapi, SQL, RESTful API, Docker
+
+Projects:
+- Developed a production-style project using Python, Fastapi, and MySQL with documented evaluation metrics.
+- Applied MySQL, REST APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology
+
+Note: Currently have no experience in Unit Testing.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- PostgreSQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+- LangGraph
+
+Experience:
+- 1.0 year required",71.9,Sufficient information,Partially Suitable,1.0,0.2125,0.5,0.125,0.25,0.8,0.2,1.0,0.0666,56.0,1.0,0.0
+CAND_188,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TS, JavaScript
+
+Projects:
+- Developed a production-style project using TypeScript, TypeScript, and TypeScript with documented evaluation metrics.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Html.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+- Polars
+
+Experience:
+- 1.0 year preferred",1.2,Sufficient information,Unsuitable,0.2125,0.25,0.125,0.25,0.5,0.0,1.0,1.0,0.0662,45.0,1.0,2.0
+CAND_189,Data Engineer,Unsuitable::wrong_domain,"Skills: PostgreSQL, MS Power BI, Data Visualization, Tableau
+
+Projects:
+- Implemented a capstone system applying Structured Query Language and Power BI to automate reporting and improve reliability.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- Structured Query Language
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",16.6,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.5,1.0,0.0761,48.0,1.0,0.0
+CAND_190,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CICD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Python Programming in any project.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.287,62.0,1.0,1.0
+CAND_191,Business Intelligence Analyst,Unsuitable::minimal,"Skills: PostgreSQL, Looker
+
+Projects:
+- Built an end-to-end Structured Query Language and Structured Query Language pipeline to solve a real-world Business Intelligence Analyst workflow.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistics
+
+Experience:
+- 1.0 year preferred",22.1,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,1.0,0.0652,41.0,1.0,0.0
+CAND_192,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python3, Natural Language Processing","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+
+Experience:
+- 1.0 year preferred",20.2,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.1282,7.0,0.0,0.0
+CAND_193,Data Analyst,Suitable::standard,"Skills: PostgreSQL, Python, MS Excel, Statistics, MS Power BI, Tableau
+
+Projects:
+- Implemented a capstone system applying Structured Query Language and Python3 to automate reporting and improve reliability.
+- Applied MS Excel, Statistics, MS Power BI in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Data Analyst deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",91.1,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,1.0,0.0,1.0,0.2071,56.0,1.0,0.0
+CAND_194,Machine Learning Intern,Suitable::standard,"Skills: Python3, Machine Learning, Scikit-learn, Pandas, DL, SQL
+
+Projects:
+- Implemented a capstone system applying Python3 and ML to automate reporting and improve reliability.
+- Applied Scikit-learn, Pandas, Deep Learning, Structured Query Language in a team analytics and engineering project.
+
+Experience:
+- 1.5 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- DL
+- Structured Query Language
+- Polars
+
+Experience:
+- 6 months preferred",72.8,Sufficient information,Suitable,0.8,0.5,0.6667,0.0,0.3333,1.0,0.0,1.0,0.1843,56.0,1.0,0.0
+CAND_195,Backend Developer,Suitable::standard,"Skills: Python3, Fastapi, SQL, REST APIs, Git, Pytest, Docker
+
+Projects:
+- Implemented a capstone system applying Python3 and Fastapi to automate reporting and improve reliability.
+- Applied MySQL, REST APIs, Git, Pytest in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Backend Developer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Pytest
+
+Experience:
+- 1.0 year required",75.7,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,0.0,1.0,1.0,0.1701,52.0,1.0,0.0
+CAND_196,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, React, Html, TypeScript, Git
+
+Projects:
+- Designed and tested a modular Frontend Developer application leveraging JavaScript and ReactJS.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",70.0,Sufficient information,Partially Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.0881,45.0,1.0,0.0
+CAND_197,Data Engineer,Partially Suitable::low_exp,"Skills: Python Programming, SQL, ETL, PySpark, Supabase
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python Programming and MySQL.
+- Applied ETL Pipelines, PySpark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- Structured Query Language
+- ETL
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",61.7,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.0921,43.0,1.0,0.0
+CAND_198,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python Programming, Unit Testing, Selenium, Git, CICD
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python Programming and Python Programming.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",64.1,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.096,36.0,1.0,0.0
+CAND_199,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: PostgreSQL, Power BI, Data Visualization, Tableau
+
+Projects:
+- Built an end-to-end SQL and Power BI pipeline to solve a real-world Business Intelligence Analyst workflow.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Statistics.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+- dbt
+
+Experience:
+- 1.0 year preferred",67.9,Sufficient information,Partially Suitable,1.0,0.2125,0.4286,0.1429,0.2857,0.8,0.2,0.5,0.1621,59.0,1.0,0.0
+CAND_200,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python3
+
+Projects:
+- Built an end-to-end Pytorch and Pytorch pipeline to solve a real-world GenAI & NLP Engineer workflow.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- M.Tech in AI & Data Science
+
+Note: I have never worked with NLP in any project.
+Note: I have never worked with LLMs in any project.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- dbt
+
+Experience:
+- 1.0 year preferred",40.5,Sufficient information,Unsuitable,0.7125,0.25,0.375,0.125,0.375,0.0,1.0,1.0,0.0935,56.0,1.0,1.0
+CAND_201,Data Analyst,Unsuitable::wrong_domain,"Skills: JS, React.js, Html, TS
+
+Projects:
+- Implemented a capstone system applying JavaScript and ReactJS to automate reporting and improve reliability.
+- Applied Html in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Sc. Data Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python Programming
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+- dbt
+
+Experience:
+- 1.0 year preferred",1.3,Sufficient information,Unsuitable,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.5,0.0222,45.0,1.0,0.0
+CAND_202,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: NLP
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Python Programming in any project.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- PostgreSQL
+- Looker
+
+Experience:
+- 6 months preferred",22.2,Sufficient information,Unsuitable,0.37,0.2125,0.1111,0.1111,0.5556,0.0,0.5,1.0,0.3332,54.0,1.0,1.0
+CAND_203,Backend Developer,Unsuitable::minimal,"Skills: Python3
+
+Projects:
+- Built an end-to-end Python3 and Python3 pipeline to solve a real-world Backend Developer workflow.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- PostgreSQL
+- REST APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+- LangGraph
+
+Experience:
+- 1.0 year required",16.6,Sufficient information,Unsuitable,0.25,0.0,0.125,0.0,0.875,0.0,1.0,1.0,0.08,36.0,1.0,0.0
+CAND_204,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JS, React.js","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",19.5,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0392,6.0,0.0,0.0
+CAND_205,Data Engineer,Suitable::standard,"Skills: Python Programming, Structured Query Language, ETL, Apache Spark, Docker, Amazon Web Services, Supabase
+
+Projects:
+- Designed and tested a modular Data Engineer application leveraging Python Programming and SQL.
+- Applied ETL, Spark, Docker Containers, Amazon Web Services in a team analytics and engineering project.
+
+Experience:
+- 2.5 years experience working on Data Engineer deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- PostgreSQL
+- ETL
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+- LangGraph
+
+Experience:
+- 1.5 year required",81.0,Sufficient information,Suitable,1.0,0.5,0.75,0.0,0.25,1.0,0.0,1.0,0.0999,59.0,1.0,0.0
+CAND_206,QA Automation Engineer,Suitable::standard,"Skills: Python Programming, Unit Testing, Selenium, Git, Docker, APIs, CICD
+
+Projects:
+- Implemented a capstone system applying Python Programming and Automated Testing to automate reporting and improve reliability.
+- Applied Selenium, Git, Docker Containers, APIs in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- REST APIs
+- Docker
+- Polars
+
+Experience:
+- 1.0 year preferred",70.9,Sufficient information,Suitable,1.0,0.7125,0.75,0.0,0.125,0.0,1.0,1.0,0.1625,56.0,1.0,0.0
+CAND_207,Business Intelligence Analyst,Suitable::standard,"Skills: MySQL, PowerBI, Data Visualization, Statistical Analysis, Tableau, LangGraph
+
+Projects:
+- Designed and tested a modular Business Intelligence Analyst application leveraging MySQL and Power BI.
+- Applied Data Visualization, Statistics, Tableau in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.E. Information Technology","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+- dbt
+
+Experience:
+- 1.0 year preferred",61.7,Sufficient information,Suitable,1.0,0.5,0.7143,0.0,0.2857,0.0,1.0,0.5,0.1682,52.0,1.0,0.0
+CAND_208,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python Programming, Natural Language Processing, Pytorch, Fastapi
+
+Projects:
+- Designed and tested a modular GenAI & NLP Engineer application leveraging Python and NLP.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.E. Information Technology","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python3
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker
+- GraphQL
+
+Experience:
+- 1.0 year preferred",62.5,Sufficient information,Partially Suitable,0.75,0.5,0.625,0.0,0.375,0.8,0.2,0.5,0.1721,47.0,1.0,0.0
+CAND_209,Data Analyst,Partially Suitable::low_exp,"Skills: Structured Query Language, Python, Excel, Polars
+
+Projects:
+- Developed a production-style project using Structured Query Language, Python3, and MS Excel with documented evaluation metrics.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- Structured Query Language
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- Power BI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",62.9,Sufficient information,Partially Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,1.0,0.1613,45.0,1.0,0.0
+CAND_210,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python, ML, Scikit-learn, Pandas, NLP
+
+Projects:
+- Built an end-to-end Python Programming and Python Programming pipeline to solve a real-world Machine Learning Intern workflow.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- Bachelor's in Engineering","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- MySQL
+
+Experience:
+- 6 months preferred",65.5,Sufficient information,Partially Suitable,0.74,0.2833,0.25,0.0,0.375,1.0,0.0,1.0,0.15,40.0,1.0,0.0
+CAND_211,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python, Fastapi, SQL, RESTful API, Docker
+
+Projects:
+- Implemented a capstone system applying Python3 and Fastapi to automate reporting and improve reliability.
+- Applied SQL, REST APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Pytest.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- PostgreSQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker Containers
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year required",73.4,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.0721,56.0,1.0,0.0
+CAND_212,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TS, JS
+
+Projects:
+- Implemented a capstone system applying TS and TS to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: I have never worked with Html in any project.
+Note: I have never worked with Css in any project.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TS
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",2.0,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.0757,50.0,1.0,2.0
+CAND_213,Data Engineer,Unsuitable::wrong_domain,"Skills: Python, Natural Language Processing, LLMs, Pytorch
+
+Projects:
+- Developed a production-style project using Python, Natural Language Processing, and LLMs with documented evaluation metrics.
+- Applied LLMs in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- Structured Query Language
+- ETL
+- Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker
+
+Experience:
+- 1.5 year required",16.4,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.5,1.0,0.0261,45.0,1.0,0.0
+CAND_214,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CI/CD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.E. Information Technology
+
+Note: Currently have no experience in Python3.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CICD
+- APIs
+- Docker
+- LangGraph
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2125,0.0,0.125,0.75,0.0,1.0,1.0,0.2724,59.0,1.0,1.0
+CAND_215,Business Intelligence Analyst,Unsuitable::minimal,"Skills: MySQL, Looker
+
+Projects:
+- Designed and tested a modular Business Intelligence Analyst application leveraging PostgreSQL and PostgreSQL.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- Structured Query Language
+- MS Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- MS Excel
+- Statistics
+- GraphQL
+
+Experience:
+- 1.0 year preferred",18.7,Sufficient information,Unsuitable,0.3333,0.0,0.1429,0.0,0.8571,0.0,1.0,0.5,0.0617,33.0,1.0,0.0
+CAND_216,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python, Natural Language Processing","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- Natural Language Processing
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",20.6,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.1743,7.0,0.0,0.0
+CAND_217,Data Analyst,Suitable::standard,"Skills: MySQL, Python Programming, MS Excel, Power BI, Tableau, Statistical Analysis, Looker
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging MySQL and Python3.
+- Applied Excel, PowerBI, Tableau in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Data Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- MySQL
+- Python3
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- PowerBI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",75.8,Sufficient information,Suitable,1.0,0.95,0.8333,0.0,0.0,0.0,1.0,1.0,0.1764,52.0,1.0,0.0
+CAND_218,Machine Learning Intern,Suitable::standard,"Skills: Python Programming, ML, Scikit-learn, Pandas, Natural Language Processing, Structured Query Language, DL, GraphQL
+
+Projects:
+- Developed a production-style project using Python3, Machine Learning, and Scikit-learn with documented evaluation metrics.
+- Applied sklearn, Pandas, Natural Language Processing, Structured Query Language in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Machine Learning Intern deliverables.
+
+Education:
+- B.E. Information Technology","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- NLP
+- Deep Learning
+- PostgreSQL
+
+Experience:
+- 6 months preferred",66.3,Sufficient information,Suitable,0.8,0.95,0.75,0.0,0.125,0.0,0.5,1.0,0.1331,64.0,1.0,0.0
+CAND_219,Backend Developer,Suitable::standard,"Skills: Python3, Fastapi, MySQL, APIs, Git, Pytest, Supabase
+
+Projects:
+- Developed a production-style project using Python, Fastapi, and MySQL with documented evaluation metrics.
+- Applied Structured Query Language, REST APIs, Git, Pytest in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Backend Developer deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- Structured Query Language
+- REST APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",70.0,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.0,1.0,0.1629,53.0,1.0,0.0
+CAND_220,Frontend Developer,Partially Suitable::missing_one_mand,"Skills: JavaScript, React, Html, TS, Git
+
+Projects:
+- Developed a production-style project using JS, React.js, and Html with documented evaluation metrics.
+- Applied Html, TypeScript, Git in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JavaScript
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Automated Testing
+
+Experience:
+- 1.0 year preferred",69.9,Sufficient information,Partially Suitable,0.75,0.6667,0.7143,0.0,0.2857,0.8,0.2,1.0,0.0808,48.0,1.0,0.0
+CAND_221,Data Engineer,Partially Suitable::low_exp,"Skills: Python Programming, MySQL, ETL, Apache Spark
+
+Projects:
+- Implemented a capstone system applying Python and Structured Query Language to automate reporting and improve reliability.
+- Applied ETL, Apache Spark in a team analytics and engineering project.
+
+Experience:
+- 7 months internship experience.
+
+Education:
+- B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- Structured Query Language
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- AWS
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",61.9,Sufficient information,Partially Suitable,1.0,0.0,0.5714,0.0,0.4286,0.3867,0.92,1.0,0.1109,45.0,1.0,0.0
+CAND_222,QA Automation Engineer,Partially Suitable::listed_only,"Skills: Python3, Unit Testing, Selenium, Git, CICD, Supabase
+
+Projects:
+- Built an end-to-end Python Programming and Python Programming pipeline to solve a real-world QA Automation Engineer workflow.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- Bachelor's in Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",64.4,Sufficient information,Partially Suitable,0.8875,0.2833,0.1429,0.0,0.2857,0.5,0.5,1.0,0.1269,41.0,1.0,0.0
+CAND_223,Business Intelligence Analyst,Partially Suitable::explicit_pref_gap,"Skills: PostgreSQL, PowerBI, Data Visualization, Tableau, Looker
+
+Projects:
+- Developed a production-style project using SQL, PowerBI, and Data Visualization with documented evaluation metrics.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Statistical Analysis.","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",74.0,Sufficient information,Partially Suitable,1.0,0.2833,0.5,0.1667,0.1667,0.8,0.2,1.0,0.1292,56.0,1.0,0.0
+CAND_224,GenAI & NLP Engineer,Unsuitable::confirmed_mand_gap,"Skills: Pytorch, Python Programming
+
+Projects:
+- Built an end-to-end Pytorch and Pytorch pipeline to solve a real-world GenAI & NLP Engineer workflow.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Master's in Data Analytics
+
+Note: I have never worked with Natural Language Processing in any project.
+Note: I have never worked with LLMs in any project.","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+
+Experience:
+- 1.0 year preferred",42.5,Sufficient information,Unsuitable,0.7125,0.3333,0.4286,0.1429,0.2857,0.0,1.0,1.0,0.123,61.0,1.0,1.0
+CAND_225,Data Analyst,Unsuitable::wrong_domain,"Skills: MySQL, PowerBI, Data Visualization, Tableau
+
+Projects:
+- Implemented a capstone system applying SQL and Power BI to automate reporting and improve reliability.
+- Applied Data Visualization in a team analytics and engineering project.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- Bachelor's in Engineering","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- PostgreSQL
+- Python3
+- MS Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",27.0,Sufficient information,Unsuitable,0.3333,0.6167,0.3333,0.0,0.5,0.0,1.0,0.5,0.068,47.0,1.0,0.0
+CAND_226,Machine Learning Intern,Unsuitable::buzzword_trap,"Summary: Aspiring Machine Learning Intern interested in Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Skills: Natural Language Processing
+
+Projects:
+- Assisted the Machine Learning Intern team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Python3.","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- MySQL
+- Polars
+
+Experience:
+- 6 months preferred",22.0,Sufficient information,Unsuitable,0.37,0.2125,0.1111,0.1111,0.5556,0.0,0.5,1.0,0.3108,53.0,1.0,1.0
+CAND_227,Backend Developer,Unsuitable::minimal,"Skills: Python Programming
+
+Projects:
+- Designed and tested a modular Backend Developer application leveraging Python Programming and Python Programming.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.E. Information Technology","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",16.6,Sufficient information,Unsuitable,0.25,0.0,0.1429,0.0,0.8571,0.0,1.0,1.0,0.0798,30.0,1.0,0.0
+CAND_228,Frontend Developer,Partially Suitable::sparse,"Candidate Profile
+Skills: JS, React.js","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year preferred",19.5,Insufficient information,Unsuitable,0.425,0.0,0.0,0.0,0.7143,0.0,1.0,0.0,0.0392,6.0,0.0,0.0
+CAND_229,Data Engineer,Suitable::standard,"Skills: Python Programming, SQL, ETL Pipelines, PySpark, Airflow, Docker, LangGraph
+
+Projects:
+- Built an end-to-end Python Programming and PostgreSQL pipeline to solve a real-world Data Engineer workflow.
+- Applied ETL Pipelines, Spark, Airflow, Docker Containers in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on Data Engineer deliverables.
+
+Education:
+- B.E. Information Technology","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+
+Experience:
+- 1.5 year required",70.6,Sufficient information,Suitable,1.0,0.6667,0.8571,0.0,0.1429,0.0,1.5,1.0,0.2221,58.0,1.0,0.0
+CAND_230,QA Automation Engineer,Suitable::standard,"Skills: Python, Automated Testing, Selenium, Git, RESTful API, Docker, CICD, Supabase
+
+Projects:
+- Designed and tested a modular QA Automation Engineer application leveraging Python3 and Pytest.
+- Applied Selenium, Git, REST APIs, Docker in a team analytics and engineering project.
+
+Experience:
+- 2.0 years experience working on QA Automation Engineer deliverables.
+
+Education:
+- Bachelor's in Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",76.1,Sufficient information,Suitable,1.0,0.95,0.8571,0.0,0.0,0.0,1.0,1.0,0.2117,54.0,1.0,0.0
+CAND_231,Business Intelligence Analyst,Suitable::standard,"Skills: PostgreSQL, PowerBI, Data Visualization, Tableau, Excel, Statistical Analysis, Snowflake
+
+Projects:
+- Implemented a capstone system applying SQL and Power BI to automate reporting and improve reliability.
+- Applied Data Visualization, Tableau, MS Excel in a team analytics and engineering project.
+
+Experience:
+- 1.0 years experience working on Business Intelligence Analyst deliverables.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- Power BI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+- Looker
+
+Experience:
+- 1.0 year preferred",71.5,Sufficient information,Suitable,1.0,0.7125,0.7143,0.0,0.1429,0.0,1.0,1.0,0.2205,56.0,1.0,0.0
+CAND_232,GenAI & NLP Engineer,Partially Suitable::missing_one_mand,"Skills: Python, Natural Language Processing, Pytorch, Fastapi, GraphQL
+
+Projects:
+- Developed a production-style project using Python3, NLP, and Pytorch with documented evaluation metrics.
+- Applied Pytorch, Fastapi in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- B.Tech in Computer Science","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python Programming
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+- Snowflake
+
+Experience:
+- 1.0 year preferred",50.5,Sufficient information,Partially Suitable,0.5,0.5,0.5,0.0,0.5,0.8,0.2,0.5,0.1019,49.0,1.0,0.0
+CAND_233,Data Analyst,Partially Suitable::low_exp,"Skills: PostgreSQL, Python, Excel
+
+Projects:
+- Designed and tested a modular Data Analyst application leveraging PostgreSQL and Python3.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- 5 months internship experience.
+
+Education:
+- B.E. Information Technology","Position: Data Analyst
+Overview: Analyze business metrics, write queries, build KPI dashboards, and present insights.
+
+Mandatory:
+- Structured Query Language
+- Python Programming
+- Excel
+- Bachelor's degree required
+
+Preferred:
+- MS Power BI
+- Tableau
+- Statistics
+
+Experience:
+- 1.0 year preferred",57.0,Sufficient information,Suitable,1.0,0.0,0.5,0.0,0.5,0.42,0.58,0.5,0.0695,36.0,1.0,0.0
+CAND_234,Machine Learning Intern,Partially Suitable::listed_only,"Skills: Python Programming, Machine Learning, Scikit-learn, Pandas, Natural Language Processing
+
+Projects:
+- Built an end-to-end Python3 and Python3 pipeline to solve a real-world Machine Learning Intern workflow.
+
+Experience:
+- 6 months internship in software support.
+
+Education:
+- B.Tech in Computer Science","Position: Machine Learning Intern
+Overview: Develop predictive models, perform feature engineering, and evaluate classifiers.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- sklearn
+- Pandas
+- Bachelor's degree required
+
+Preferred:
+- Natural Language Processing
+- Deep Learning
+- MySQL
+
+Experience:
+- 6 months preferred",66.3,Sufficient information,Unsuitable,0.74,0.2833,0.25,0.0,0.375,1.0,0.0,1.0,0.2352,43.0,1.0,0.0
+CAND_235,Backend Developer,Partially Suitable::explicit_pref_gap,"Skills: Python, Fastapi, SQL, RESTful API, Docker Containers
+
+Projects:
+- Developed a production-style project using Python3, Fastapi, and MySQL with documented evaluation metrics.
+- Applied Structured Query Language, APIs in a team analytics and engineering project.
+
+Experience:
+- 0.8 years of relevant project and internship experience.
+
+Education:
+- Bachelor's in Engineering
+
+Note: Currently have no experience in Pytest.","Position: Backend Developer
+Overview: Design scalable backend services, database schemas, and automated API tests.
+
+Mandatory:
+- Python3
+- Fastapi
+- MySQL
+- APIs
+- Bachelor's degree required
+
+Preferred:
+- Docker
+- Git
+- Unit Testing
+
+Experience:
+- 1.0 year required",73.6,Sufficient information,Partially Suitable,1.0,0.2833,0.5714,0.1429,0.1429,0.8,0.2,1.0,0.0934,57.0,1.0,0.0
+CAND_236,Frontend Developer,Unsuitable::confirmed_mand_gap,"Skills: TS, JavaScript
+
+Projects:
+- Implemented a capstone system applying TypeScript and TypeScript to automate reporting and improve reliability.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Sc. Data Science
+
+Note: Currently have no experience in Html.
+Note: Currently have no experience in Css.","Position: Frontend Developer
+Overview: Build responsive user interfaces, reusable UI components, and interactive web apps.
+
+Mandatory:
+- JS
+- ReactJS
+- Html
+- Css
+- Bachelor's degree required
+
+Preferred:
+- TypeScript
+- Git
+- Pytest
+
+Experience:
+- 1.0 year preferred",1.9,Sufficient information,Unsuitable,0.2125,0.3333,0.1429,0.2857,0.4286,0.0,1.0,1.0,0.064,44.0,1.0,2.0
+CAND_237,Data Engineer,Unsuitable::wrong_domain,"Skills: Structured Query Language, Python, Excel, Power BI
+
+Projects:
+- Built an end-to-end SQL and Python Programming pipeline to solve a real-world Data Engineer workflow.
+- Applied Excel in a team analytics and engineering project.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming data pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- MySQL
+- ETL
+- Apache Spark
+- Bachelor's degree required
+
+Preferred:
+- Amazon Web Services
+- Airflow
+- Docker Containers
+- Looker
+
+Experience:
+- 1.5 year required",32.9,Sufficient information,Unsuitable,0.5,0.0,0.25,0.0,0.75,0.0,1.5,1.0,0.0426,49.0,1.0,0.0
+CAND_238,QA Automation Engineer,Unsuitable::buzzword_trap,"Summary: Aspiring QA Automation Engineer interested in Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Skills: CICD
+
+Projects:
+- Assisted the QA Automation Engineer team with documentation, coordination, and status meetings.
+
+Experience:
+- Fresher with no prior industry experience.
+
+Education:
+- B.Tech in Computer Science
+
+Note: Currently have no experience in Python.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Unit Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful API
+- Docker
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.2833,0.0,0.1429,0.7143,0.0,1.0,1.0,0.2857,56.0,1.0,1.0
+CAND_239,Business Intelligence Analyst,Unsuitable::minimal,"Skills: SQL
+
+Projects:
+- Built an end-to-end Structured Query Language and Structured Query Language pipeline to solve a real-world Business Intelligence Analyst workflow.
+
+Experience:
+- 2 years experience in retail operations and customer support.
+
+Education:
+- B.Tech in Computer Science","Position: Business Intelligence Analyst
+Overview: Design executive reporting dashboards and translate stakeholder questions into metrics.
+
+Mandatory:
+- SQL
+- PowerBI
+- Data Visualization
+- Bachelor's degree required
+
+Preferred:
+- Tableau
+- Excel
+- Statistical Analysis
+
+Experience:
+- 1.0 year preferred",22.1,Sufficient information,Unsuitable,0.3333,0.0,0.1667,0.0,0.8333,0.0,1.0,1.0,0.0649,41.0,1.0,0.0
+CAND_240,GenAI & NLP Engineer,Partially Suitable::sparse,"Candidate Profile
+Skills: Python3, NLP","Position: GenAI & NLP Engineer
+Overview: Build retrieval pipelines, evaluate language models, and deploy NLP microservices.
+
+Mandatory:
+- Python
+- NLP
+- Large Language Models
+- Master's degree required
+
+Preferred:
+- Pytorch
+- Fastapi
+- Docker Containers
+- dbt
+
+Experience:
+- 1.0 year preferred",19.6,Insufficient information,Partially Suitable,0.425,0.0,0.0,0.0,0.75,0.0,1.0,0.0,0.0611,5.0,0.0,0.0

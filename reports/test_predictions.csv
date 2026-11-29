@@ -1,0 +1,5455 @@
+sample_id,template_group,target_role,archetype,resume_text,jd_text,matching_score,information_coverage,suitability,core_ml_skill_coverage,technical_evidence_coverage,demonstrated_ml_skill_ratio,listed_ml_skill_ratio,preferred_skill_coverage,confirmed_gap_ratio,unknown_skill_ratio,python_demonstrated,ml_project_evidence,model_training_evidence,model_evaluation_evidence,feature_engineering_evidence,deployment_evidence,data_analysis_evidence,backend_project_evidence,api_development_evidence,database_integration_evidence,version_control_evidence,oop_dsa_evidence,role_relevant_project_count,jd_requires_deployment,jd_requires_ml,jd_is_entry_or_intern,experience_match_ratio,transferable_experience_ratio,unrelated_experience_ratio,experience_evidence_quality,qualification_match,text_similarity,resume_word_count,predicted_suitability
+CAND_004,python_backend_experienced,Python Backend Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- SQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required",92.8,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.2806,68.0,Suitable
+CAND_005,python_backend_experienced,Python Backend Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python3
+- Fastapi
+- SQLite
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required",92.5,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.2515,69.0,Suitable
+CAND_006,python_backend_experienced,Python Backend Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+NovaTech (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Job title: Python Backend Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- PostgreSQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Docker
+- Pytest
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required
+Let me know if you need company details.",87.4,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.5,0.2386,65.0,Suitable
+CAND_013,python_listed_no_projects,Python Backend Developer,python_listed_no_projects,"Skills: Python, Python3, Fastapi, Structured Query Language, REST APIs, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- SQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required",52.7,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.25,0.0,0.0,1.0,1.0,0.0727,36.0,Unsuitable
+CAND_014,python_listed_no_projects,Python Backend Developer,python_listed_no_projects,"Skills: Python, Python3, Fastapi, SQLite, REST APIs, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required",52.7,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.25,0.0,0.0,1.0,1.0,0.0717,34.0,Unsuitable
+CAND_015,python_listed_no_projects,Python Backend Developer,python_listed_no_projects,"Skills: Python, Python3, Fastapi, SQLite, RESTful APIs, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Python Backend Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- Structured Query Language
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Docker
+- Automated Testing
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required
+Let me know if you need company details.",47.9,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.25,0.0,0.0,1.0,0.5,0.0855,37.0,Unsuitable
+CAND_034,cyber_intern_with_python_backend_projects,Python Backend Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+NovaTech (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- PostgreSQL
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required",70.2,Sufficient information,Partially Suitable,1.0,1.0,0.6667,0.2222,0.675,0.0,0.1111,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,0.0,0.0,0.0,0.33,0.0,1.0,1.0,0.1738,85.0,Suitable
+CAND_035,cyber_intern_with_python_backend_projects,Python Backend Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+InsightWorks (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python3
+- Fastapi
+- MySQL
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Unit Tests
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required",69.8,Sufficient information,Partially Suitable,1.0,1.0,0.6667,0.2222,0.675,0.0,0.1111,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,0.0,0.0,0.0,0.33,0.0,1.0,1.0,0.1303,84.0,Suitable
+CAND_036,cyber_intern_with_python_backend_projects,Python Backend Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+NovaTech (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Job title: Python Backend Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python3
+- Fastapi
+- PostgreSQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Docker
+- Unit Tests
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required
+Let me know if you need company details.",64.6,Sufficient information,Partially Suitable,1.0,1.0,0.6667,0.2222,0.675,0.0,0.1111,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,0.0,0.0,0.0,0.33,0.0,1.0,0.5,0.1101,84.0,Suitable
+CAND_046,strong_skills_no_formal_degree,Python Backend Developer,strong_skills_no_formal_degree,"Skills: Python3, Fastapi, MySQL, REST APIs, Git
+
+Projects:
+Production Python Backend Developer Implementation:
+- Built, tested, and deployed a complete Python Backend Developer project using Python3, Fastapi, MySQL, REST APIs, Git.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- SQLite
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Pytest
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required",62.2,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.2243,45.0,Partially Suitable
+CAND_047,strong_skills_no_formal_degree,Python Backend Developer,strong_skills_no_formal_degree,"Skills: Python3, Fastapi, SQL, RESTful APIs, Git
+
+Projects:
+Production Python Backend Developer Implementation:
+- Built, tested, and deployed a complete Python Backend Developer project using Python3, Fastapi, SQL, RESTful APIs, Git.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Pytest
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required",62.8,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.2751,45.0,Partially Suitable
+CAND_048,strong_skills_no_formal_degree,Python Backend Developer,strong_skills_no_formal_degree,"Skills: Python Programming, Fastapi, SQL, RESTful APIs, Git
+
+Projects:
+Production Python Backend Developer Implementation:
+- Built, tested, and deployed a complete Python Backend Developer project using Python Programming, Fastapi, SQL, RESTful APIs, Git.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Job title: Python Backend Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- PostgreSQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Docker
+- Pytest
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required
+Let me know if you need company details.",62.4,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.2352,46.0,Partially Suitable
+CAND_058,explicit_confirmed_gap,Python Backend Developer,explicit_confirmed_gap,"Skills: Docker, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in Fastapi.
+
+Education:
+B.Sc. Data Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- Structured Query Language
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0991,28.0,Unsuitable
+CAND_059,explicit_confirmed_gap,Python Backend Developer,explicit_confirmed_gap,"Skills: Docker, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in Fastapi.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python
+- Fastapi
+- PostgreSQL
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Pytest
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0604,30.0,Unsuitable
+CAND_060,explicit_confirmed_gap,Python Backend Developer,explicit_confirmed_gap,"Skills: Docker, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in Fastapi.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Python Backend Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python3
+- Fastapi
+- MySQL
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Docker
+- Pytest
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0697,31.0,Unsuitable
+CAND_067,low_sim_strong_evidence,Python Backend Developer,low_sim_strong_evidence,"Skills: Python Programming, Fastapi, SQL, REST APIs, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, Fastapi, SQL, REST APIs, Git.
+Experience:
+Python Backend Developer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- MySQL
+- RESTful APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Automated Testing
+- Object-Oriented Programming
+- Data Structures
+
+Experience:
+- 1.0 year required",72.2,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.2243,36.0,Partially Suitable
+CAND_068,low_sim_strong_evidence,Python Backend Developer,low_sim_strong_evidence,"Skills: Python Programming, Fastapi, SQL, RESTful APIs, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, Fastapi, SQL, RESTful APIs, Git.
+Experience:
+Python Backend Developer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Python Backend Developer
+Overview: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python3
+- Fastapi
+- SQLite
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Docker
+- Unit Tests
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required",71.9,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.1914,36.0,Partially Suitable
+CAND_069,low_sim_strong_evidence,Python Backend Developer,low_sim_strong_evidence,"Skills: Python, Fastapi, SQL, RESTful APIs, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python, Fastapi, SQL, RESTful APIs, Git.
+Experience:
+Python Backend Developer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Job title: Python Backend Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Design scalable Python backend services, RESTful APIs, and database integrations.
+
+Mandatory:
+- Python Programming
+- Fastapi
+- PostgreSQL
+- REST APIs
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Docker
+- Pytest
+- OOP
+- Data Structures
+
+Experience:
+- 1.0 year required
+Let me know if you need company details.",66.9,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.5,0.1894,34.0,Partially Suitable
+CAND_076,python_backend_experienced,Junior Python Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- Structured Query Language
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",92.2,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.221,67.0,Suitable
+CAND_077,python_backend_experienced,Junior Python Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+InsightWorks (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Structured Query Language
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",92.2,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2235,65.0,Suitable
+CAND_078,python_backend_experienced,Junior Python Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Vertex Labs (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Job title: Junior Python Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- SQLite
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Nice-to-have:
+- fastapi
+- REST APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",87.1,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.2104,67.0,Suitable
+CAND_085,python_listed_no_projects,Junior Python Developer,python_listed_no_projects,"Skills: Python, Python Programming, Object-Oriented Programming, Data Structures, Algorithms, PostgreSQL
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Structured Query Language
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",50.6,Sufficient information,Partially Suitable,0.7083,0.8333,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,1.0,0.1262,37.0,Suitable
+CAND_086,python_listed_no_projects,Junior Python Developer,python_listed_no_projects,"Skills: Python, Python, Object-Oriented Programming, Data Structures, Algorithms, Structured Query Language
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- Object-Oriented Programming
+- Object-Oriented Programming, Data Structures and Algorithms
+- SQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- RESTful APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",51.3,Sufficient information,Unsuitable,0.7083,0.8333,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,1.0,0.1924,41.0,Suitable
+CAND_087,python_listed_no_projects,Junior Python Developer,python_listed_no_projects,"Skills: Python, Python3, OOP, Data Structures, Algorithms, MySQL
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Job title: Junior Python Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- SQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Nice-to-have:
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",45.2,Sufficient information,Partially Suitable,0.7083,0.8333,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,0.5,0.0823,34.0,Unsuitable
+CAND_106,cyber_intern_with_python_backend_projects,Junior Python Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+InsightWorks (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- MySQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",73.0,Sufficient information,Suitable,0.925,1.0,0.6667,0.3333,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.66,0.0,1.0,1.0,0.1417,85.0,Suitable
+CAND_107,cyber_intern_with_python_backend_projects,Junior Python Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- SQLite
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",73.3,Sufficient information,Suitable,0.925,1.0,0.6667,0.3333,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.66,0.0,1.0,1.0,0.1673,86.0,Suitable
+CAND_108,cyber_intern_with_python_backend_projects,Junior Python Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Junior Python Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- OOP
+- Data Structures
+- Algorithms
+- SQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Nice-to-have:
+- fastapi
+- REST APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",68.1,Sufficient information,Suitable,0.925,1.0,0.6667,0.3333,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.66,0.0,1.0,0.5,0.1493,87.0,Suitable
+CAND_118,strong_skills_no_formal_degree,Junior Python Developer,strong_skills_no_formal_degree,"Skills: Python, Object-Oriented Programming, Data Structures, Algorithms, MySQL, Git
+
+Projects:
+Production Junior Python Developer Implementation:
+- Built, tested, and deployed a complete Junior Python Developer project using Python, Object-Oriented Programming, Data Structures, Algorithms, MySQL, Git.
+
+Experience:
+Junior Python Developer
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Structured Query Language
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",69.8,Limited information,Suitable,1.0,1.0,0.6667,0.0,0.0,0.0,0.3333,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.2331,50.0,Suitable
+CAND_119,strong_skills_no_formal_degree,Junior Python Developer,strong_skills_no_formal_degree,"Skills: Python Programming, OOP, Data Structures, Algorithms, SQLite, Git
+
+Projects:
+Production Junior Python Developer Implementation:
+- Built, tested, and deployed a complete Junior Python Developer project using Python Programming, OOP, Data Structures, Algorithms, SQLite, Git.
+
+Experience:
+Junior Python Developer
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Structured Query Language
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",69.4,Limited information,Suitable,1.0,1.0,0.6667,0.0,0.0,0.0,0.3333,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.1909,49.0,Suitable
+CAND_120,strong_skills_no_formal_degree,Junior Python Developer,strong_skills_no_formal_degree,"Skills: Python3, OOP, Data Structures, Algorithms, MySQL, Git
+
+Projects:
+Production Junior Python Developer Implementation:
+- Built, tested, and deployed a complete Junior Python Developer project using Python3, OOP, Data Structures, Algorithms, MySQL, Git.
+
+Experience:
+Junior Python Developer
+Apex Systems (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Job title: Junior Python Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- PostgreSQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Nice-to-have:
+- fastapi
+- REST APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",69.4,Limited information,Suitable,1.0,1.0,0.6667,0.0,0.0,0.0,0.3333,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.1923,48.0,Suitable
+CAND_130,explicit_confirmed_gap,Junior Python Developer,explicit_confirmed_gap,"Skills: Fastapi, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in Object-Oriented Programming.
+
+Education:
+B.Sc. Data Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- PostgreSQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2833,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.094,30.0,Unsuitable
+CAND_131,explicit_confirmed_gap,Junior Python Developer,explicit_confirmed_gap,"Skills: Fastapi, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python and have no experience in OOP.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- MySQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- RESTful APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2833,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.1252,30.0,Unsuitable
+CAND_132,explicit_confirmed_gap,Junior Python Developer,explicit_confirmed_gap,"Skills: Fastapi, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in OOP.
+
+Education:
+B.Tech in Computer Science","Job title: Junior Python Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- PostgreSQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Nice-to-have:
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2833,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,0.0472,28.0,Unsuitable
+CAND_139,low_sim_strong_evidence,Junior Python Developer,low_sim_strong_evidence,"Skills: Python Programming, Object-Oriented Programming, Data Structures, Algorithms, SQL, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, Object-Oriented Programming, Data Structures, Algorithms, SQL, Git.
+Experience:
+Junior Python Developer (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- OOP
+- Data Structures
+- Algorithms
+- MySQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",71.6,Sufficient information,Suitable,1.0,1.0,0.6667,0.0,0.0,0.0,0.3333,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1609,45.0,Suitable
+CAND_140,low_sim_strong_evidence,Junior Python Developer,low_sim_strong_evidence,"Skills: Python Programming, OOP, Data Structures, Algorithms, MySQL, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, OOP, Data Structures, Algorithms, MySQL, Git.
+Experience:
+Junior Python Developer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Junior Python Developer
+Overview: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python Programming
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- SQL
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Preferred:
+- fastapi
+- RESTful APIs
+- Pytest
+
+Experience:
+- 6 months preferred",72.3,Sufficient information,Suitable,1.0,1.0,0.6667,0.0,0.0,0.0,0.3333,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.234,38.0,Suitable
+CAND_141,low_sim_strong_evidence,Junior Python Developer,low_sim_strong_evidence,"Skills: Python, OOP, Data Structures, Algorithms, SQLite, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python, OOP, Data Structures, Algorithms, SQLite, Git.
+Experience:
+Junior Python Developer (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Job title: Junior Python Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop Python modules, REST APIs, and clean database-backed backend applications.
+
+Mandatory:
+- Python3
+- OOP
+- Data Structures
+- Algorithms
+- Structured Query Language
+- Git
+- Bachelor's degree in Computer Science, Engineering, or a related field (or equivalent practical experience) required
+
+Nice-to-have:
+- fastapi
+- RESTful APIs
+- Pytest
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",66.8,Sufficient information,Suitable,1.0,1.0,0.6667,0.0,0.0,0.0,0.3333,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.1756,37.0,Suitable
+CAND_148,python_backend_experienced,Full Stack Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TS
+- Structured Query Language
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",45.7,Sufficient information,Partially Suitable,0.3333,0.3333,0.5,0.0,0.75,0.0,0.5,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.1068,66.0,Unsuitable
+CAND_149,python_backend_experienced,Full Stack Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python Programming
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TypeScript
+- PostgreSQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",47.7,Sufficient information,Partially Suitable,0.3333,0.3333,0.5,0.0,0.75,0.0,0.5,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1588,69.0,Unsuitable
+CAND_150,python_backend_experienced,Full Stack Developer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+InsightWorks (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Full Stack Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Python Programming
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Nice-to-have:
+- TS
+- SQLite
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",44.2,Sufficient information,Partially Suitable,0.3333,0.3333,0.5,0.0,0.75,0.0,0.5,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.1281,68.0,Unsuitable
+CAND_157,python_listed_no_projects,Full Stack Developer,python_listed_no_projects,"Skills: Python, JS, React.js, Html, Css, Python
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TS
+- Structured Query Language
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",44.5,Sufficient information,Partially Suitable,0.7083,0.8333,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.25,0.0,0.0,1.0,0.75,0.1394,34.0,Unsuitable
+CAND_158,python_listed_no_projects,Full Stack Developer,python_listed_no_projects,"Skills: Python, JS, React.js, Html, Css, Python Programming
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Python
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TypeScript
+- SQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",44.3,Sufficient information,Unsuitable,0.7083,0.8333,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.25,0.0,0.0,1.0,0.75,0.1183,35.0,Unsuitable
+CAND_159,python_listed_no_projects,Full Stack Developer,python_listed_no_projects,"Skills: Python, JS, React, Html, Css, Python3
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Job title: Full Stack Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Python Programming
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Nice-to-have:
+- TS
+- SQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",41.3,Sufficient information,Partially Suitable,0.7083,0.8333,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.25,0.0,0.0,1.0,0.5,0.0654,33.0,Unsuitable
+CAND_178,cyber_intern_with_python_backend_projects,Full Stack Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Python Programming
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TypeScript
+- PostgreSQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",29.0,Sufficient information,Unsuitable,0.3333,0.3333,0.4,0.0,0.5,0.0,0.6,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,0.0,1.0,0.0,0.33,0.0,1.0,1.0,0.1062,88.0,Unsuitable
+CAND_179,cyber_intern_with_python_backend_projects,Full Stack Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+InsightWorks (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Python Programming
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TypeScript
+- PostgreSQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",29.0,Sufficient information,Unsuitable,0.3333,0.3333,0.4,0.0,0.5,0.0,0.6,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,0.0,1.0,0.0,0.33,0.0,1.0,1.0,0.1052,87.0,Unsuitable
+CAND_180,cyber_intern_with_python_backend_projects,Full Stack Developer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+InsightWorks (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Job title: Full Stack Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React
+- Html
+- Css
+- Python Programming
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Nice-to-have:
+- TS
+- SQLite
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",25.5,Sufficient information,Unsuitable,0.3333,0.3333,0.4,0.0,0.5,0.0,0.6,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,0.0,1.0,0.0,0.33,0.0,1.0,0.5,0.0796,84.0,Unsuitable
+CAND_190,strong_skills_no_formal_degree,Full Stack Developer,strong_skills_no_formal_degree,"Skills: JavaScript, React.js, Html, Css, Python Programming, RESTful APIs
+
+Projects:
+Production Full Stack Developer Implementation:
+- Built, tested, and deployed a complete Full Stack Developer project using JavaScript, React.js, Html, Css, Python Programming, RESTful APIs.
+
+Experience:
+Full Stack Developer
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using JS.","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Python Programming
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TypeScript
+- MySQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",62.9,Limited information,Partially Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.2875,50.0,Partially Suitable
+CAND_191,strong_skills_no_formal_degree,Full Stack Developer,strong_skills_no_formal_degree,"Skills: JavaScript, React.js, Html, Css, Python Programming, REST APIs
+
+Projects:
+Production Full Stack Developer Implementation:
+- Built, tested, and deployed a complete Full Stack Developer project using JavaScript, React.js, Html, Css, Python Programming, REST APIs.
+
+Experience:
+Full Stack Developer
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using JS.","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python Programming
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TS
+- Structured Query Language
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",63.0,Limited information,Partially Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.2958,50.0,Partially Suitable
+CAND_192,strong_skills_no_formal_degree,Full Stack Developer,strong_skills_no_formal_degree,"Skills: JavaScript, React, Html, Css, Python3, REST APIs
+
+Projects:
+Production Full Stack Developer Implementation:
+- Built, tested, and deployed a complete Full Stack Developer project using JavaScript, React, Html, Css, Python3, REST APIs.
+
+Experience:
+Full Stack Developer
+InsightWorks (Jan 2023 - Jan 2025)
+- Delivered production features using JavaScript.","Job title: Full Stack Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Python3
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Nice-to-have:
+- TS
+- PostgreSQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",62.1,Limited information,Partially Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.2111,46.0,Partially Suitable
+CAND_202,explicit_confirmed_gap,Full Stack Developer,explicit_confirmed_gap,"Skills: TypeScript, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with JS and have no experience in React.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python3
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TypeScript
+- Structured Query Language
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1,0.2125,0.2,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.1309,30.0,Unsuitable
+CAND_203,explicit_confirmed_gap,Full Stack Developer,explicit_confirmed_gap,"Skills: TypeScript, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with JS and have no experience in React.js.
+
+Education:
+B.Sc. Data Science","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JavaScript
+- React.js
+- Html
+- Css
+- Python3
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TS
+- SQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1,0.2125,0.2,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.75,0.071,28.0,Unsuitable
+CAND_204,explicit_confirmed_gap,Full Stack Developer,explicit_confirmed_gap,"Skills: TS, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with JS and have no experience in React.
+
+Education:
+B.Sc. Data Science","Job title: Full Stack Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React
+- Html
+- Css
+- Python
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Nice-to-have:
+- TS
+- Structured Query Language
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1,0.2125,0.2,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,0.053,27.0,Unsuitable
+CAND_211,low_sim_strong_evidence,Full Stack Developer,low_sim_strong_evidence,"Skills: JavaScript, React.js, Html, Css, Python Programming, REST APIs
+Projects:
+Core Build
+- Implemented and tested deliverables applying JavaScript, React.js, Html, Css, Python Programming, REST APIs.
+Experience:
+Full Stack Developer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python Programming
+- REST APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TS
+- PostgreSQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",70.7,Sufficient information,Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.321,40.0,Partially Suitable
+CAND_212,low_sim_strong_evidence,Full Stack Developer,low_sim_strong_evidence,"Skills: JavaScript, React.js, Html, Css, Python Programming, RESTful APIs
+Projects:
+Core Build
+- Implemented and tested deliverables applying JavaScript, React.js, Html, Css, Python Programming, RESTful APIs.
+Experience:
+Full Stack Developer (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Position: Full Stack Developer
+Overview: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python Programming
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Preferred:
+- TS
+- SQLite
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred",73.5,Sufficient information,Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.3538,41.0,Partially Suitable
+CAND_213,low_sim_strong_evidence,Full Stack Developer,low_sim_strong_evidence,"Skills: JavaScript, React, Html, Css, Python Programming, RESTful APIs
+Projects:
+Core Build
+- Implemented and tested deliverables applying JavaScript, React, Html, Css, Python Programming, RESTful APIs.
+Experience:
+Full Stack Developer (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Job title: Full Stack Developer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build responsive React interfaces and Python RESTful backend APIs.
+
+Mandatory:
+- JS
+- React.js
+- Html
+- Css
+- Python Programming
+- RESTful APIs
+- Bachelor's degree in Computer Science or Engineering required
+
+Nice-to-have:
+- TS
+- PostgreSQL
+- git
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",67.7,Sufficient information,Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.2697,41.0,Partially Suitable
+CAND_220,python_backend_experienced,AI/ML Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+InsightWorks (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Feature Engineering
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- Structured Query Language
+- Model Evaluation
+
+Experience:
+- 6 months preferred",15.2,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0487,68.0,Unsuitable
+CAND_221,python_backend_experienced,AI/ML Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python Programming
+- ML
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- Structured Query Language
+- Model Evaluation
+
+Experience:
+- 6 months preferred",15.2,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0585,68.0,Unsuitable
+CAND_222,python_backend_experienced,AI/ML Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+NovaTech (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Job title: AI/ML Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Nice-to-have:
+- Natural Language Processing
+- rag
+- Structured Query Language
+- Model Evaluation
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",13.0,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,0.5,0.0072,65.0,Unsuitable
+CAND_229,python_listed_no_projects,AI/ML Intern,python_listed_no_projects,"Skills: Python, Python Programming, Machine Learning, Scikit-learn, Pandas, Feature Eng
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- MySQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred",57.2,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.5,0.0,0.0,1.0,1.0,0.1442,40.0,Suitable
+CAND_230,python_listed_no_projects,AI/ML Intern,python_listed_no_projects,"Skills: Python, Python3, Machine Learning, sklearn, Pandas, Feature Eng
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Tech in Computer Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- ML
+- Scikit-learn
+- Pandas
+- Feature Engineering
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- SQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred",56.3,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.5,0.0,0.0,1.0,1.0,0.0572,36.0,Unsuitable
+CAND_231,python_listed_no_projects,AI/ML Intern,python_listed_no_projects,"Skills: Python, Python, ML, Scikit-learn, Pandas, Feature Eng
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: AI/ML Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- ML
+- Scikit-learn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Nice-to-have:
+- Natural Language Processing
+- rag
+- PostgreSQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",52.2,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.5,0.0,0.0,1.0,0.5,0.1438,38.0,Unsuitable
+CAND_250,cyber_intern_with_python_backend_projects,AI/ML Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python Programming
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- SQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred",34.3,Sufficient information,Partially Suitable,0.4,0.4,0.4444,0.0,0.5,0.0,0.5556,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,1.0,1.0,0.0,0.66,0.0,1.0,1.0,0.0381,85.0,Unsuitable
+CAND_251,cyber_intern_with_python_backend_projects,AI/ML Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+NovaTech (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- PostgreSQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred",34.3,Sufficient information,Partially Suitable,0.4,0.4,0.4444,0.0,0.5,0.0,0.5556,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,1.0,1.0,0.0,0.66,0.0,1.0,1.0,0.0348,84.0,Unsuitable
+CAND_252,cyber_intern_with_python_backend_projects,AI/ML Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Job title: AI/ML Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Nice-to-have:
+- Natural Language Processing
+- rag
+- PostgreSQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",30.3,Sufficient information,Partially Suitable,0.4,0.4,0.4444,0.0,0.5,0.0,0.5556,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,1.0,1.0,0.0,0.66,0.0,1.0,0.5,0.0378,85.0,Unsuitable
+CAND_262,strong_skills_no_formal_degree,AI/ML Intern,strong_skills_no_formal_degree,"Skills: Python, Machine Learning, Scikit-learn, Pandas, Feature Engineering
+
+Projects:
+Production AI/ML Intern Implementation:
+- Built, tested, and deployed a complete AI/ML Intern project using Python, Machine Learning, Scikit-learn, Pandas, Feature Engineering.
+
+Experience:
+AI/ML Intern
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using Python.","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- ML
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- NLP
+- rag
+- PostgreSQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred",62.0,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.199,48.0,Suitable
+CAND_263,strong_skills_no_formal_degree,AI/ML Intern,strong_skills_no_formal_degree,"Skills: Python Programming, ML, sklearn, Pandas, Feature Engineering
+
+Projects:
+Production AI/ML Intern Implementation:
+- Built, tested, and deployed a complete AI/ML Intern project using Python Programming, ML, sklearn, Pandas, Feature Engineering.
+
+Experience:
+AI/ML Intern
+Vertex Labs (Jan 2023 - Jan 2025)
+- Delivered production features using Python.","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- ML
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- SQLite
+- Model Evaluation
+
+Experience:
+- 6 months preferred",62.6,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.2644,47.0,Suitable
+CAND_264,strong_skills_no_formal_degree,AI/ML Intern,strong_skills_no_formal_degree,"Skills: Python3, Machine Learning, sklearn, Pandas, Feature Engineering
+
+Projects:
+Production AI/ML Intern Implementation:
+- Built, tested, and deployed a complete AI/ML Intern project using Python3, Machine Learning, sklearn, Pandas, Feature Engineering.
+
+Experience:
+AI/ML Intern
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using Python.","Job title: AI/ML Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- ML
+- Scikit-learn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Nice-to-have:
+- Natural Language Processing
+- rag
+- SQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",61.7,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1713,46.0,Suitable
+CAND_274,explicit_confirmed_gap,AI/ML Intern,explicit_confirmed_gap,"Skills: Natural Language Processing, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python and have no experience in ML.
+
+Education:
+B.Tech in Computer Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- Machine Learning
+- Scikit-learn
+- Pandas
+- Feature Engineering
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- SQLite
+- Model Evaluation
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.1081,30.0,Unsuitable
+CAND_275,explicit_confirmed_gap,AI/ML Intern,explicit_confirmed_gap,"Skills: NLP, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python and have no experience in ML.
+
+Education:
+B.Sc. Data Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Engineering
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- SQLite
+- Model Evaluation
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0357,27.0,Unsuitable
+CAND_276,explicit_confirmed_gap,AI/ML Intern,explicit_confirmed_gap,"Skills: NLP, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in ML.
+
+Education:
+B.Sc. Data Science","Job title: AI/ML Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- ML
+- Scikit-learn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Nice-to-have:
+- NLP
+- rag
+- Structured Query Language
+- Model Evaluation
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.5,0.0575,27.0,Unsuitable
+CAND_283,low_sim_strong_evidence,AI/ML Intern,low_sim_strong_evidence,"Skills: Python3, ML, sklearn, Pandas, Feature Eng, Docker, RESTful APIs
+Projects:
+Churn Engine
+- Trained logistic regression classifiers, engineered 24 features, deployed API in Docker, verified 5-fold CV.
+Experience:
+ML Developer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- Natural Language Processing
+- rag
+- SQL
+- Model Evaluation
+
+Experience:
+- 6 months preferred",66.9,Sufficient information,Suitable,0.91,1.0,0.2222,0.3333,0.0,0.0,0.4444,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0914,40.0,Suitable
+CAND_284,low_sim_strong_evidence,AI/ML Intern,low_sim_strong_evidence,"Skills: Python3, ML, sklearn, Pandas, Feature Eng, Docker, RESTful APIs
+Projects:
+Churn Engine
+- Trained logistic regression classifiers, engineered 24 features, deployed API in Docker, verified 5-fold CV.
+Experience:
+ML Developer (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Position: AI/ML Intern
+Overview: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python3
+- ML
+- Scikit-learn
+- Pandas
+- Feature Engineering
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Preferred:
+- NLP
+- rag
+- Structured Query Language
+- Model Evaluation
+
+Experience:
+- 6 months preferred",67.0,Sufficient information,Suitable,0.91,1.0,0.2222,0.3333,0.0,0.0,0.4444,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1002,41.0,Suitable
+CAND_285,low_sim_strong_evidence,AI/ML Intern,low_sim_strong_evidence,"Skills: Python3, ML, sklearn, Pandas, Feature Eng, Docker, RESTful APIs
+Projects:
+Churn Engine
+- Trained logistic regression classifiers, engineered 24 features, deployed API in Docker, verified 5-fold CV.
+Experience:
+ML Developer (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Job title: AI/ML Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Develop predictive ML models, RAG pipelines, and feature engineering workflows.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Pandas
+- Feature Eng
+- Bachelor's degree in Engineering, Computer Science, Statistics, or a related discipline required
+
+Nice-to-have:
+- NLP
+- rag
+- Structured Query Language
+- Model Evaluation
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",61.9,Sufficient information,Suitable,0.91,1.0,0.2222,0.3333,0.0,0.0,0.4444,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,0.5,0.0925,41.0,Suitable
+CAND_292,python_backend_experienced,Machine Learning Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Feature Eng
+- Docker
+- REST APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- Structured Query Language
+
+Experience:
+- 1.5 year required",38.1,Sufficient information,Unsuitable,0.5,0.5,0.4,0.0,0.25,0.0,0.6,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0601,67.0,Unsuitable
+CAND_293,python_backend_experienced,Machine Learning Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+InsightWorks (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Feature Engineering
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- MySQL
+
+Experience:
+- 1.5 year required",38.3,Sufficient information,Unsuitable,0.5,0.5,0.4,0.0,0.25,0.0,0.6,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0795,66.0,Unsuitable
+CAND_294,python_backend_experienced,Machine Learning Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Vertex Labs (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Job title: Machine Learning Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- ML
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Nice-to-have:
+- pytorch
+- AWS
+- Model Evaluation
+- Structured Query Language
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",33.0,Sufficient information,Unsuitable,0.5,0.5,0.4,0.0,0.25,0.0,0.6,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.5,0.0463,66.0,Unsuitable
+CAND_301,python_listed_no_projects,Machine Learning Engineer,python_listed_no_projects,"Skills: Python, Python3, Machine Learning, Scikit-learn, Feature Engineering, Docker
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Feature Engineering
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- SQL
+
+Experience:
+- 1.5 year required",46.4,Sufficient information,Unsuitable,0.7083,0.8333,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.1667,0.0,0.0,1.0,1.0,0.1977,39.0,Unsuitable
+CAND_302,python_listed_no_projects,Machine Learning Engineer,python_listed_no_projects,"Skills: Python, Python3, ML, Scikit-learn, Feature Engineering, Docker
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Tech in Computer Science","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- ML
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- Structured Query Language
+
+Experience:
+- 1.5 year required",45.1,Sufficient information,Unsuitable,0.7083,0.8333,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.1667,0.0,0.0,1.0,1.0,0.0748,36.0,Unsuitable
+CAND_303,python_listed_no_projects,Machine Learning Engineer,python_listed_no_projects,"Skills: Python, Python3, ML, Scikit-learn, Feature Engineering, Docker
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Tech in Computer Science","Job title: Machine Learning Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- ML
+- sklearn
+- Feature Engineering
+- Docker
+- REST APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Nice-to-have:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- PostgreSQL
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",40.2,Sufficient information,Unsuitable,0.7083,0.8333,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.1667,0.0,0.0,1.0,0.5,0.0835,36.0,Unsuitable
+CAND_322,cyber_intern_with_python_backend_projects,Machine Learning Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Apex Systems (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- SQL
+
+Experience:
+- 1.5 year required",38.3,Sufficient information,Partially Suitable,0.5,0.5,0.4,0.0,0.25,0.0,0.6,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,0.22,0.0,1.0,1.0,0.0802,88.0,Unsuitable
+CAND_323,cyber_intern_with_python_backend_projects,Machine Learning Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- Machine Learning
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- PostgreSQL
+
+Experience:
+- 1.5 year required",38.1,Sufficient information,Partially Suitable,0.5,0.5,0.4,0.0,0.25,0.0,0.6,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,0.22,0.0,1.0,1.0,0.0629,88.0,Unsuitable
+CAND_324,cyber_intern_with_python_backend_projects,Machine Learning Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Job title: Machine Learning Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python Programming
+- ML
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Nice-to-have:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- SQL
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",33.0,Sufficient information,Partially Suitable,0.5,0.5,0.4,0.0,0.25,0.0,0.6,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,0.22,0.0,1.0,0.5,0.048,85.0,Partially Suitable
+CAND_334,strong_skills_no_formal_degree,Machine Learning Engineer,strong_skills_no_formal_degree,"Skills: Python Programming, ML, Scikit-learn, Feature Eng, Docker, REST APIs
+
+Projects:
+Production Machine Learning Engineer Implementation:
+- Built, tested, and deployed a complete Machine Learning Engineer project using Python Programming, ML, Scikit-learn, Feature Eng, Docker, REST APIs.
+
+Experience:
+Machine Learning Engineer
+InsightWorks (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- SQL
+
+Experience:
+- 1.5 year required",62.8,Limited information,Partially Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.2825,52.0,Partially Suitable
+CAND_335,strong_skills_no_formal_degree,Machine Learning Engineer,strong_skills_no_formal_degree,"Skills: Python3, Machine Learning, sklearn, Feature Eng, Docker, RESTful APIs
+
+Projects:
+Production Machine Learning Engineer Implementation:
+- Built, tested, and deployed a complete Machine Learning Engineer project using Python3, Machine Learning, sklearn, Feature Eng, Docker, RESTful APIs.
+
+Experience:
+Machine Learning Engineer
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python Programming
+- ML
+- Scikit-learn
+- Feature Engineering
+- Docker
+- REST APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- SQLite
+
+Experience:
+- 1.5 year required",61.5,Limited information,Partially Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.153,51.0,Partially Suitable
+CAND_336,strong_skills_no_formal_degree,Machine Learning Engineer,strong_skills_no_formal_degree,"Skills: Python Programming, Machine Learning, Scikit-learn, Feature Eng, Docker, RESTful APIs
+
+Projects:
+Production Machine Learning Engineer Implementation:
+- Built, tested, and deployed a complete Machine Learning Engineer project using Python Programming, Machine Learning, Scikit-learn, Feature Eng, Docker, RESTful APIs.
+
+Experience:
+Machine Learning Engineer
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Job title: Machine Learning Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- Machine Learning
+- sklearn
+- Feature Eng
+- Docker
+- REST APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Nice-to-have:
+- pytorch
+- AWS
+- Model Evaluation
+- SQLite
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",62.1,Limited information,Partially Suitable,1.0,1.0,0.6,0.0,0.0,0.0,0.4,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.2132,54.0,Partially Suitable
+CAND_346,explicit_confirmed_gap,Machine Learning Engineer,explicit_confirmed_gap,"Skills: Pytorch, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in ML.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Feature Engineering
+- Docker
+- REST APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- Structured Query Language
+
+Experience:
+- 1.5 year required",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1,0.2125,0.2,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.1174,30.0,Unsuitable
+CAND_347,explicit_confirmed_gap,Machine Learning Engineer,explicit_confirmed_gap,"Skills: Pytorch, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in Machine Learning.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- Machine Learning
+- Scikit-learn
+- Feature Engineering
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- SQL
+
+Experience:
+- 1.5 year required",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1,0.2125,0.2,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.1675,31.0,Unsuitable
+CAND_348,explicit_confirmed_gap,Machine Learning Engineer,explicit_confirmed_gap,"Skills: Pytorch, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in Machine Learning.
+
+Education:
+B.Tech in Computer Science","Job title: Machine Learning Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python3
+- Machine Learning
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Nice-to-have:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- PostgreSQL
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1,0.2125,0.2,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0997,29.0,Unsuitable
+CAND_355,low_sim_strong_evidence,Machine Learning Engineer,low_sim_strong_evidence,"Skills: Python3, ML, sklearn, Pandas, Feature Eng, Docker, RESTful APIs
+Projects:
+Churn Engine
+- Trained logistic regression classifiers, engineered 24 features, deployed API in Docker, verified 5-fold CV.
+Experience:
+ML Developer (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- ML
+- sklearn
+- Feature Eng
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- AWS
+- Model Evaluation
+- PostgreSQL
+
+Experience:
+- 1.5 year required",67.6,Sufficient information,Suitable,0.925,1.0,0.3,0.3,0.0,0.0,0.4,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.9467,0.0,0.0,1.0,1.0,0.1785,43.0,Suitable
+CAND_356,low_sim_strong_evidence,Machine Learning Engineer,low_sim_strong_evidence,"Skills: Python3, ML, sklearn, Pandas, Feature Eng, Docker, RESTful APIs
+Projects:
+Churn Engine
+- Trained logistic regression classifiers, engineered 24 features, deployed API in Docker, verified 5-fold CV.
+Experience:
+ML Developer (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Position: Machine Learning Engineer
+Overview: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python
+- ML
+- Scikit-learn
+- Feature Engineering
+- Docker
+- RESTful APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Preferred:
+- pytorch
+- Amazon Web Services
+- Model Evaluation
+- PostgreSQL
+
+Experience:
+- 1.5 year required",66.9,Sufficient information,Suitable,0.925,1.0,0.3,0.3,0.0,0.0,0.4,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.9467,0.0,0.0,1.0,1.0,0.1063,41.0,Partially Suitable
+CAND_357,low_sim_strong_evidence,Machine Learning Engineer,low_sim_strong_evidence,"Skills: Python3, ML, sklearn, Pandas, Feature Eng, Docker, RESTful APIs
+Projects:
+Churn Engine
+- Trained logistic regression classifiers, engineered 24 features, deployed API in Docker, verified 5-fold CV.
+Experience:
+ML Developer (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Job title: Machine Learning Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Train, evaluate, and deploy production ML models behind Dockerized REST APIs.
+
+Mandatory:
+- Python Programming
+- ML
+- sklearn
+- Feature Eng
+- Docker
+- REST APIs
+- Bachelor's degree in Computer Science, Engineering, or a related discipline required
+
+Nice-to-have:
+- pytorch
+- AWS
+- Model Evaluation
+- Structured Query Language
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",62.1,Sufficient information,Suitable,0.925,1.0,0.3,0.3,0.0,0.0,0.4,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.9467,0.0,0.0,1.0,0.5,0.1251,43.0,Partially Suitable
+CAND_364,python_backend_experienced,Data Analyst,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQL
+- PowerBI
+- MS Excel
+- Data Analysis
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python Programming
+- tableau
+- Statistical Analysis
+- KPIs
+
+Experience:
+- 1.0 year preferred",13.3,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.5,0.0644,65.0,Unsuitable
+CAND_365,python_backend_experienced,Data Analyst,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Vertex Labs (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQL
+- Power BI
+- MS Excel
+- Data Analysis
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python
+- tableau
+- Statistical Analysis
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred",13.2,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.5,0.0621,69.0,Unsuitable
+CAND_366,python_backend_experienced,Data Analyst,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Job title: Data Analyst
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- Structured Query Language
+- PowerBI
+- Excel
+- Data Analysis
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Nice-to-have:
+- Python Programming
+- tableau
+- Statistics
+- KPIs
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",13.2,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.5,0.0396,66.0,Unsuitable
+CAND_373,python_listed_no_projects,Data Analyst,python_listed_no_projects,"Skills: Python, Structured Query Language, PowerBI, MS Excel, Data Analytics, Dynamic Dashboards
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQL
+- Power BI
+- Excel
+- Data Analytics
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python3
+- tableau
+- Statistical Analysis
+- KPIs
+
+Experience:
+- 1.0 year preferred",57.1,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.6667,0.2125,0.0,0.3333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.25,0.0,0.0,1.0,1.0,0.0879,41.0,Unsuitable
+CAND_374,python_listed_no_projects,Data Analyst,python_listed_no_projects,"Skills: Python, SQLite, PowerBI, MS Excel, Data Analytics, Dynamic Dashboards
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQLite
+- PowerBI
+- MS Excel
+- Data Analytics
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python Programming
+- tableau
+- Statistical Analysis
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred",57.5,Sufficient information,Unsuitable,0.85,1.0,0.0,0.6667,0.2125,0.0,0.3333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.25,0.0,0.0,1.0,1.0,0.1274,36.0,Unsuitable
+CAND_375,python_listed_no_projects,Data Analyst,python_listed_no_projects,"Skills: Python, MySQL, PowerBI, Excel, Data Analysis, Dynamic Dashboards
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Job title: Data Analyst
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- MySQL
+- Power BI
+- Excel
+- Data Analysis
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Nice-to-have:
+- Python3
+- tableau
+- Statistics
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",52.2,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.6667,0.2125,0.0,0.3333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.25,0.0,0.0,1.0,0.5,0.0927,35.0,Unsuitable
+CAND_394,cyber_intern_with_python_backend_projects,Data Analyst,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- Structured Query Language
+- Power BI
+- MS Excel
+- Data Analysis
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python Programming
+- tableau
+- Statistics
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred",13.1,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.33,0.0,1.0,0.5,0.0224,86.0,Unsuitable
+CAND_395,cyber_intern_with_python_backend_projects,Data Analyst,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+NovaTech (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQL
+- Power BI
+- MS Excel
+- Data Analytics
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python3
+- tableau
+- Statistical Analysis
+- KPIs
+
+Experience:
+- 1.0 year preferred",13.1,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.33,0.0,1.0,0.5,0.0159,85.0,Unsuitable
+CAND_396,cyber_intern_with_python_backend_projects,Data Analyst,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Job title: Data Analyst
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQLite
+- Power BI
+- MS Excel
+- Data Analysis
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Nice-to-have:
+- Python
+- tableau
+- Statistics
+- KPIs
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",13.2,Sufficient information,Unsuitable,0.2,0.2,0.2222,0.0,0.25,0.0,0.7778,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.33,0.0,1.0,0.5,0.039,84.0,Unsuitable
+CAND_406,strong_skills_no_formal_degree,Data Analyst,strong_skills_no_formal_degree,"Skills: PostgreSQL, PowerBI, MS Excel, Data Analysis, Dynamic Dashboards
+
+Projects:
+Production Data Analyst Implementation:
+- Built, tested, and deployed a complete Data Analyst project using PostgreSQL, PowerBI, MS Excel, Data Analysis, Dynamic Dashboards.
+
+Experience:
+Data Analyst
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using SQL.","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQLite
+- PowerBI
+- MS Excel
+- Data Analytics
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python Programming
+- tableau
+- Statistics
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred",69.5,Sufficient information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.1988,45.0,Suitable
+CAND_407,strong_skills_no_formal_degree,Data Analyst,strong_skills_no_formal_degree,"Skills: SQL, PowerBI, MS Excel, Data Analysis, Interactive Dashboards
+
+Projects:
+Production Data Analyst Implementation:
+- Built, tested, and deployed a complete Data Analyst project using SQL, PowerBI, MS Excel, Data Analysis, Interactive Dashboards.
+
+Experience:
+Data Analyst
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using SQLite.","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQL
+- Power BI
+- MS Excel
+- Data Analytics
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python3
+- tableau
+- Statistics
+- KPIs
+
+Experience:
+- 1.0 year preferred",69.1,Sufficient information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.1649,45.0,Suitable
+CAND_408,strong_skills_no_formal_degree,Data Analyst,strong_skills_no_formal_degree,"Skills: PostgreSQL, Power BI, MS Excel, Data Analysis, Dynamic Dashboards
+
+Projects:
+Production Data Analyst Implementation:
+- Built, tested, and deployed a complete Data Analyst project using PostgreSQL, Power BI, MS Excel, Data Analysis, Dynamic Dashboards.
+
+Experience:
+Data Analyst
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using PostgreSQL.","Job title: Data Analyst
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- PostgreSQL
+- Power BI
+- MS Excel
+- Data Analytics
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Nice-to-have:
+- Python
+- tableau
+- Statistics
+- KPIs
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",69.7,Sufficient information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.2174,47.0,Suitable
+CAND_418,explicit_confirmed_gap,Data Analyst,explicit_confirmed_gap,"Skills: Python3, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with MySQL and have no experience in PowerBI.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- Structured Query Language
+- Power BI
+- Excel
+- Data Analytics
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python Programming
+- tableau
+- Statistical Analysis
+- KPIs
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.2,0.2,0.1111,0.1111,0.2125,0.2222,0.5556,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0438,30.0,Unsuitable
+CAND_419,explicit_confirmed_gap,Data Analyst,explicit_confirmed_gap,"Skills: Python, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with SQLite and have no experience in PowerBI.
+
+Education:
+B.Sc. Data Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- Structured Query Language
+- PowerBI
+- Excel
+- Data Analytics
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python3
+- tableau
+- Statistical Analysis
+- KPIs
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.2,0.2,0.1111,0.1111,0.2125,0.2222,0.5556,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0482,27.0,Unsuitable
+CAND_420,explicit_confirmed_gap,Data Analyst,explicit_confirmed_gap,"Skills: Python3, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with PostgreSQL and have no experience in PowerBI.
+
+Education:
+B.Tech in Computer Science","Job title: Data Analyst
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- PostgreSQL
+- PowerBI
+- MS Excel
+- Data Analysis
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Nice-to-have:
+- Python3
+- tableau
+- Statistics
+- KPIs
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.2,0.2,0.1111,0.1111,0.2125,0.2222,0.5556,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,0.043,28.0,Unsuitable
+CAND_427,low_sim_strong_evidence,Data Analyst,low_sim_strong_evidence,"Skills: Structured Query Language, PowerBI, Excel, Data Analytics, Dynamic Dashboards
+Projects:
+Core Build
+- Implemented and tested deliverables applying Structured Query Language, PowerBI, Excel, Data Analytics, Dynamic Dashboards.
+Experience:
+Data Analyst (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- SQLite
+- Power BI
+- Excel
+- Data Analysis
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python
+- tableau
+- Statistics
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred",71.5,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1521,39.0,Suitable
+CAND_428,low_sim_strong_evidence,Data Analyst,low_sim_strong_evidence,"Skills: MySQL, PowerBI, MS Excel, Data Analytics, Dynamic Dashboards
+Projects:
+Core Build
+- Implemented and tested deliverables applying MySQL, PowerBI, MS Excel, Data Analytics, Dynamic Dashboards.
+Experience:
+Data Analyst (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Data Analyst
+Overview: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- MySQL
+- Power BI
+- Excel
+- Data Analysis
+- Dynamic Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Preferred:
+- Python3
+- tableau
+- Statistical Analysis
+- KPI Reporting
+
+Experience:
+- 1.0 year preferred",71.6,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1569,37.0,Partially Suitable
+CAND_429,low_sim_strong_evidence,Data Analyst,low_sim_strong_evidence,"Skills: MySQL, Power BI, Excel, Data Analytics, Interactive Dashboards
+Projects:
+Core Build
+- Implemented and tested deliverables applying MySQL, Power BI, Excel, Data Analytics, Interactive Dashboards.
+Experience:
+Data Analyst (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Job title: Data Analyst
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Query relational databases, build KPI dashboards, and present business insights.
+
+Mandatory:
+- MySQL
+- PowerBI
+- MS Excel
+- Data Analysis
+- Interactive Dashboards
+- Bachelor's degree in Engineering, Statistics, Mathematics, or a related discipline required
+
+Nice-to-have:
+- Python Programming
+- tableau
+- Statistical Analysis
+- KPIs
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",66.3,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.1291,38.0,Partially Suitable
+CAND_436,python_backend_experienced,Data Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- PostgreSQL
+- ETL
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",35.8,Sufficient information,Partially Suitable,0.5,0.5,0.375,0.0,0.25,0.0,0.625,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.75,0.0756,66.0,Partially Suitable
+CAND_437,python_backend_experienced,Data Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- MySQL
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",38.0,Sufficient information,Partially Suitable,0.5,0.5,0.375,0.0,0.25,0.0,0.625,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0474,66.0,Partially Suitable
+CAND_438,python_backend_experienced,Data Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+InsightWorks (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Job title: Data Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- Structured Query Language
+- ETL
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Nice-to-have:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",33.1,Sufficient information,Partially Suitable,0.5,0.5,0.375,0.0,0.25,0.0,0.625,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.5,0.0578,65.0,Partially Suitable
+CAND_445,python_listed_no_projects,Data Engineer,python_listed_no_projects,"Skills: Python, Python, SQL, ETL Pipelines, Apache Spark
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- SQLite
+- ETL
+- Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",48.9,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1667,0.0,0.0,1.0,0.75,0.067,34.0,Unsuitable
+CAND_446,python_listed_no_projects,Data Engineer,python_listed_no_projects,"Skills: Python, Python3, SQLite, ETL Pipelines, Spark
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- SQLite
+- ETL
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",52.0,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1667,0.0,0.0,1.0,1.0,0.1274,36.0,Unsuitable
+CAND_447,python_listed_no_projects,Data Engineer,python_listed_no_projects,"Skills: Python, Python Programming, MySQL, ETL, PySpark
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Data Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- SQL
+- ETL
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Nice-to-have:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",46.8,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1667,0.0,0.0,1.0,0.5,0.102,36.0,Unsuitable
+CAND_466,cyber_intern_with_python_backend_projects,Data Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+InsightWorks (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- Structured Query Language
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",30.4,Sufficient information,Unsuitable,0.5,0.5,0.25,0.0,0.0,0.0,0.75,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.22,0.0,1.0,0.75,0.0363,84.0,Partially Suitable
+CAND_467,cyber_intern_with_python_backend_projects,Data Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+NovaTech (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- Structured Query Language
+- ETL Pipelines
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",32.9,Sufficient information,Unsuitable,0.5,0.5,0.25,0.0,0.0,0.0,0.75,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.22,0.0,1.0,1.0,0.0362,85.0,Partially Suitable
+CAND_468,cyber_intern_with_python_backend_projects,Data Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Job title: Data Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- MySQL
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Nice-to-have:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",27.8,Sufficient information,Unsuitable,0.5,0.5,0.25,0.0,0.0,0.0,0.75,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.22,0.0,1.0,0.5,0.0319,84.0,Partially Suitable
+CAND_478,strong_skills_no_formal_degree,Data Engineer,strong_skills_no_formal_degree,"Skills: Python Programming, SQLite, ETL, PySpark
+
+Projects:
+Production Data Engineer Implementation:
+- Built, tested, and deployed a complete Data Engineer project using Python Programming, SQLite, ETL, PySpark.
+
+Experience:
+Data Engineer
+Vertex Labs (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- SQL
+- ETL
+- Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",61.4,Limited information,Partially Suitable,1.0,1.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.1405,40.0,Partially Suitable
+CAND_479,strong_skills_no_formal_degree,Data Engineer,strong_skills_no_formal_degree,"Skills: Python, MySQL, ETL, PySpark
+
+Projects:
+Production Data Engineer Implementation:
+- Built, tested, and deployed a complete Data Engineer project using Python, MySQL, ETL, PySpark.
+
+Experience:
+Data Engineer
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- PostgreSQL
+- ETL
+- Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",61.0,Limited information,Partially Suitable,1.0,1.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.1021,38.0,Partially Suitable
+CAND_480,strong_skills_no_formal_degree,Data Engineer,strong_skills_no_formal_degree,"Skills: Python, SQL, ETL, PySpark
+
+Projects:
+Production Data Engineer Implementation:
+- Built, tested, and deployed a complete Data Engineer project using Python, SQL, ETL, PySpark.
+
+Experience:
+Data Engineer
+Vertex Labs (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Job title: Data Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Nice-to-have:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",61.5,Limited information,Partially Suitable,1.0,1.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.1475,38.0,Partially Suitable
+CAND_490,explicit_confirmed_gap,Data Engineer,explicit_confirmed_gap,"Skills: AWS, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in PostgreSQL.
+
+Education:
+B.Sc. Data Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python Programming
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.125,0.2125,0.25,0.625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.0802,28.0,Unsuitable
+CAND_491,explicit_confirmed_gap,Data Engineer,explicit_confirmed_gap,"Skills: Amazon Web Services, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in Structured Query Language.
+
+Education:
+B.Tech in Computer Science","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.125,0.2125,0.25,0.625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0352,33.0,Unsuitable
+CAND_492,explicit_confirmed_gap,Data Engineer,explicit_confirmed_gap,"Skills: Amazon Web Services, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in SQL.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Data Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python3
+- PostgreSQL
+- ETL
+- Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Nice-to-have:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.125,0.2125,0.25,0.625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1172,32.0,Unsuitable
+CAND_499,low_sim_strong_evidence,Data Engineer,low_sim_strong_evidence,"Skills: Python3, PostgreSQL, ETL, Spark
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python3, PostgreSQL, ETL, Spark.
+Experience:
+Data Engineer (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- SQLite
+- ETL
+- Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",70.9,Sufficient information,Suitable,1.0,1.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.9467,0.0,0.0,1.0,1.0,0.1673,32.0,Partially Suitable
+CAND_500,low_sim_strong_evidence,Data Engineer,low_sim_strong_evidence,"Skills: Python Programming, SQL, ETL, PySpark
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, SQL, ETL, PySpark.
+Experience:
+Data Engineer (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Position: Data Engineer
+Overview: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- PostgreSQL
+- ETL Pipelines
+- Apache Spark
+- Bachelor's degree in Engineering or Computer Science required
+
+Preferred:
+- Amazon Web Services
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required",70.5,Sufficient information,Suitable,1.0,1.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.9467,0.0,0.0,1.0,1.0,0.1321,34.0,Partially Suitable
+CAND_501,low_sim_strong_evidence,Data Engineer,low_sim_strong_evidence,"Skills: Python Programming, PostgreSQL, ETL, Apache Spark
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, PostgreSQL, ETL, Apache Spark.
+Experience:
+Data Engineer (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Job title: Data Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build reliable batch and streaming ETL pipelines and manage warehouse schemas.
+
+Mandatory:
+- Python
+- SQL
+- ETL Pipelines
+- PySpark
+- Bachelor's degree in Engineering or Computer Science required
+
+Nice-to-have:
+- AWS
+- airflow
+- Docker
+- data warehouse
+
+Experience:
+- 1.5 year required
+Let me know if you need company details.",65.1,Sufficient information,Suitable,1.0,1.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.9467,0.0,0.0,1.0,0.5,0.088,34.0,Partially Suitable
+CAND_508,python_backend_experienced,QA Automation Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",64.8,Sufficient information,Partially Suitable,0.75,0.75,0.8571,0.0,1.0,0.0,0.1429,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.1091,66.0,Partially Suitable
+CAND_509,python_backend_experienced,QA Automation Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Unit Tests
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",64.7,Sufficient information,Partially Suitable,0.75,0.75,0.8571,0.0,1.0,0.0,0.1429,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0941,68.0,Partially Suitable
+CAND_510,python_backend_experienced,QA Automation Engineer,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: QA Automation Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Nice-to-have:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",59.7,Sufficient information,Partially Suitable,0.75,0.75,0.8571,0.0,1.0,0.0,0.1429,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.5,0.0983,69.0,Partially Suitable
+CAND_517,python_listed_no_projects,QA Automation Engineer,python_listed_no_projects,"Skills: Python, Python, Automated Testing, Selenium, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Tech in Computer Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Unit Tests
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",52.4,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5714,0.0,0.0,0.4286,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.25,0.0,0.0,1.0,1.0,0.0381,34.0,Unsuitable
+CAND_518,python_listed_no_projects,QA Automation Engineer,python_listed_no_projects,"Skills: Python, Python Programming, Unit Tests, Selenium, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",52.3,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5714,0.0,0.0,0.4286,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.25,0.0,0.0,1.0,1.0,0.0302,34.0,Unsuitable
+CAND_519,python_listed_no_projects,QA Automation Engineer,python_listed_no_projects,"Skills: Python, Python, Automated Testing, Selenium, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Job title: QA Automation Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Nice-to-have:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",47.3,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5714,0.0,0.0,0.4286,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.25,0.0,0.0,1.0,0.5,0.0328,33.0,Unsuitable
+CAND_538,cyber_intern_with_python_backend_projects,QA Automation Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Apex Systems (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",51.2,Sufficient information,Partially Suitable,0.75,0.75,0.5714,0.0,0.3333,0.0,0.4286,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.33,0.0,1.0,1.0,0.0795,88.0,Partially Suitable
+CAND_539,cyber_intern_with_python_backend_projects,QA Automation Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Apex Systems (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",51.0,Sufficient information,Partially Suitable,0.75,0.75,0.5714,0.0,0.3333,0.0,0.4286,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.33,0.0,1.0,1.0,0.0585,88.0,Partially Suitable
+CAND_540,cyber_intern_with_python_backend_projects,QA Automation Engineer,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Apex Systems (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: QA Automation Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Unit Tests
+- Selenium
+- Git
+- Bachelor's degree required
+
+Nice-to-have:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",46.0,Sufficient information,Partially Suitable,0.75,0.75,0.5714,0.0,0.3333,0.0,0.4286,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.33,0.0,1.0,0.5,0.0609,88.0,Partially Suitable
+CAND_550,strong_skills_no_formal_degree,QA Automation Engineer,strong_skills_no_formal_degree,"Skills: Python, Automated Testing, Selenium, Git
+
+Projects:
+Production QA Automation Engineer Implementation:
+- Built, tested, and deployed a complete QA Automation Engineer project using Python, Automated Testing, Selenium, Git.
+
+Experience:
+QA Automation Engineer
+InsightWorks (Jan 2023 - Jan 2025)
+- Delivered production features using Python.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",62.4,Limited information,Partially Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.2387,42.0,Suitable
+CAND_551,strong_skills_no_formal_degree,QA Automation Engineer,strong_skills_no_formal_degree,"Skills: Python, Unit Tests, Selenium, Git
+
+Projects:
+Production QA Automation Engineer Implementation:
+- Built, tested, and deployed a complete QA Automation Engineer project using Python, Unit Tests, Selenium, Git.
+
+Experience:
+QA Automation Engineer
+NovaTech (Jan 2023 - Jan 2025)
+- Delivered production features using Python.","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",61.5,Limited information,Partially Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1536,42.0,Suitable
+CAND_552,strong_skills_no_formal_degree,QA Automation Engineer,strong_skills_no_formal_degree,"Skills: Python3, Automated Testing, Selenium, Git
+
+Projects:
+Production QA Automation Engineer Implementation:
+- Built, tested, and deployed a complete QA Automation Engineer project using Python3, Automated Testing, Selenium, Git.
+
+Experience:
+QA Automation Engineer
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Job title: QA Automation Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Nice-to-have:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",61.2,Limited information,Partially Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.123,42.0,Suitable
+CAND_562,explicit_confirmed_gap,QA Automation Engineer,explicit_confirmed_gap,"Skills: CI/CD, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python and have no experience in Pytest.
+
+Education:
+B.Tech in Computer Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- REST APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1429,0.2833,0.2857,0.5714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0641,29.0,Unsuitable
+CAND_563,explicit_confirmed_gap,QA Automation Engineer,explicit_confirmed_gap,"Skills: CI/CD, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in Automated Testing.
+
+Education:
+B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1429,0.2833,0.2857,0.5714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0911,30.0,Unsuitable
+CAND_564,explicit_confirmed_gap,QA Automation Engineer,explicit_confirmed_gap,"Skills: CI/CD, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in Unit Tests.
+
+Education:
+B.Sc. Data Science","Job title: QA Automation Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python
+- Pytest
+- Selenium
+- Git
+- Bachelor's degree required
+
+Nice-to-have:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1429,0.2833,0.2857,0.5714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,0.0435,29.0,Unsuitable
+CAND_571,low_sim_strong_evidence,QA Automation Engineer,low_sim_strong_evidence,"Skills: Python Programming, Unit Tests, Selenium, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, Unit Tests, Selenium, Git.
+Experience:
+QA Automation Engineer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",70.8,Sufficient information,Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0841,34.0,Partially Suitable
+CAND_572,low_sim_strong_evidence,QA Automation Engineer,low_sim_strong_evidence,"Skills: Python3, Automated Testing, Selenium, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python3, Automated Testing, Selenium, Git.
+Experience:
+QA Automation Engineer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: QA Automation Engineer
+Overview: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python Programming
+- Unit Tests
+- Selenium
+- Git
+- Bachelor's degree required
+
+Preferred:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred",71.1,Sufficient information,Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1056,32.0,Partially Suitable
+CAND_573,low_sim_strong_evidence,QA Automation Engineer,low_sim_strong_evidence,"Skills: Python, Pytest, Selenium, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python, Pytest, Selenium, Git.
+Experience:
+QA Automation Engineer (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Job title: QA Automation Engineer
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Write automated UI and API test suites, track regressions, and integrate with CI pipelines.
+
+Mandatory:
+- Python3
+- Automated Testing
+- Selenium
+- Git
+- Bachelor's degree required
+
+Nice-to-have:
+- CI/CD
+- RESTful APIs
+- Docker
+
+Experience:
+- 1.0 year preferred
+Let me know if you need company details.",65.8,Sufficient information,Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.0806,30.0,Partially Suitable
+CAND_580,python_backend_experienced,Cyber Security Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+CoreGrid (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python Programming
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQLite
+- REST APIs
+
+Experience:
+- 6 months preferred",53.4,Sufficient information,Unsuitable,0.5,0.5,0.7143,0.0,1.0,0.0,0.2857,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0891,66.0,Unsuitable
+CAND_581,python_backend_experienced,Cyber Security Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Vertex Labs (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python3
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred",53.6,Sufficient information,Unsuitable,0.5,0.5,0.7143,0.0,1.0,0.0,0.2857,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.1061,69.0,Unsuitable
+CAND_582,python_backend_experienced,Cyber Security Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+InsightWorks (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Job title: Cyber Security Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python3
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Nice-to-have:
+- git
+- PostgreSQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",48.2,Sufficient information,Unsuitable,0.5,0.5,0.7143,0.0,1.0,0.0,0.2857,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.5,0.068,66.0,Unsuitable
+CAND_589,python_listed_no_projects,Cyber Security Intern,python_listed_no_projects,"Skills: Python, Cyber Security, Linux, Python, Pytest
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python Programming
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred",57.3,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5714,0.0,0.0,0.4286,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,1.0,0.1555,36.0,Suitable
+CAND_590,python_listed_no_projects,Cyber Security Intern,python_listed_no_projects,"Skills: Python, Cyber Security, Linux, Python Programming, Automated Testing
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python Programming
+- Automated Testing
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- PostgreSQL
+- REST APIs
+
+Experience:
+- 6 months preferred",55.0,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5714,0.0,0.0,0.4286,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,0.75,0.1717,35.0,Unsuitable
+CAND_591,python_listed_no_projects,Cyber Security Intern,python_listed_no_projects,"Skills: Python, Cybersecurity, Linux, Python3, Pytest
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Tech in Computer Science","Job title: Cyber Security Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python3
+- Pytest
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Nice-to-have:
+- git
+- SQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",51.4,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5714,0.0,0.0,0.4286,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,0.5,0.06,33.0,Unsuitable
+CAND_610,cyber_intern_with_python_backend_projects,Cyber Security Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python Programming
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- PostgreSQL
+- REST APIs
+
+Experience:
+- 6 months preferred",70.9,Sufficient information,Suitable,0.7125,0.75,0.7143,0.1429,1.0,0.0,0.1429,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.66,0.0,0.0,1.0,0.75,0.141,84.0,Suitable
+CAND_611,cyber_intern_with_python_backend_projects,Cyber Security Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python3
+- Pytest
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQL
+- REST APIs
+
+Experience:
+- 6 months preferred",73.6,Sufficient information,Suitable,0.7125,0.75,0.7143,0.1429,1.0,0.0,0.1429,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.66,0.0,0.0,1.0,1.0,0.1669,88.0,Suitable
+CAND_612,cyber_intern_with_python_backend_projects,Cyber Security Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+Apex Systems (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Job title: Cyber Security Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python Programming
+- Automated Testing
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Nice-to-have:
+- git
+- Structured Query Language
+- REST APIs
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",68.5,Sufficient information,Suitable,0.7125,0.75,0.7143,0.1429,1.0,0.0,0.1429,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.66,0.0,0.0,1.0,0.5,0.1547,86.0,Suitable
+CAND_622,strong_skills_no_formal_degree,Cyber Security Intern,strong_skills_no_formal_degree,"Skills: Cybersecurity, Linux, Python, Automated Testing
+
+Projects:
+Production Cyber Security Intern Implementation:
+- Built, tested, and deployed a complete Cyber Security Intern project using Cybersecurity, Linux, Python, Automated Testing.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (Jan 2023 - Jan 2025)
+- Delivered production features using Cybersecurity.","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python3
+- Pytest
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- PostgreSQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred",61.9,Limited information,Partially Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1903,43.0,Suitable
+CAND_623,strong_skills_no_formal_degree,Cyber Security Intern,strong_skills_no_formal_degree,"Skills: Cybersecurity, Linux, Python3, Automated Testing
+
+Projects:
+Production Cyber Security Intern Implementation:
+- Built, tested, and deployed a complete Cyber Security Intern project using Cybersecurity, Linux, Python3, Automated Testing.
+
+Experience:
+Cyber Security Intern
+Vertex Labs (Jan 2023 - Jan 2025)
+- Delivered production features using Cyber Security.","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cyber Security
+- Linux
+- Python Programming
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQL
+- REST APIs
+
+Experience:
+- 6 months preferred",62.3,Limited information,Partially Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.2309,44.0,Suitable
+CAND_624,strong_skills_no_formal_degree,Cyber Security Intern,strong_skills_no_formal_degree,"Skills: Cybersecurity, Linux, Python Programming, Unit Tests
+
+Projects:
+Production Cyber Security Intern Implementation:
+- Built, tested, and deployed a complete Cyber Security Intern project using Cybersecurity, Linux, Python Programming, Unit Tests.
+
+Experience:
+Cyber Security Intern
+Apex Systems (Jan 2023 - Jan 2025)
+- Delivered production features using Cybersecurity.","Job title: Cyber Security Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python Programming
+- Automated Testing
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Nice-to-have:
+- git
+- SQLite
+- RESTful APIs
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",61.7,Limited information,Partially Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1701,45.0,Suitable
+CAND_634,explicit_confirmed_gap,Cyber Security Intern,explicit_confirmed_gap,"Skills: Git, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Cyber Security and have no experience in Linux.
+
+Education:
+B.Tech in Computer Science","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python Programming
+- Automated Testing
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQL
+- REST APIs
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1429,0.2833,0.2857,0.5714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.1068,29.0,Unsuitable
+CAND_635,explicit_confirmed_gap,Cyber Security Intern,explicit_confirmed_gap,"Skills: Git, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Cyber Security and have no experience in Linux.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python Programming
+- Pytest
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- PostgreSQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1429,0.2833,0.2857,0.5714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.1514,31.0,Unsuitable
+CAND_636,explicit_confirmed_gap,Cyber Security Intern,explicit_confirmed_gap,"Skills: Git, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Cybersecurity and have no experience in Linux.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Cyber Security Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python3
+- Automated Testing
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Nice-to-have:
+- git
+- PostgreSQL
+- REST APIs
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1429,0.2833,0.2857,0.5714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,0.0976,30.0,Unsuitable
+CAND_643,low_sim_strong_evidence,Cyber Security Intern,low_sim_strong_evidence,"Skills: Cybersecurity, Linux, Python, Pytest
+Projects:
+Core Build
+- Implemented and tested deliverables applying Cybersecurity, Linux, Python, Pytest.
+Experience:
+Cyber Security Intern (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python
+- Pytest
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- SQL
+- RESTful APIs
+
+Experience:
+- 6 months preferred",72.2,Sufficient information,Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2247,31.0,Suitable
+CAND_644,low_sim_strong_evidence,Cyber Security Intern,low_sim_strong_evidence,"Skills: Cyber Security, Linux, Python, Unit Tests
+Projects:
+Core Build
+- Implemented and tested deliverables applying Cyber Security, Linux, Python, Unit Tests.
+Experience:
+Cyber Security Intern (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Position: Cyber Security Intern
+Overview: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python3
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Preferred:
+- git
+- MySQL
+- REST APIs
+
+Experience:
+- 6 months preferred",69.3,Sufficient information,Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.75,0.1795,34.0,Suitable
+CAND_645,low_sim_strong_evidence,Cyber Security Intern,low_sim_strong_evidence,"Skills: Cyber Security, Linux, Python Programming, Pytest
+Projects:
+Core Build
+- Implemented and tested deliverables applying Cyber Security, Linux, Python Programming, Pytest.
+Experience:
+Cyber Security Intern (Jan 2023 - Jun 2024)
+Education: B.Sc. Data Science","Job title: Cyber Security Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Perform vulnerability assessments, security testing, and automated log analysis.
+
+Mandatory:
+- Cybersecurity
+- Linux
+- Python3
+- Unit Tests
+- Bachelor's degree in Computer Science, IT, or Engineering required
+
+Nice-to-have:
+- git
+- SQLite
+- RESTful APIs
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",66.1,Sufficient information,Suitable,1.0,1.0,0.5714,0.0,0.0,0.0,0.4286,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.1078,34.0,Suitable
+CAND_652,python_backend_experienced,Software Engineering Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+NovaTech (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Sc. Data Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Structured Query Language
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",91.9,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.1923,65.0,Suitable
+CAND_653,python_backend_experienced,Software Engineering Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Vertex Labs (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Structured Query Language
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",92.0,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2019,67.0,Suitable
+CAND_654,python_backend_experienced,Software Engineering Intern,python_backend_experienced,"Skills: Python, FastAPI, PostgreSQL, SQL, REST APIs, Docker, Git, Pytest, OOP, Data Structures, Algorithms
+
+Projects:
+Scalable Order Backend:
+- Architected Python FastAPI microservices with PostgreSQL, Docker, and Git CI/CD.
+- Applied Object-Oriented Programming, Data Structures, and Algorithms with pytest unit testing.
+
+Experience:
+Python Backend Developer
+Apex Systems (Jan 2023 - Mar 2025)
+- Built RESTful APIs with FastAPI, SQL databases, and automated tests.
+
+Education:
+B.Tech in Computer Science","Job title: Software Engineering Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- SQLite
+- fastapi
+- RESTful APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",86.7,Sufficient information,Suitable,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.1714,67.0,Suitable
+CAND_661,python_listed_no_projects,Software Engineering Intern,python_listed_no_projects,"Skills: Python, Python3, Object-Oriented Programming, Data Structures, Algorithms, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Tech in Computer Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- MySQL
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",56.7,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,1.0,0.0924,37.0,Suitable
+CAND_662,python_listed_no_projects,Software Engineering Intern,python_listed_no_projects,"Skills: Python, Python Programming, Object-Oriented Programming, Data Structures, Algorithms, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+B.Sc. Data Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- SQL
+- fastapi
+- RESTful APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",57.1,Sufficient information,Unsuitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,1.0,0.1353,37.0,Suitable
+CAND_663,python_listed_no_projects,Software Engineering Intern,python_listed_no_projects,"Skills: Python, Python Programming, OOP, Data Structures, Algorithms, Git
+
+Projects:
+College Seminar Presentation
+- Prepared PowerPoint slides summarizing software industry trends.
+
+Experience:
+Campus Volunteer (Jan 2024 - Apr 2024)
+- Coordinated student events.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Job title: Software Engineering Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- MySQL
+- fastapi
+- REST APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",51.7,Sufficient information,Partially Suitable,0.85,1.0,0.0,0.5556,0.0,0.0,0.4444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,0.0,0.0,1.0,0.5,0.0946,38.0,Unsuitable
+CAND_682,cyber_intern_with_python_backend_projects,Software Engineering Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+NovaTech (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Sc. Data Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python Programming
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- MySQL
+- fastapi
+- RESTful APIs
+- Pytest
+
+Experience:
+- 6 months preferred",72.1,Sufficient information,Suitable,0.91,1.0,0.6667,0.3333,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.66,0.0,1.0,1.0,0.117,84.0,Suitable
+CAND_683,cyber_intern_with_python_backend_projects,Software Engineering Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+Bachelor of Engineering - Computer Science and Engineering","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- SQLite
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",72.4,Sufficient information,Suitable,0.91,1.0,0.6667,0.3333,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.66,0.0,1.0,1.0,0.1474,87.0,Suitable
+CAND_684,cyber_intern_with_python_backend_projects,Software Engineering Intern,cyber_intern_with_python_backend_projects,"Skills: Python, FastAPI, REST APIs, SQLite, SQL, Git, OOP, Data Structures, Algorithms, Cyber Security
+
+Projects:
+MediBot:
+Architected a Medical RAG system and automated ingestion pipeline.
+Used Python, FastAPI, Pinecone, Hugging Face Transformers, and Gemini API.
+AI-Powered QA Test Case Generation:
+Engineered a backend platform with RESTful APIs in FastAPI and SQLite version management.
+Used Python, FastAPI, SQLite, Google Gemini, and Git.
+
+Experience:
+Cyber Security Intern
+CoreGrid (May 2024 - Sep 2024)
+- Conducted vulnerability assessments and automated security log checks.
+
+Education:
+B.Tech in Computer Science","Job title: Software Engineering Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- MySQL
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",67.2,Sufficient information,Suitable,0.91,1.0,0.6667,0.3333,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,0.66,0.0,1.0,0.5,0.1237,85.0,Suitable
+CAND_694,strong_skills_no_formal_degree,Software Engineering Intern,strong_skills_no_formal_degree,"Skills: Python Programming, Object-Oriented Programming, Data Structures, Algorithms, Git
+
+Projects:
+Production Software Engineering Intern Implementation:
+- Built, tested, and deployed a complete Software Engineering Intern project using Python Programming, Object-Oriented Programming, Data Structures, Algorithms, Git.
+
+Experience:
+Software Engineering Intern
+CoreGrid (Jan 2023 - Jan 2025)
+- Delivered production features using Python Programming.","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- Structured Query Language
+- fastapi
+- RESTful APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",62.0,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1991,51.0,Suitable
+CAND_695,strong_skills_no_formal_degree,Software Engineering Intern,strong_skills_no_formal_degree,"Skills: Python, OOP, Data Structures, Algorithms, Git
+
+Projects:
+Production Software Engineering Intern Implementation:
+- Built, tested, and deployed a complete Software Engineering Intern project using Python, OOP, Data Structures, Algorithms, Git.
+
+Experience:
+Software Engineering Intern
+Apex Systems (Jan 2023 - Jan 2025)
+- Delivered production features using Python3.","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- MySQL
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",61.9,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1856,45.0,Suitable
+CAND_696,strong_skills_no_formal_degree,Software Engineering Intern,strong_skills_no_formal_degree,"Skills: Python3, Object-Oriented Programming, Data Structures, Algorithms, Git
+
+Projects:
+Production Software Engineering Intern Implementation:
+- Built, tested, and deployed a complete Software Engineering Intern project using Python3, Object-Oriented Programming, Data Structures, Algorithms, Git.
+
+Experience:
+Software Engineering Intern
+Vertex Labs (Jan 2023 - Jan 2025)
+- Delivered production features using Python.","Job title: Software Engineering Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python Programming
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- MySQL
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",61.5,Limited information,Partially Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.1536,49.0,Suitable
+CAND_706,explicit_confirmed_gap,Software Engineering Intern,explicit_confirmed_gap,"Skills: Structured Query Language, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python3 and have no experience in Object-Oriented Programming.
+
+Education:
+B.Sc. Data Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- MySQL
+- fastapi
+- REST APIs
+- Pytest
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0268,31.0,Unsuitable
+CAND_707,explicit_confirmed_gap,Software Engineering Intern,explicit_confirmed_gap,"Skills: SQLite, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python and have no experience in OOP.
+
+Education:
+B.Sc. Data Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- OOP
+- Object-Oriented Programming, Data Structures and Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- PostgreSQL
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0373,27.0,Unsuitable
+CAND_708,explicit_confirmed_gap,Software Engineering Intern,explicit_confirmed_gap,"Skills: PostgreSQL, Excel
+
+Projects:
+Summary Sheet:
+- Created basic spreadsheets.
+
+Note: I have never worked with Python Programming and have no experience in Object-Oriented Programming.
+
+Education:
+B.Sc. Data Science","Job title: Software Engineering Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python Programming
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- Structured Query Language
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",0.0,Sufficient information,Unsuitable,0.0,0.0,0.0,0.1111,0.2125,0.2222,0.6667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,0.1008,30.0,Unsuitable
+CAND_715,low_sim_strong_evidence,Software Engineering Intern,low_sim_strong_evidence,"Skills: Python3, OOP, Data Structures, Algorithms, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python3, OOP, Data Structures, Algorithms, Git.
+Experience:
+Software Engineering Intern (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- SQLite
+- fastapi
+- RESTful APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",72.0,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2039,35.0,Suitable
+CAND_716,low_sim_strong_evidence,Software Engineering Intern,low_sim_strong_evidence,"Skills: Python Programming, Object-Oriented Programming, Data Structures, Algorithms, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python Programming, Object-Oriented Programming, Data Structures, Algorithms, Git.
+Experience:
+Software Engineering Intern (Jan 2023 - Jun 2024)
+Education: B.Tech in Computer Science","Position: Software Engineering Intern
+Overview: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- Object-Oriented Programming
+- Object-Oriented Programming, Data Structures and Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Preferred:
+- SQLite
+- fastapi
+- REST APIs
+- Unit Tests
+
+Experience:
+- 6 months preferred",73.2,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.3172,41.0,Suitable
+CAND_717,low_sim_strong_evidence,Software Engineering Intern,low_sim_strong_evidence,"Skills: Python, OOP, Data Structures, Algorithms, Git
+Projects:
+Core Build
+- Implemented and tested deliverables applying Python, OOP, Data Structures, Algorithms, Git.
+Experience:
+Software Engineering Intern (Jan 2023 - Jun 2024)
+Education: Bachelor of Engineering - Computer Science and Engineering","Job title: Software Engineering Intern
+Target seniority: Entry to mid-level
+Location: Remote
+Primary focus: Build modular backend features, APIs, and automated unit tests.
+
+Mandatory:
+- Python3
+- OOP
+- Data Structures
+- Algorithms
+- Git
+- Bachelor's degree in Computer Science, Information Technology, or a related field required
+
+Nice-to-have:
+- SQLite
+- fastapi
+- RESTful APIs
+- Automated Testing
+
+Experience:
+- 6 months preferred
+Let me know if you need company details.",66.9,Sufficient information,Suitable,1.0,1.0,0.5556,0.0,0.0,0.0,0.4444,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.5,0.1895,37.0,Suitable
