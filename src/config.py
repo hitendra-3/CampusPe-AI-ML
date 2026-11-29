@@ -187,7 +187,19 @@ SKILL_ALIASES = {
 
     # Soft / Transferable
     "problem-solving": "problem solving",
+    "analytical thinking": "problem solving",
     "team work": "teamwork",
+    "collaborate": "teamwork",
+    "collaboratively": "teamwork",
+    "work collaboratively": "teamwork",
+    "cross-functional teams": "teamwork",
+    "cross functional teams": "teamwork",
+    "team collaboration": "teamwork",
+    "team player": "teamwork",
+    "managed a team": "teamwork",
+    "communicate insights": "communication",
+    "effectively communicate": "communication",
+    "communication skills": "communication",
 }
 
 # 2. Known canonical skills vocabulary.

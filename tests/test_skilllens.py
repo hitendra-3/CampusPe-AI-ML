@@ -493,6 +493,7 @@ def test_campuspe_jd_ml_vs_analytical_separation_bi_deploy_and_rubric_breakdown(
         "Work with Python and ML libraries such as NumPy, Pandas, and Scikit-learn.\n"
         "Integrate ML models into applications using APIs and assist with cloud deployment.\n"
         "Apply computer science fundamentals, data structures, algorithms, and software engineering best practices.\n"
+        "Demonstrate strong analytical thinking, problem-solving, communication, and teamwork skills.\n"
         "What We Look For\n"
         "Candidates with practical AI/ML projects or deployed applications.\n"
     )
@@ -510,6 +511,7 @@ def test_campuspe_jd_ml_vs_analytical_separation_bi_deploy_and_rubric_breakdown(
         "- Performed Data Querying and analysis using SQL.\n\n"
         "SKILLS\n"
         "Programming Languages: SQL, Python, NumPy, Pandas, Matplotlib, Seaborn.\n"
+        "Core Competencies: Able to work collaboratively with cross-functional teams and communicate insights.\n"
         "EDUCATION\nBACHELOR OF ENGINEERING - MECHANICAL (2013-2017)"
     )
     jd = parse_job_description(cp_jd)
@@ -521,19 +523,24 @@ def test_campuspe_jd_ml_vs_analytical_separation_bi_deploy_and_rubric_breakdown(
     for req in ["machine learning", "scikit-learn", "feature engineering", "data analysis", "python", "pandas", "numpy", "rest apis"]:
         assert req in jd.mandatory_skills
 
-    # ML vs Analytical separation + Unknown vs Confirmed Gap
+    # ML vs Analytical separation + Unknown vs Confirmed Gap + Teamwork classification
     assert m["data analysis"].status == "Demonstrated (Project/Exp)"
     assert m["data analysis"].skill_domain == "Analytical / BI"
     assert m["machine learning"].status == "Unknown / Not Found"
     assert m["machine learning"].skill_domain == "ML / AI Core"
+    assert m["teamwork"].skill_domain == "Soft / Transferable"
+    assert m["teamwork"].status in ("Listed in Skills", "Demonstrated (Project/Exp)")
     assert analysis.ml_mandatory_coverage == 0.0
     assert analysis.analytical_mandatory_coverage > 0.5
     assert analysis.ml_specific_project_count == 0
     assert analysis.total_supported_project_count >= 2
+    assert analysis.mand_demo_count + analysis.mand_listed_count + analysis.mand_adj_count == analysis.verified_mandatory_count
 
-    # BI publishing separated from App/CI-CD deployment
+    # BI publishing & SQL DB separated from App/Backend/CI-CD deployment
     assert cand.bi_deployment_evidence is True
     assert cand.deployment_evidence is False
+    assert cand.database_integration_evidence is True
+    assert cand.backend_project_evidence is False
 
     # Missing ML core skills gates bonus padding and emits explicit warning
     assert analysis.scoring_warnings

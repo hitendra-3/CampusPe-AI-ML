@@ -57,12 +57,12 @@ flowchart LR
 ## 4. Core Components Explained
 
 1. **JD & Resume Parsing (`src/jd_parser.py`, `src/resume_parser.py`)**:
-   - Classifies JD requirements into `Mandatory`, `Preferred`, `Soft`, `Responsibilities`, and `Qualification` (supporting pursuing degrees and `"or equivalent practical experience"`).
-   - Groups both bulleted and unbulleted resume project descriptions into `ProjectBlock`s and extracts capability signals (ML modeling, training, evaluation methodology vs. metric-only, feature engineering, backend/API, database integration, Git, OOP/DSA).
+   - Classifies JD sections into `Mandatory`, `Preferred`, `Soft`, `Responsibilities` (including combined `"Responsibilities & Required Skills"` headers), and `Qualification` (supporting pursuing degrees and `"or equivalent practical experience"`).
+   - Groups both bulleted and unbulleted resume project descriptions into `ProjectBlock`s and extracts capability signals while keeping SQL BI database work (`Database Integration`) separate from `Backend / Web / API Project` and distinguishing `BI / Dashboard Publishing` from `App / API / CI-CD Deployment`.
 2. **Evidence & Scoring Engine (`src/evidence_engine.py`)**:
-   - Evaluates each JD skill into 5 transparent statuses: `Demonstrated (Project/Exp)`, `Listed in Skills`, `Transferable / Domain-Adjacent`, `Confirmed Gap`, or `Unknown / Not Found`.
-   - Computes the transparent **Rule-Based Matching Score (`0–100`)**: Mandatory Skills (`45`), Preferred Skills (`20`), Direct Experience (`15`), Qualification (`10`), TF-IDF Similarity (`10`), with reduced soft-skill weight (`0.35`) and bonus gating when technical mandatory coverage is below `50%`.
-   - Reports an **Information-Coverage Indicator** (`Sufficient`, `Limited`, or `Insufficient information`) for short/incomplete resumes.
+   - Evaluates each JD skill into 5 transparent statuses (`Demonstrated (Project/Exp)`, `Listed in Skills`, `Transferable / Domain-Adjacent`, `Confirmed Gap`, or `Unknown / Not Found`) and tags skill domain (`ML / AI Core`, `Analytical / BI`, `Software / Engineering`, or `Soft / Transferable`, including collaborative `teamwork` and `communication` aliases).
+   - Computes the transparent **Rule-Based Matching Score (`0–100`)** with a full category breakdown table (`Mandatory 45`, `Direct Experience 15`, `Preferred 20`, `Qualification 10`, `TF-IDF Similarity 10`), gating non-mandatory/similarity/unrequired-experience bonuses when technical mandatory coverage is `<50%` or core ML mandatory skills are missing (`<35%`), and emitting explicit verification warnings when mandatory skills are unverified.
+   - Reports exact coverage counts (`demonstrated`, `listed`, `adjacent` out of total mandatory technical skills), separated project counts (`role-relevant`, `ML-specific`, `total supported`), and an **Information-Coverage Indicator** (`Sufficient`, `Limited`, or `Insufficient information`).
 3. **ML Feature Vector (`src/feature_engineering.py`)**:
    - Generates **30 interpretable numerical features** covering requirement ratios (7), practical project/engineering signals (13), JD context flags (3), and experience/qualification/text similarity signals (7).
    - Neither `matching_score` nor suitability labels are included in ML features, and `src/predictor.py` surfaces a **Rubric vs. ML Disagreement** alert whenever the two perspectives diverge.

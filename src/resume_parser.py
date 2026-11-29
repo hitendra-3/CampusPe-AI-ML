@@ -132,8 +132,8 @@ DATA_ANALYSIS_RE = re.compile(
 )
 
 BACKEND_PROJECT_RE = re.compile(
-    r"\b(backend|fastapi|flask|django|rest\s*apis?|restful\s*apis?|endpoint|microservices?|"
-    r"ingestion pipeline|version management|sqlite|postgresql|mysql)\b",
+    r"\b(backend|backend development|fastapi|flask|django|rest\s*apis?|restful\s*apis?|"
+    r"endpoints?|microservices?|server[\s\-]side|web\s*api|ingestion pipeline|version management)\b",
     flags=re.IGNORECASE,
 )
 

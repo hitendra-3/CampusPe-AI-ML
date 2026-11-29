@@ -399,16 +399,18 @@ def main():
                 with k3:
                     a = report.analysis
                     ml_note = (
-                        f" | ML Core: {a.ml_mandatory_coverage:.0%}"
+                        f"<br>ML Core: {a.ml_mandatory_coverage:.0%} | Analytical: {a.analytical_mandatory_coverage:.0%}"
                         if any(i.requirement_type == "Mandatory" and i.skill_domain == "ML / AI Core" for i in a.skill_evidence)
                         else ""
                     )
                     st.markdown(
                         f'<div class="sl-kpi-card"><div class="sl-kpi-label">Mandatory Coverage & Readiness</div>'
                         f'<div style="margin-top:0.3rem;">{_coverage_badge(report.information_coverage_level)}</div>'
-                        f'<div style="font-size:0.78rem; color:#475569; margin-top:0.35rem;">'
-                        f'Verified Mandatory: {a.verified_mandatory_count}/{a.total_mandatory_count} '
-                        f'({a.technical_mandatory_coverage:.0%}) | Demonstrated: {a.demonstrated_tech_ratio:.0%}{ml_note}</div></div>',
+                        f'<div style="font-size:0.78rem; color:#475569; margin-top:0.35rem; line-height:1.45;">'
+                        f'Tech Mandatory: {a.technical_mandatory_coverage:.1%} '
+                        f'({a.verified_mandatory_count}/{a.total_mandatory_count}: '
+                        f'{a.mand_demo_count} demo, {a.mand_listed_count} listed, {a.mand_adj_count} adj)<br>'
+                        f'Demonstrated (All Tech): {a.demonstrated_tech_ratio:.0%}{ml_note}</div></div>',
                         unsafe_allow_html=True,
                     )
 
@@ -500,7 +502,7 @@ def main():
                         else ("BI Publishing Only (Power BI / Dashboard)" if c.bi_deployment_evidence else "No")
                     )
                     signals_df = pd.DataFrame([
-                        {"Signal": "Backend / Software Project", "Detected": "Yes" if c.backend_project_evidence else "No"},
+                        {"Signal": "Backend / Web / API Project", "Detected": "Yes" if c.backend_project_evidence else "No"},
                         {"Signal": "API / Endpoint Development", "Detected": "Yes" if c.api_development_evidence else "No"},
                         {"Signal": "Database Integration", "Detected": "Yes" if c.database_integration_evidence else "No"},
                         {"Signal": "Version Control (Git)", "Detected": "Yes" if c.version_control_evidence else "No"},

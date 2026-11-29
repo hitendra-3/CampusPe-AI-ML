@@ -75,6 +75,9 @@ class AnalysisResult:
     ml_mandatory_coverage: float = 1.0
     analytical_mandatory_coverage: float = 1.0
     verified_mandatory_count: int = 0
+    mand_demo_count: int = 0
+    mand_listed_count: int = 0
+    mand_adj_count: int = 0
     total_mandatory_count: int = 0
     preferred_coverage: float = 0.0
     demonstrated_tech_ratio: float = 0.0
@@ -605,10 +608,10 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
     preferred_cov = calc_weighted_coverage(pref_items)
 
     total_mand_count = len(tech_mand_items)
-    verified_mand_count = sum(
-        1 for i in tech_mand_items
-        if i.status in ("Demonstrated (Project/Exp)", "Listed in Skills", "Transferable / Domain-Adjacent")
-    )
+    mand_demo_count = sum(1 for i in tech_mand_items if i.status == "Demonstrated (Project/Exp)")
+    mand_listed_count = sum(1 for i in tech_mand_items if i.status == "Listed in Skills")
+    mand_adj_count = sum(1 for i in tech_mand_items if i.status == "Transferable / Domain-Adjacent")
+    verified_mand_count = mand_demo_count + mand_listed_count + mand_adj_count
     verified_ml_count = sum(
         1 for i in ml_mand_items
         if i.status in ("Demonstrated (Project/Exp)", "Listed in Skills", "Transferable / Domain-Adjacent")
@@ -669,7 +672,9 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
             gate_reason = f"Missing core ML mandatory skills ({bonus_scale:.2f}x)"
 
     mand_pts = round(SCORE_WEIGHTS["mandatory_skills"] * mandatory_cov, 2)
-    exp_pts = round(SCORE_WEIGHTS["experience"] * exp_match, 2)
+    exp_gate = bonus_scale if (jd.required_experience_years <= 0 and direct_exp == 0) else 1.0
+    exp_gate_note = gate_reason if (jd.required_experience_years <= 0 and direct_exp == 0 and bonus_scale < 1.0) else "—"
+    exp_pts = round(exp_gate * SCORE_WEIGHTS["experience"] * exp_match, 2)
     pref_pts = round(bonus_scale * SCORE_WEIGHTS["preferred_skills"] * preferred_cov, 2)
     qual_pts = round(bonus_scale * SCORE_WEIGHTS["qualification"] * qual_match, 2)
     sim_pts = round(bonus_scale * SCORE_WEIGHTS["text_similarity"] * text_sim, 2)
@@ -681,10 +686,11 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
 
     matching_score = round(max(0.0, min(100.0, raw_score)), 1)
 
+    pref_raw_label = f"{preferred_cov:.1%}" if pref_items else "No preferred listed (100% neutral)"
     rubric_breakdown: List[Dict[str, object]] = [
         {"Category": "Mandatory Skills Coverage", "Max Points": SCORE_WEIGHTS["mandatory_skills"], "Raw Match": f"{mandatory_cov:.1%}", "Gate / Penalty": "—", "Earned Points": mand_pts},
-        {"Category": "Direct Role-Relevant Experience", "Max Points": SCORE_WEIGHTS["experience"], "Raw Match": f"{exp_match:.1%}", "Gate / Penalty": "—", "Earned Points": exp_pts},
-        {"Category": "Preferred Skills", "Max Points": SCORE_WEIGHTS["preferred_skills"], "Raw Match": f"{preferred_cov:.1%}", "Gate / Penalty": gate_reason, "Earned Points": pref_pts},
+        {"Category": "Direct Role-Relevant Experience", "Max Points": SCORE_WEIGHTS["experience"], "Raw Match": f"{exp_match:.1%}", "Gate / Penalty": exp_gate_note, "Earned Points": exp_pts},
+        {"Category": "Preferred Skills", "Max Points": SCORE_WEIGHTS["preferred_skills"], "Raw Match": pref_raw_label, "Gate / Penalty": gate_reason, "Earned Points": pref_pts},
         {"Category": "Qualification Match", "Max Points": SCORE_WEIGHTS["qualification"], "Raw Match": f"{qual_match:.1%}", "Gate / Penalty": gate_reason, "Earned Points": qual_pts},
         {"Category": "TF-IDF Text Similarity", "Max Points": SCORE_WEIGHTS["text_similarity"], "Raw Match": f"{text_sim:.1%}", "Gate / Penalty": gate_reason, "Earned Points": sim_pts},
     ]
@@ -705,7 +711,7 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
     elif ml_mand_items and verified_ml_count == 0:
         scoring_warnings.append(
             f"Zero verified ML-specific mandatory skills (0/{len(ml_mand_items)}), even though analytical/BI skills are present; "
-            "preferred, qualification, and similarity bonuses have been gated to 0x."
+            "preferred, qualification, similarity, and unrequired-experience bonuses have been gated."
         )
 
     cov_level, cov_notes = assess_information_coverage(jd, candidate)
@@ -720,6 +726,9 @@ def analyze_candidate_job(jd: JobRequirements, candidate: CandidateProfile) -> A
         ml_mandatory_coverage=ml_mandatory_cov,
         analytical_mandatory_coverage=analytical_mandatory_cov,
         verified_mandatory_count=verified_mand_count,
+        mand_demo_count=mand_demo_count,
+        mand_listed_count=mand_listed_count,
+        mand_adj_count=mand_adj_count,
         total_mandatory_count=total_mand_count,
         preferred_coverage=preferred_cov,
         demonstrated_tech_ratio=demo_tech_ratio,
