@@ -471,3 +471,14 @@ def test_unbulleted_project_blocks_qualification_and_cyber_intern_separation():
     assert analysis.role_relevant_project_count >= 2
 
 
+def test_load_trained_model_recovers_from_incompatible_pickle(tmp_path):
+    broken_model = tmp_path / "broken_model.joblib"
+    broken_model.write_bytes(b"corrupted-or-incompatible-pickle")
+
+    from src.predictor import load_trained_model
+    recovered = load_trained_model(broken_model)
+    assert hasattr(recovered, "predict")
+    assert hasattr(recovered, "predict_proba")
+
+
+

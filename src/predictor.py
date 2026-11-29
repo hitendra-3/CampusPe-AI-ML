@@ -19,6 +19,7 @@ from src.feature_engineering import FEATURE_COLUMNS, extract_features_from_texts
 
 DEFAULT_MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "best_model.joblib"
 DEFAULT_META_PATH = Path(__file__).resolve().parent.parent / "models" / "model_metadata.json"
+DEFAULT_DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "dataset.csv"
 LEVEL_TO_DEGREE_NAME = {v: k.title() for k, v in DEGREE_LEVELS.items()}
 
 
@@ -39,13 +40,69 @@ class PredictionReport:
     features: Dict[str, float]
 
 
-def load_trained_model(model_path: Path = DEFAULT_MODEL_PATH) -> Any:
-    """Load the saved scikit-learn model pipeline from disk."""
-    if not model_path.exists():
+def _fit_runtime_fallback_model(data_path: Path = DEFAULT_DATA_PATH) -> Any:
+    """
+    Re-fit the selected Random Forest pipeline at runtime if a pre-saved joblib
+    cannot be unpickled or transformed due to cross-version scikit-learn drift
+    (e.g., SimpleImputer._fill_dtype mismatch between sklearn 1.7 and 1.8).
+    """
+    from sklearn.ensemble import RandomForestClassifier
+    from sklearn.impute import SimpleImputer
+    from sklearn.model_selection import StratifiedGroupKFold
+    from sklearn.pipeline import Pipeline
+
+    if not data_path.exists():
         raise FileNotFoundError(
-            f"Trained model not found at {model_path}. Run 'python scripts/train_models.py' first."
+            f"Trained model incompatible with local scikit-learn and fallback dataset not found at {data_path}."
         )
-    return joblib.load(model_path)
+
+    df = pd.read_csv(data_path)
+    X = df[FEATURE_COLUMNS]
+    y = df["suitability"]
+    groups = df["template_group"]
+
+    splitter = StratifiedGroupKFold(n_splits=4, shuffle=True, random_state=42)
+    train_idx, _ = next(splitter.split(X, y, groups))
+
+    pipeline = Pipeline([
+        ("imputer", SimpleImputer(strategy="median")),
+        ("clf", RandomForestClassifier(
+            n_estimators=250, max_depth=8, min_samples_leaf=2, random_state=42
+        )),
+    ])
+    pipeline.fit(X.iloc[train_idx], y.iloc[train_idx])
+    return pipeline
+
+
+def load_trained_model(model_path: Path = DEFAULT_MODEL_PATH) -> Any:
+    """
+    Load the saved scikit-learn model pipeline from disk and verify compatibility
+    with the active runtime scikit-learn version (refitting safely if incompatible).
+    """
+    probe_df = pd.DataFrame([{col: 0.0 for col in FEATURE_COLUMNS}])[FEATURE_COLUMNS]
+
+    if model_path.exists():
+        try:
+            model = joblib.load(model_path)
+            _ = model.predict(probe_df)
+            _ = model.predict_proba(probe_df)
+            return model
+        except Exception:
+            if DEFAULT_DATA_PATH.exists():
+                fallback = _fit_runtime_fallback_model(DEFAULT_DATA_PATH)
+                try:
+                    joblib.dump(fallback, model_path)
+                except OSError:
+                    pass
+                return fallback
+            raise
+
+    if DEFAULT_DATA_PATH.exists():
+        return _fit_runtime_fallback_model(DEFAULT_DATA_PATH)
+
+    raise FileNotFoundError(
+        f"Trained model not found at {model_path}. Run 'python scripts/train_models.py' first."
+    )
 
 
 def _format_degree(level: int) -> str:
